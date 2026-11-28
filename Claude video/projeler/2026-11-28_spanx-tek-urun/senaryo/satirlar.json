@@ -1,0 +1,17 @@
+[
+ {"k":"n1","metin":"Elinde beş bin dolar ve tek bir fikir olsa, ne yapardın?","ex":0.6,"bitisik":[["beş","bin"]]},
+ {"k":"n2","metin":"Sara Blakely, yedi yıl boyunca kapı kapı faks makinesi sattı.","yazim":"Sara Bleykli, yedi yıl boyunca kapı kapı faks makinesi sattı.","ex":0.5,"yabanci":["blakely"],"bitisik":[["kapı","kapı"]]},
+ {"k":"n3","metin":"Bir gün kendi derdine çözüm aradı ve külotlu çorabın ayaklarını makasla kesti.","ex":0.55},
+ {"k":"n4","metin":"Beş bin dolarlık birikimiyle tek bir ürün yaptı. Patent başvurusunu bile kendisi yazdı.","ex":0.55,"bitisik":[["beş","bin"]]},
+ {"k":"n5","metin":"Peki, kimsenin tanımadığı bu ürünü nasıl sattı?","ex":0.6},
+ {"k":"n6","metin":"Lüks bir mağazanın alıcısını tuvalete götürdü ve ürünü kendi üstünde gösterdi.","ex":0.55},
+ {"k":"n7","metin":"Ürün, o mağazanın yedi şubesinde rafa çıktı.","ex":0.55},
+ {"k":"n8","metin":"İlk yıl satışlar dört milyon dolara ulaştı.","ex":0.6},
+ {"k":"n9","metin":"Ve tam yirmi bir yıl boyunca, dışarıdan tek kuruş yatırım almadı.","ex":0.6},
+ {"k":"n10","metin":"İki bin yirmi birde şirketin değeri, bir virgül iki milyar dolar olarak belirlendi.","ex":0.6,"bitisik":[["iki","bin"]]},
+ {"k":"n11","metin":"Sen de satıcıysan, bu hikâyeden üç ders çıkar.","ex":0.55},
+ {"k":"n12","metin":"Bir: yüz ürünle değil, bir sorunu çözen tek ürünle başla.","ex":0.55},
+ {"k":"n13","metin":"İki: ürününü kendin göster. Bugün o tuvalet, senin telefon kameran.","ex":0.55},
+ {"k":"n14","metin":"Üç: yatırımcı bekleme. Küçük başla, satarak büyü.","ex":0.55},
+ {"k":"n15","metin":"E-ticaretin perde arkası için, beni de takip et.","ex":0.5}
+]
