@@ -194,7 +194,7 @@ const CEKIMLER: Cekim[] = [
     </>);
   } },
   // 3 — kendi derdi: çorap + makas
-  { bas: n("n3"), son: n("n4"), gecis: "zoom", alt: 1500, kam: [[0,540,960,1],[1.0,540,640,1.4],[2.6,540,640,1.4],[3.1,540,960,1]], render: (t) => {
+  { bas: n("n3"), son: n("n4"), gecis: "zoom", alt: 1500, kam: [[0,540,960,1],[1.0,540,760,1.25],[2.6,540,760,1.25],[3.1,540,960,1]], render: (t) => {
     const kes = interpolate(t, [n("n3") + 1.6, n("n3") + 2.4], [0, 1], kl);
     return (<>
       <Duz ust="#ffe3ee" alt="#ffc7dc" />
@@ -212,8 +212,8 @@ const CEKIMLER: Cekim[] = [
           <path d="M-22,-20 L60,8 M-22,20 L60,-8" stroke="#8a93a6" strokeWidth={10} strokeLinecap="round" />
         </g>
       </svg>
-      <Mutlak y={1000}><Yazi boy={66} renk="#7a1d4a" g={sp(t, n("n3") + 2.4)}>KENDİ SORUNU = İLK ÜRÜN</Yazi></Mutlak>
-      <Kisi t={t} mod="yakin" x={880} y={880} olcek={0.62} ayna ifade={{ kas: 0.8, goz: 1.1, agiz: "sasir" }} />
+      <Mutlak y={930} x={60} w={620}><Yazi boy={60} renk="#7a1d4a" g={sp(t, n("n3") + 2.4)}>KENDİ SORUNU<br />= İLK ÜRÜN</Yazi></Mutlak>
+      <Kisi t={t} mod="yakin" x={830} y={700} olcek={0.6} ayna ifade={{ kas: 0.8, goz: 1.1, agiz: "sasir" }} />
     </>);
   } },
   // 4 — 5.000 $ birikim, tek ürün, patenti kendisi yazdı
@@ -271,16 +271,16 @@ const CEKIMLER: Cekim[] = [
       <Kisi t={t} mod="tam" x={830} y={760} olcek={0.48} poz="selam" ayna ifade={{ gozGul: 0.6, kas: 0.5 }} bas0={n("n7") + 0.3} />
     </>) },
   // 8 — ilk yıl 4 milyon $
-  { bas: n("n8"), son: n("n9"), gecis: "kay", alt: 1500, kam: [[0,540,960,1],[0.8,540,560,1.35],[2.6,540,560,1.35]], render: (t) => {
+  { bas: n("n8"), son: n("n9"), gecis: "kay", alt: 1500, kam: [[0,540,960,1],[0.8,540,700,1.2],[2.6,540,700,1.2]], render: (t) => {
     const v = interpolate(t, [n("n8") + 0.4, n("n8") + 2.2], [0, 4], { ...kl, easing: Easing.out(Easing.cubic) });
     return (<>
       <Duz ust="#0b3d2e" alt="#04170f" /><Izgara renk="rgba(46,212,122,0.08)" />
       <Mutlak y={280}>
         <div style={{ fontFamily: POP, fontWeight: 800, fontSize: 44, color: "#bfeedd" }}>İLK YIL SATIŞ</div>
-        <div style={{ fontFamily: POP, fontWeight: 900, fontSize: 230, color: YESIL, lineHeight: 1.05, textShadow: "0 0 50px rgba(46,212,122,0.5)" }}>${v.toFixed(1).replace(".", ",")}M</div>
+        <div style={{ fontFamily: POP, fontWeight: 900, fontSize: 230, color: YESIL, lineHeight: 1.05, textShadow: "0 0 50px rgba(46,212,122,0.5)" }}>${v.toFixed(1).replace(".", ",")}</div>
         <div style={{ fontFamily: POP, fontWeight: 900, fontSize: 80, color: "white" }}>MİLYON DOLAR</div>
       </Mutlak>
-      <Kisi t={t} mod="yakin" x={540} y={760} olcek={0.95} ifade={{ kas: 0.9, goz: 1.1, agiz: "sasir" }} />
+      <Kisi t={t} mod="yakin" x={540} y={700} olcek={0.8} ifade={{ kas: 0.9, goz: 1.1, agiz: "sasir" }} />
     </>);
   } },
   // 9 — 21 yıl dış yatırım yok
@@ -360,12 +360,12 @@ const CEKIMLER: Cekim[] = [
       <Kisi t={t} mod="tam" x={200} y={760} olcek={0.44} poz="anlat" ifade={{ gozGul: 0.3, kas: 0.3 }} bas0={n("n14")} />
     </>) },
   // 15 — çağrı: telefon ekranında profil + takip et, Berkay el sallar
-  { bas: n("n15"), son: plan.bitis, gecis: "kay", alt: 1500, kam: [[0,540,960,1],[0.8,730,860,1.35],[1.9,730,860,1.35],[2.4,300,1000,1.3],[3.2,300,1000,1.3]], render: (t) => {
+  { bas: n("n15"), son: plan.bitis, gecis: "kay", alt: 1500, kam: [[0,540,960,1],[0.8,680,880,1.18],[1.9,680,880,1.18],[2.4,420,960,1.15],[3.2,420,960,1.15]], render: (t) => {
     const tik = (plan as any).takipTik as number, basma = interpolate(t, [tik - 0.08, tik, tik + 0.12], [1, 0.9, 1], kl), takip = t >= tik;
     const g = sp(t, n("n15"), 11);
     return (<>
       <Duz ust="#ff8a1f" alt="#ff5a1f" /><Izgara renk="rgba(255,255,255,0.1)" />
-      <div style={{ position: "absolute", left: 470, top: 300, width: 520, height: 1040, background: "#0f1320", borderRadius: 70, border: "14px solid #1b1f2e", boxShadow: "0 40px 90px rgba(0,0,0,0.45)", transform: `translateY(${(1 - g) * 900}px) rotate(4deg)`, overflow: "hidden", display: "flex", flexDirection: "column", alignItems: "center", paddingTop: 110 }}>
+      <div style={{ position: "absolute", left: 470, top: 380, width: 520, height: 1040, background: "#0f1320", borderRadius: 70, border: "14px solid #1b1f2e", boxShadow: "0 40px 90px rgba(0,0,0,0.45)", transform: `translateY(${(1 - g) * 900}px) rotate(4deg)`, overflow: "hidden", display: "flex", flexDirection: "column", alignItems: "center", paddingTop: 110 }}>
         <div style={{ width: 200, height: 200, borderRadius: "50%", background: "linear-gradient(135deg,#ff8a1f,#b45aff)", padding: 8 }}><div style={{ width: "100%", height: "100%", borderRadius: "50%", background: "#232c4f", overflow: "hidden" }}>
           <svg width={184} height={184} viewBox="60 40 280 280"><BerkayBas ifade={{ agiz: "gulumse", gozGul: 0.3 }} govde={false} /></svg></div></div>
         <div style={{ fontFamily: POP, fontWeight: 800, fontSize: 30, color: "white", marginTop: 22 }}>eticaretteperdearkasi</div>
@@ -373,7 +373,7 @@ const CEKIMLER: Cekim[] = [
         <div style={{ transform: `scale(${basma})`, marginTop: 40, fontFamily: POP, fontWeight: 900, fontSize: 44, color: takip ? "white" : "#1b1f2e", background: takip ? "#2a3350" : "white", borderRadius: 20, padding: "18px 60px" }}>{takip ? "✓ Takip" : "Takip et"}</div>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 150px)", gap: 8, marginTop: 44 }}>{Array.from({ length: 6 }).map((_, i) => <div key={i} style={{ height: 150, background: ["#3c2752", "#0f5c3a", "#6e1a1a", "#123c55", "#2a1f4d", "#ff6a1f"][i], borderRadius: 8 }} />)}</div>
       </div>
-      <div style={{ position: "absolute", left: 40, top: 150, width: 1000, display: "flex", justifyContent: "center", transform: `scale(${sp(t, n("n15") + 0.3)})` }}>
+      <div style={{ position: "absolute", left: 40, top: 255, width: 1000, display: "flex", justifyContent: "center", transform: `scale(${sp(t, n("n15") + 0.3)})` }}>
         <div style={{ fontFamily: POP, fontWeight: 900, fontSize: 56, color: "#1b1f2e", background: "white", borderRadius: 999, padding: "14px 40px", boxShadow: "0 16px 40px rgba(0,0,0,0.25)" }}>@eticaretteperdearkasi</div>
       </div>
       <Kisi t={t} mod="tam" x={230} y={820} olcek={0.5} poz="selam" ifade={{ gozGul: 0.5, kas: 0.4 }} bas0={n("n15")} />

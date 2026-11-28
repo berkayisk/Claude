@@ -1,7 +1,7 @@
 import React from "react";
 import { Composition, Still } from "remotion";
 import { Film } from "./Film";
-import { Kapak, KapakBF, KapakREI, Profil } from "./Hesap";
+import { Kapak, KapakBF, KapakREI, KapakSpanx, Profil } from "./Hesap";
 import plan from "./plan.json";
 export const RemotionRoot: React.FC = () => (
   <>
@@ -10,5 +10,6 @@ export const RemotionRoot: React.FC = () => (
     <Still id="Kapak" component={Kapak} width={1080} height={1920} defaultProps={{ s1: "FİYATLAR NEDEN HEP", s2: "99,99" }} />
     <Still id="KapakBF" component={KapakBF} width={1080} height={1920} />
     <Still id="KapakREI" component={KapakREI} width={1080} height={1920} />
+    <Still id="KapakSpanx" component={KapakSpanx} width={1080} height={1920} />
   </>
 );

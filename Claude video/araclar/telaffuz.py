@@ -14,7 +14,7 @@ KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KALIB = os.path.join(KOK, "araclar", "telaffuz_kalibrasyon.json")
 MODEL = "mpoyraz/wav2vec2-xls-r-300m-cv8-turkish"
 
-def kucuk(x): return x.replace("İ", "i").replace("I", "ı").lower()
+def kucuk(x): return x.replace("İ", "i").replace("I", "ı").lower().replace("â", "a").replace("î", "i").replace("û", "u")   # şapkalı harfler modelin sözlüğünde yok
 def kelimeler(metin):
     m = kucuk(metin).replace("-", "").replace("’", "'")
     return [w for w in re.sub(r"[^a-zçğıöşü' ]", " ", m).split() if w.strip("'")]

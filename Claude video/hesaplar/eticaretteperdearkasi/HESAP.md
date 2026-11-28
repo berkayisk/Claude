@@ -30,6 +30,7 @@ Uzun vadede trafiği Sıfırdan Satışa'ya taşır (biyografi linki + her 5–6
 | # | Konu | Dosya | Durum |
 |---|---|---|---|
 | 1 | Fiyatlar neden hep 99,99? | `projeler/2026-11-25_fiyat-99-99/ciktilar/fiyat_99_99_v6.mp4` + kapak `kapak_99_99.png` | hazır |
+| 4 | Tek ürünle başla: Spanx (doğrudan satıcıya, 3 ders) | `projeler/2026-11-28_spanx-tek-urun/ciktilar/spanx_v1.mp4` (51 sn) + kapak `kapak_spanx.png` | hazır |
 | 3 | Black Friday'de mağazalarını kapatan şirket (REI #OptOutside) | `projeler/2026-11-27_rei-optoutside/ciktilar/rei_optoutside_v1.mp4` (54,4 sn) + kapak `kapak_rei.png` | hazır |
 | 2 | Black Friday nedir? (köken, veriler, indirimler gerçek mi) | `projeler/2026-11-26_black-friday/ciktilar/black_friday_v2.mp4` (49,1 sn) + kapak `kapak_black_friday.png`; senaryo + kaynaklar `senaryo/SENARYO.md` | hazır (27 Kasım öncesi paylaş) |
 
@@ -92,3 +93,24 @@ Kaynaklar: REI finansal raporları, Fortune, Adweek, Retail Dive
 #eticaret #blackfriday #pazarlama
 ```
 Sabitlenmiş yorum (3): Senin markanın "farklı hikâyesi" ne olurdu? En iyi fikri sonraki videoda konuşalım 👇
+
+### 4 — açıklama
+```
+5.000 dolar ve tek bir ürünle başladı. Yatırımcı almadan 1,2 milyar dolarlık şirket kurdu. 👇
+
+Sara Blakely 7 yıl kapı kapı faks makinesi sattı. Sonra kendi derdine çözüm aradı: külotlu çorabın ayaklarını makasla kesti. 5.000 dolarlık birikimiyle tek bir ürün yaptı, patent başvurusunu bile kendisi yazdı. Lüks bir mağazanın alıcısını tuvalete götürüp ürünü kendi üstünde gösterdi. İlk yıl satış: 4 milyon dolar. 21 yıl boyunca dışarıdan tek kuruş yatırım almadı.
+
+Sen de satıcıysan, bu hikâyeden 3 ders:
+1️⃣ Yüz ürünle değil, bir sorunu çözen tek ürünle başla
+2️⃣ Ürününü kendin göster: bugün o tuvalet, senin telefon kameran
+3️⃣ Yatırımcı bekleme: küçük başla, satarak büyü
+
+📌 Kaydet, ürün seçerken tekrar izle.
+Senin "tek ürünün" ne olurdu? Yorumlara yaz 💬
+🔔 E-ticaretin perde arkası için takip et
+
+Kaynaklar: Fortune, CNBC, Bloomberg, Stanford GSB
+
+#eticaret #girişimcilik #ürünseçimi
+```
+Sabitlenmiş yorum (4): Hangi ürünü kendi üstünde göstererek satardın? En yaratıcı fikre bir sonraki videoda yer verelim 👇
