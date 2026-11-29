@@ -40,3 +40,6 @@
 - Bileşen: `bilesenler/Thumbnail.tsx`; projede `src/Thumbnails.tsx` (Still: Thumb-A/B/C)
 - Kişiler: konuk 118 sn (kahkaha), sunucu 317.5 sn (kahkaha) → dekupe + kontur (`girdiler/thumb_*.png`)
 - A: %95 DUYGUSALIZ, B: MÜŞTERİ "TUVALET" DEDİ, C: TÜRKLER vs AMERİKALILAR. JPG 1920x1080 ~390 KB, Drive'a yüklendi
+
+## Reels kapağı Short3 (2026-11-29)
+- Still Kapak-Short3-TurkAmerikan (bilesenler/ReelsKapak, yeni opsiyonel kisiTop/kisiGenislik/kisiSol): arka = Short3 12. sn karesi, kişi = thumb_konuk.png (kahkaha + turuncu kontur), "İLK AĞIZDAN · TÜRKLER vs AMERİKALILAR · satış aynı mı?", etiketler Amerikalı: araştırır / Türk: sıcakkanlı → ciktilar/Kapak-Short3-TurkAmerikan.png

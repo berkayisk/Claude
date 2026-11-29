@@ -10,14 +10,15 @@ import { RENK } from "./marka";
 const INTER = "'Inter', sans-serif";
 export const ReelsKapak: React.FC<{
   arka: string; kisi: string; rozet: string; satir1: string; satir2: string; vurgu: string; etiketler?: string[]; numara?: string;
-}> = ({ arka, kisi, rozet, satir1, satir2, vurgu, etiketler = [], numara }) => (
+  kisiTop?: number; kisiGenislik?: number; kisiSol?: number;
+}> = ({ arka, kisi, rozet, satir1, satir2, vurgu, etiketler = [], numara, kisiTop = 600, kisiGenislik = 1180, kisiSol = -50 }) => (
   <AbsoluteFill style={{ background: "#07080d", overflow: "hidden" }}>
     {/* bulanık, karartılmış gerçek mekân */}
     <Img src={arka} style={{ position: "absolute", width: 1080, height: 1920, filter: "blur(28px) brightness(0.38) saturate(1.1)", transform: "scale(1.15)" }} />
     <AbsoluteFill style={{ background: "radial-gradient(ellipse 70% 45% at 50% 62%, rgba(246,113,2,0.55) 0%, rgba(246,113,2,0.12) 45%, rgba(0,0,0,0) 70%)" }} />
     <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(7,8,13,0.85) 0%, rgba(7,8,13,0.2) 34%, rgba(7,8,13,0) 55%, rgba(7,8,13,0.75) 100%)" }} />
     {/* kişi */}
-    <Img src={kisi} style={{ position: "absolute", width: 1180, left: -50, top: 600, filter: "drop-shadow(0 30px 60px rgba(0,0,0,0.6))" }} />
+    <Img src={kisi} style={{ position: "absolute", width: kisiGenislik, left: kisiSol, top: kisiTop, filter: "drop-shadow(0 30px 60px rgba(0,0,0,0.6))" }} />
     {/* alt koyulaştırma (etiketler okunsun) */}
     <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0) 62%, rgba(0,0,0,0.7) 86%)" }} />
     {/* rozet */}
