@@ -60,7 +60,7 @@ const SAHNELER: Sahne[] = [
   // 1 — soru: kilit / engel
   { bas: 0, son: n("n2") - 0.1, render: (t) => (<>
     <Zemin t={t} />
-    <Orta y={330}>
+    <Orta y={420}>
       <div style={{ transform: `scale(${sp(t, 0.1, 9)})` }}><Ikon tip="soru" boy={230} /></div>
       <Bas g={sp(t, 0.4)} boy={88}>E-TİCARETE<br />BAŞLAMAK İSTİYORSUN</Bas>
       <Bas g={sp(t, n("n1") + 2.0)} boy={64} renk={R.turuncu}>ama bir şey seni durduruyor…</Bas>
@@ -71,7 +71,7 @@ const SAHNELER: Sahne[] = [
     const E: [string, string, "para" | "kutu" | "harita", number][] = [["SERMAYE", "yok", "para", n("n2")], ["SATACAK ÜRÜN", "yok", "kutu", n("n3")], ["NEREDEN BAŞLAYACAĞINI", "bilmiyorsun", "harita", n("n4")]];
     return (<>
       <Zemin t={t} />
-      <Orta y={300} gap={34}>
+      <Orta y={420} gap={40}>
         {E.map(([a, b, ik, bas], i) => { const g = sp(t, bas - 0.05);
           return <div key={i} style={{ width: 900, display: "flex", alignItems: "center", gap: 30, background: R.kart, border: `4px solid ${R.turuncu}`, borderRadius: 34, padding: "26px 36px", opacity: g, transform: `translateX(${(1 - g) * -400}px)` }}>
             <Ikon tip={ik} boy={130} />
@@ -85,7 +85,7 @@ const SAHNELER: Sahne[] = [
     const E: [string, "para" | "kutu" | "harita"][] = [["SERMAYE", "para"], ["SATACAK ÜRÜN", "kutu"], ["NEREDEN BAŞLAMALI?", "harita"]];
     return (<>
       <Zemin t={t} />
-      <Orta y={300} gap={34}>
+      <Orta y={420} gap={40}>
         {E.map(([a, ik], i) => { const c = interpolate(t, [n("n5") + 1.0 + i * 0.35, n("n5") + 1.35 + i * 0.35], [0, 1], kl); const kucul = 1 - c * 0.12;
           return <div key={i} style={{ position: "relative", width: 900, display: "flex", alignItems: "center", gap: 30, background: R.kart, border: `4px solid ${c > 0.5 ? R.soluk : R.turuncu}`, borderRadius: 34, padding: "26px 36px", transform: `scale(${kucul})`, opacity: 1 - c * 0.45 }}>
             <Ikon tip={ik} boy={130} renk={c > 0.5 ? R.soluk : R.turuncu} />
@@ -118,7 +118,7 @@ const SAHNELER: Sahne[] = [
   // 7 — stoksuz, ürünsüz başla
   { bas: n("n7") - 0.1, son: n("n8") - 0.1, render: (t) => (<>
     <Zemin t={t} />
-    <Orta y={320} gap={40}>
+    <Orta y={460} gap={50}>
       {[["kutu", "STOK TUTMADAN", n("n7")], ["para", "KENDİ ÜRÜNÜN OLMADAN", n("n7") + 1.4]].map(([ik, m, b], i) => { const g = sp(t, b as number);
         return <div key={i} style={{ display: "flex", alignItems: "center", gap: 30, opacity: g, transform: `scale(${0.8 + 0.2 * g})` }}>
           <div style={{ position: "relative" }}><Ikon tip={ik as "kutu"} boy={150} renk={R.soluk} />
@@ -144,7 +144,7 @@ const SAHNELER: Sahne[] = [
   // 9 — ama mağaza tek başına yetmez (boş mağaza)
   { bas: n("n9") - 0.1, son: n("n10") - 0.1, render: (t) => (<>
     <Zemin t={t} />
-    <Orta y={330} gap={30}>
+    <Orta y={420} gap={30}>
       <div style={{ opacity: 0.85 }}><Ikon tip="magaza" boy={280} renk={R.soluk} /></div>
       <div style={{ fontFamily: POP, fontWeight: 700, fontSize: 40, color: R.soluk, letterSpacing: 6 }}>· · · ziyaretçi: 0 · · ·</div>
       <Bas g={sp(t, n("n9") + 0.2, 8)} boy={96}>MAĞAZA<br /><span style={{ color: R.pembe }}>TEK BAŞINA YETMEZ</span></Bas>
@@ -211,7 +211,7 @@ const Altyazi: React.FC<{ t: number }> = ({ t }) => {
   const ws = v.metin.split(" "), il = (t - v.bas) / Math.max(0.1, v.son - v.bas);
   return (
     <div style={{ position: "absolute", bottom: 1920 - 1500, left: 60, width: 890, textAlign: "center", lineHeight: 1.2 }}>
-      <span style={{ background: "rgba(2,10,25,0.6)", borderRadius: 18, padding: "6px 18px", boxDecorationBreak: "clone", WebkitBoxDecorationBreak: "clone" }}>
+      <span style={{ background: "rgba(2,10,25,0.78)", borderRadius: 18, padding: "6px 18px", boxDecorationBreak: "clone", WebkitBoxDecorationBreak: "clone" }}>
         {ws.map((w, i) => { const yak = i / ws.length <= il + 0.02, tz = w.toLocaleLowerCase("tr").replace(/[^a-zçğıöşü']/g, "");
           return <span key={i} style={{ fontFamily: POP, fontWeight: 800, fontSize: 46, color: VURGU.some((x) => tz.startsWith(x)) ? "#FFB347" : "white", opacity: yak ? 1 : 0.4 }}>{w} </span>; })}
       </span>

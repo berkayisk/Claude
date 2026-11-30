@@ -10,7 +10,8 @@ VO = "calisma/vo_hizli"   # seslendirme 1,18x (kullanıcı: daha hızlı anlatma
 def hizli(HIZ=1.10):   # davet videosu: biraz daha sakin tempo
     os.makedirs(VO, exist_ok=True); D = json.load(open("calisma/vo/sureler.json")); Y = {}
     for k, v in D.items():
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"calisma/vo/{k}.wav", "-af", f"atempo={HIZ}", "-ar", "48000", f"{VO}/{k}.wav"], check=True)
+        h = {"n12": 1.0}.get(k, HIZ)   # son satır (tarih/yer) normal hızda: 1,10x'te "ODTÜ" → "Ottu" duyuluyor
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"calisma/vo/{k}.wav", "-af", f"atempo={h}", "-ar", "48000", f"{VO}/{k}.wav"], check=True)
         d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f"{VO}/{k}.wav"], capture_output=True, text=True).stdout)
         Y[k] = [v[0], round(d, 3)] + v[2:]
     json.dump(Y, open(f"{VO}/sureler.json", "w"), ensure_ascii=False, indent=1)

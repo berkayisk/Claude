@@ -1,14 +1,84 @@
 [
- {"k":"n1","metin":"E-ticarete başlamak istiyorsun ama seni durduran bir şeyler var, değil mi?","ex":0.55},
- {"k":"n2","metin":"Belki sermayen yok.","ex":0.5},
- {"k":"n3","metin":"Belki satacak bir ürünün.","ex":0.5},
- {"k":"n4","metin":"Belki de nereden başlayacağını bilmiyorsun.","ex":0.5},
- {"k":"n5","metin":"Peki, bunların düşündüğün kadar büyük engeller olmadığını söylesek?","ex":0.6},
- {"k":"n6","metin":"Altı Aralık'ta, Ankara'da sana e-ticaretin farklı bir yüzünü göstereceğiz.","ex":0.55,"bitisik":[["altı","aralık'ta"]]},
- {"k":"n7","metin":"Stok tutmadan, kendi ürünün olmadan nasıl başlayabileceğini,","ex":0.5},
- {"k":"n8","metin":"ve bir günde kendi mağazana nasıl sahip olabileceğini anlatacağız.","ex":0.55},
- {"k":"n9","metin":"Ama mağaza tek başına yetmez.","ex":0.6},
- {"k":"n10","metin":"Müşteriyi nasıl bulacağını, sosyal medyayı nasıl kullanacağını ve satışa giden yolu da adım adım konuşacağız.","ex":0.5,"bitisik":[["adım","adım"]]},
- {"k":"n11","metin":"Üç saatini ayır. Aylardır kafandaki soru işaretlerini birlikte giderelim.","ex":0.55},
- {"k":"n12","metin":"Başvurun alındı. Altı Aralık Pazar, saat on dörtte, ODTÜ Teknokent'te görüşmek üzere!","yazim":"Başvurun alındı. Altı Aralık Pazar, saat on dörtte, Odtü Teknokent'te görüşmek üzere.","ex":0.6,"bitisik":[["altı","aralık"]],"yabanci":["odtü"]}
+ {
+  "k": "n1",
+  "metin": "E-ticarete başlamak istiyorsun ama seni durduran bir şeyler var, değil mi?",
+  "ex": 0.55
+ },
+ {
+  "k": "n2",
+  "metin": "Belki sermayen yok.",
+  "ex": 0.5
+ },
+ {
+  "k": "n3",
+  "metin": "Belki satacak bir ürünün.",
+  "ex": 0.5
+ },
+ {
+  "k": "n4",
+  "metin": "Belki de nereden başlayacağını bilmiyorsun.",
+  "ex": 0.5
+ },
+ {
+  "k": "n5",
+  "metin": "Peki, bunların düşündüğün kadar büyük engeller olmadığını söylesek?",
+  "ex": 0.6
+ },
+ {
+  "k": "n6",
+  "metin": "Altı Aralık'ta, Ankara'da sana e-ticaretin farklı bir yüzünü göstereceğiz.",
+  "ex": 0.55,
+  "bitisik": [
+   [
+    "altı",
+    "aralık'ta"
+   ]
+  ]
+ },
+ {
+  "k": "n7",
+  "metin": "Stok tutmadan, kendi ürünün olmadan nasıl başlayabileceğini,",
+  "ex": 0.5
+ },
+ {
+  "k": "n8",
+  "metin": "ve bir günde kendi mağazana nasıl sahip olabileceğini anlatacağız.",
+  "ex": 0.55
+ },
+ {
+  "k": "n9",
+  "metin": "Ama mağaza tek başına yetmez.",
+  "ex": 0.6
+ },
+ {
+  "k": "n10",
+  "metin": "Müşteriyi nasıl bulacağını, sosyal medyayı nasıl kullanacağını ve satışa giden yolu da adım adım konuşacağız.",
+  "ex": 0.5,
+  "bitisik": [
+   [
+    "adım",
+    "adım"
+   ]
+  ]
+ },
+ {
+  "k": "n11",
+  "metin": "Üç saatini ayır. Aylardır kafandaki soru işaretlerini birlikte giderelim.",
+  "ex": 0.55
+ },
+ {
+  "k": "n12",
+  "metin": "Başvurun alındı. Altı Aralık Pazar, saat on dörtte, ODTÜ Teknokent'te görüşmek üzere!",
+  "yazim": "Başvurun alındı. Altı Aralık Pazar, saat on dörtte, Odtü Teknokent'te görüşmek üzere.",
+  "ex": 0.55,
+  "bitisik": [
+   [
+    "altı",
+    "aralık"
+   ]
+  ],
+  "yabanci": [
+   "odtü"
+  ]
+ }
 ]
