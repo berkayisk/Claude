@@ -1,0 +1,204 @@
+{
+ "parcalar": [
+  {
+   "src": "IMG_SG_dikey.mp4",
+   "ses": "IMG_SG_ses.wav",
+   "bas": 0.1,
+   "kare": 71,
+   "zoom": 1.0
+  },
+  {
+   "src": "IMG_SG_dikey.mp4",
+   "ses": "IMG_SG_ses.wav",
+   "bas": 3.3,
+   "kare": 50,
+   "zoom": 1.0
+  },
+  {
+   "src": "IMG_SG_dikey.mp4",
+   "ses": "IMG_SG_ses.wav",
+   "bas": 5.366666666666666,
+   "kare": 112,
+   "zoom": 1.0
+  },
+  {
+   "src": "IMG_SG_dikey.mp4",
+   "ses": "IMG_SG_ses.wav",
+   "bas": 9.633333333333333,
+   "kare": 45,
+   "zoom": 1.0
+  },
+  {
+   "src": "IMG_SG_dikey.mp4",
+   "ses": "IMG_SG_ses.wav",
+   "bas": 14.133333333333333,
+   "kare": 86,
+   "zoom": 1.0
+  }
+ ],
+ "broll": [],
+ "altyazi": [
+  {
+   "w": "Bugün",
+   "s": 0.0,
+   "e": 0.26
+  },
+  {
+   "w": "30",
+   "s": 0.26,
+   "e": 0.52
+  },
+  {
+   "w": "Kasım",
+   "s": 0.52,
+   "e": 0.94
+  },
+  {
+   "w": "Dünya",
+   "s": 0.94,
+   "e": 1.4
+  },
+  {
+   "w": "Şoförler",
+   "s": 1.4,
+   "e": 1.96
+  },
+  {
+   "w": "Günü.",
+   "s": 1.96,
+   "e": 2.14
+  },
+  {
+   "w": "Fedakârca",
+   "s": 2.367,
+   "e": 3.117
+  },
+  {
+   "w": "emek",
+   "s": 3.117,
+   "e": 3.577
+  },
+  {
+   "w": "veren",
+   "s": 3.577,
+   "e": 3.897
+  },
+  {
+   "w": "tüm",
+   "s": 4.033,
+   "e": 4.217
+  },
+  {
+   "w": "şoför",
+   "s": 4.217,
+   "e": 4.557
+  },
+  {
+   "w": "arkadaşlarımızın",
+   "s": 4.557,
+   "e": 5.437
+  },
+  {
+   "w": "30",
+   "s": 5.437,
+   "e": 5.797
+  },
+  {
+   "w": "Kasım",
+   "s": 5.797,
+   "e": 6.277
+  },
+  {
+   "w": "Şoförler",
+   "s": 6.277,
+   "e": 6.917
+  },
+  {
+   "w": "Gününü",
+   "s": 6.917,
+   "e": 7.157
+  },
+  {
+   "w": "kutluyorum.",
+   "s": 7.157,
+   "e": 7.657
+  },
+  {
+   "w": "Herkese",
+   "s": 7.767,
+   "e": 8.263
+  },
+  {
+   "w": "hayırlı",
+   "s": 8.263,
+   "e": 8.643
+  },
+  {
+   "w": "yolculuklar.",
+   "s": 8.643,
+   "e": 9.183
+  },
+  {
+   "w": "Kazasız",
+   "s": 9.267,
+   "e": 9.833
+  },
+  {
+   "w": "belasız",
+   "s": 9.833,
+   "e": 10.373
+  },
+  {
+   "w": "sürüşler",
+   "s": 10.373,
+   "e": 10.813
+  },
+  {
+   "w": "diliyorum.",
+   "s": 10.813,
+   "e": 11.193
+  }
+ ],
+ "olaylar": [
+  {
+   "tip": "kanca",
+   "anlik": true,
+   "s": 0.0,
+   "son": 7.7170000000000005,
+   "satir1": "30 KASIM",
+   "boyut": 110,
+   "satir2": "Dünya Şoförler Günü"
+  },
+  {
+   "tip": "stat",
+   "s": 7.767,
+   "son": 9.216999999999999,
+   "ust": "TÜM ŞOFÖRLERİMİZE",
+   "deger": "İYİ YOLLAR",
+   "top": 330
+  },
+  {
+   "tip": "kapanis",
+   "s": 11.243,
+   "son": 12.633333333333333,
+   "alt": "KAZASIZ BELASIZ YOLLAR"
+  }
+ ],
+ "vurgu": [
+  "30",
+  "kasım",
+  "şoförler",
+  "günü",
+  "fedakârca",
+  "emek",
+  "kutluyorum",
+  "hayırlı",
+  "yolculuklar",
+  "kazasız",
+  "belasız"
+ ],
+ "toplamKare": 364,
+ "kartY": 1000,
+ "altyaziY": 1510,
+ "sfx": true
+}
