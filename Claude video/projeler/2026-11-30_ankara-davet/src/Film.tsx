@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Audio, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig, Easing } from "remotion";
+import { AbsoluteFill, Audio, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig, Easing, OffthreadVideo, Sequence } from "remotion";
 import plan from "./plan.json";
 
 // Ankara etkinliği — başvuranlara davet videosu. Sade hareketli yazı + kodla çizilmiş görseller. Marka adı yok (voice.md).
@@ -54,6 +54,23 @@ const Zemin: React.FC<{ t: number; ton?: "koyu" | "turuncu" | "krem" }> = ({ t, 
   );
 };
 
+// B-roll: önceki etkinlikten gerçek görüntü; arkada bulanık tam ekran, önde keskin yatay çerçeve
+const Broll: React.FC<{ dosya: string; bas: number; hiz: number; y?: number; etiket?: string; t: number }> = ({ dosya, bas, hiz, y = 300, etiket, t }) => {
+  const g = sp(t, bas, 13);
+  return (
+    <Sequence from={Math.round(bas * 30)} layout="none">
+      <AbsoluteFill>
+        <OffthreadVideo src={staticFile(dosya)} muted playbackRate={hiz} style={{ width: 1080, height: 1920, objectFit: "cover", filter: "blur(30px) brightness(0.35) saturate(1.1)", transform: "scale(1.15)" }} />
+      </AbsoluteFill>
+      <div style={{ position: "absolute", left: 60, top: y, width: 960, height: 540, borderRadius: 34, overflow: "hidden", border: `6px solid ${R.turuncu}`, boxShadow: "0 30px 80px rgba(0,0,0,0.55)", opacity: Math.min(1, g * 1.3), transform: `scale(${0.85 + 0.15 * g})` }}>
+        <OffthreadVideo src={staticFile(dosya)} muted playbackRate={hiz} style={{ width: 960, height: 540, objectFit: "cover" }} />
+        {etiket ? <div style={{ position: "absolute", left: 24, top: 22, display: "flex", alignItems: "center", gap: 10, background: "rgba(2,26,59,0.85)", borderRadius: 999, padding: "8px 22px", fontFamily: POP, fontWeight: 800, fontSize: 30, color: "white" }}>
+          <div style={{ width: 16, height: 16, borderRadius: 8, background: R.pembe }} />{etiket}</div> : null}
+      </div>
+    </Sequence>
+  );
+};
+
 // ---------- sahneler ----------
 type Sahne = { bas: number; son: number; render: (t: number) => React.ReactNode };
 const SAHNELER: Sahne[] = [
@@ -96,23 +113,23 @@ const SAHNELER: Sahne[] = [
       </Orta>
     </>);
   } },
-  // 6 — 6 Aralık, Ankara: takvim + pin
+  // 6 — 6 Aralık, Ankara: önceki etkinlikten dolu salon (b-roll) + takvim
   { bas: n("n6") - 0.1, son: n("n7") - 0.1, render: (t) => {
-    const g = sp(t, n("n6"), 9);
+    const g = sp(t, n("n6") + 0.6, 9);
     return (<>
-      <Zemin t={t} ton="turuncu" />
-      <Orta y={300} gap={30}>
-        <div style={{ display: "flex", gap: 40, alignItems: "center" }}>
-          <div style={{ width: 340, background: "white", borderRadius: 30, overflow: "hidden", boxShadow: "0 30px 70px rgba(0,0,0,0.3)", transform: `translateY(${(1 - g) * -700}px) rotate(${(1 - g) * -15 - 3}deg)` }}>
-            <div style={{ background: R.lacivert, color: "white", fontFamily: POP, fontWeight: 900, fontSize: 46, textAlign: "center", padding: "10px 0" }}>ARALIK</div>
-            <div style={{ fontFamily: POP, fontWeight: 900, fontSize: 190, color: R.lacivert, textAlign: "center", lineHeight: 1.1 }}>6</div>
-            <div style={{ fontFamily: POP, fontWeight: 800, fontSize: 42, color: R.lacivert, textAlign: "center", paddingBottom: 14 }}>PAZAR</div>
-          </div>
-          <div style={{ transform: `scale(${sp(t, n("n6") + 0.9, 8)}) translateY(${Math.sin(t * 4) * 8}px)` }}><Ikon tip="pin" boy={230} renk={R.lacivert} /></div>
+      <Zemin t={t} />
+      <Broll dosya="broll/salon.mp4" bas={n("n6") - 0.1} hiz={0.9} y={290} etiket="ÖNCEKİ BULUŞMADAN" t={t} />
+      <div style={{ position: "absolute", top: 880, left: 80, width: 920, display: "flex", alignItems: "center", justifyContent: "center", gap: 36 }}>
+        <div style={{ width: 230, background: "white", borderRadius: 24, overflow: "hidden", boxShadow: "0 20px 50px rgba(0,0,0,0.4)", transform: `translateY(${(1 - g) * 300}px) rotate(-3deg)`, opacity: g }}>
+          <div style={{ background: R.turuncu, color: "white", fontFamily: POP, fontWeight: 900, fontSize: 34, textAlign: "center", padding: "6px 0" }}>ARALIK</div>
+          <div style={{ fontFamily: POP, fontWeight: 900, fontSize: 130, color: R.lacivert, textAlign: "center", lineHeight: 1.1 }}>6</div>
+          <div style={{ fontFamily: POP, fontWeight: 800, fontSize: 30, color: R.lacivert, textAlign: "center", paddingBottom: 10 }}>PAZAR</div>
         </div>
-        <Bas g={sp(t, n("n6") + 1.0)} boy={130} renk={R.lacivert}>ANKARA</Bas>
-        <Bas g={sp(t, n("n6") + 2.2)} boy={58}>e-ticaretin farklı bir yüzü</Bas>
-      </Orta>
+        <div style={{ fontFamily: POP, lineHeight: 1.0, opacity: sp(t, n("n6") + 1.0), transform: `translateX(${(1 - sp(t, n("n6") + 1.0)) * 120}px)` }}>
+          <div style={{ display: "flex", alignItems: "center", gap: 10 }}><Ikon tip="pin" boy={80} /><div style={{ fontWeight: 900, fontSize: 96, color: "white" }}>ANKARA</div></div>
+          <div style={{ fontWeight: 700, fontSize: 40, color: R.turuncu, marginTop: 10 }}>e-ticaretin farklı yüzü</div>
+        </div>
+      </div>
     </>);
   } },
   // 7 — stoksuz, ürünsüz başla
@@ -165,18 +182,18 @@ const SAHNELER: Sahne[] = [
         </div>; })}
     </>);
   } },
-  // 11 — 3 saatini ayır, soru işaretleri dağılır
+  // 11 — 3 saatini ayır: önceki etkinlikten sahne görüntüsü (b-roll) + 3 SAAT
   { bas: n("n11") - 0.1, son: n("n12") - 0.1, render: (t) => {
-    const d = interpolate(t, [n("n11") + 1.6, n("n11") + 3.2], [0, 1], { ...kl, easing: Easing.in(Easing.cubic) });
+    const d = interpolate(t, [n("n11") + 1.8, n("n11") + 3.4], [0, 1], { ...kl, easing: Easing.in(Easing.cubic) });
     return (<>
-      <Zemin t={t} ton="turuncu" />
-      {Array.from({ length: 9 }).map((_, i) => { const a = (i / 9) * Math.PI * 2, r = 330 + d * 700;
-        return <div key={i} style={{ position: "absolute", left: 540 + Math.cos(a) * r - 40, top: 760 + Math.sin(a) * r * 0.8 - 60, fontFamily: POP, fontWeight: 900, fontSize: 110, color: R.lacivert, opacity: 1 - d, transform: `rotate(${(i - 4) * 12 + d * 200}deg)` }}>?</div>; })}
-      <Orta y={560} gap={20}>
-        <div style={{ transform: `scale(${sp(t, n("n11"), 9)})` }}><Ikon tip="saat" boy={200} renk={R.lacivert} /></div>
-        <Bas g={sp(t, n("n11") + 0.2)} boy={110} renk={R.lacivert}>3 SAAT</Bas>
-        <Bas g={sp(t, n("n11") + 1.8)} boy={60}>soru işaretlerini<br />birlikte giderelim</Bas>
-      </Orta>
+      <Zemin t={t} />
+      <Broll dosya="broll/sahne.mp4" bas={n("n11") - 0.1} hiz={0.72} y={290} etiket="SORULARIN CEVAP BULDUĞU YER" t={t} />
+      {Array.from({ length: 7 }).map((_, i) => { const a = (i / 7) * Math.PI * 2, r = 330 + d * 600;
+        return <div key={i} style={{ position: "absolute", left: 540 + Math.cos(a) * r - 30, top: 1200 + Math.sin(a) * r * 0.22 - 40, fontFamily: POP, fontWeight: 900, fontSize: 64, color: R.turuncu, opacity: (1 - d) * 0.9, transform: `rotate(${(i - 3) * 14 + d * 200}deg)` }}>?</div>; })}
+      <div style={{ position: "absolute", top: 900, left: 80, width: 920, display: "flex", flexDirection: "column", alignItems: "center", gap: 10 }}>
+        <div style={{ display: "flex", alignItems: "center", gap: 20, transform: `scale(${sp(t, n("n11"), 9)})` }}><Ikon tip="saat" boy={130} /><div style={{ fontFamily: POP, fontWeight: 900, fontSize: 120, color: "white" }}>3 SAAT</div></div>
+        <Bas g={sp(t, n("n11") + 1.9)} boy={54} renk={R.turuncu}>soru işaretlerini birlikte giderelim</Bas>
+      </div>
     </>);
   } },
   // 12 — başvurun alındı + etkinlik kartı
