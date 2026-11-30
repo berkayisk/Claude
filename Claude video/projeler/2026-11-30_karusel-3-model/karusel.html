@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<style>
+@font-face { font-family: P; font-weight: 600; src: url(girdiler/fonts/Poppins-SemiBold.ttf); }
+@font-face { font-family: P; font-weight: 700; src: url(girdiler/fonts/Poppins-Bold.ttf); }
+@font-face { font-family: P; font-weight: 800; src: url(girdiler/fonts/Poppins-ExtraBold.ttf); }
+@font-face { font-family: P; font-weight: 900; src: url(girdiler/fonts/Poppins-Black.ttf); }
+:root { --lac:#021A3B; --kart:#0B1A33; --tur:#F67102; --krem:#F4F1E2; --yesil:#2ED47A; --pembe:#E6245E; --soluk:#8FA0BF; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #222; }
+section { width: 1080px; height: 1350px; position: relative; overflow: hidden; font-family: P, sans-serif; color: white;
+  background: radial-gradient(ellipse at 50% 20%, #0d2a55 0%, var(--lac) 70%); padding: 120px 110px 150px; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+section.kapak { justify-content: flex-start; }
+section.tur { align-items: stretch; }
+section > * { flex: none; }
+section.krem { background: linear-gradient(180deg, var(--krem), #e9e3cc); color: var(--lac); }
+section.tur { background: linear-gradient(160deg, #ff8a1f 0%, var(--tur) 55%, #d65a00 100%); }
+.alt { position: absolute; left: 120px; right: 120px; bottom: 60px; display: flex; justify-content: space-between; font-weight: 700; font-size: 30px; opacity: .75; }
+.no { background: rgba(255,255,255,.12); border-radius: 999px; padding: 4px 20px; }
+.krem .no { background: rgba(2,26,59,.08); }
+.rozet { display: inline-block; background: var(--tur); color: white; font-weight: 800; font-size: 34px; letter-spacing: 3px; border-radius: 999px; padding: 10px 30px; }
+h1 { font-weight: 900; font-size: 110px; line-height: 1.0; letter-spacing: -2px; }
+h2 { font-weight: 900; font-size: 104px; line-height: 1.02; letter-spacing: -1px; margin-top: 30px; }
+p { font-weight: 600; font-size: 48px; line-height: 1.35; margin-top: 34px; }
+.vurgu { color: var(--tur); }
+.arti, .eksi { display: flex; gap: 22px; align-items: flex-start; font-weight: 700; font-size: 44px; line-height: 1.3; margin-top: 34px; padding: 30px 34px; width: 100%; border-radius: 26px; }
+.arti { background: rgba(46,212,122,.14); border: 3px solid rgba(46,212,122,.6); }
+.eksi { background: rgba(230,36,94,.12); border: 3px solid rgba(230,36,94,.55); }
+.isaret { flex: none; width: 54px; height: 54px; border-radius: 27px; display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 36px; }
+.arti .isaret { background: var(--yesil); color: #06301b; } .eksi .isaret { background: var(--pembe); }
+.buyuknum { position: absolute; right: 70px; top: 40px; font-weight: 900; font-size: 360px; line-height: 1; color: rgba(255,255,255,.06); }
+table { width: 100%; table-layout: fixed; border-collapse: separate; border-spacing: 0 14px; margin-top: 40px; }
+th { font-weight: 800; font-size: 30px; width: 25%; color: var(--soluk); text-align: center; padding-bottom: 6px; }
+td { background: var(--kart); font-weight: 800; font-size: 36px; height: 120px; text-align: center; padding: 26px 8px; }
+td:first-child { text-align: left; padding-left: 28px; border-radius: 22px 0 0 22px; color: white; }
+td:last-child { border-radius: 0 22px 22px 0; }
+td.iyi { color: var(--yesil); } td.kotu { color: var(--pembe); } td.orta { color: #FFC247; }
+th.yeni, td.yeni { box-shadow: inset 0 0 0 0 transparent; }
+.karar { width: 100%; display: flex; align-items: center; gap: 26px; background: var(--kart); border-radius: 28px; padding: 30px 34px; margin-top: 26px; }
+.karar .k { flex: 1; font-weight: 700; font-size: 42px; line-height: 1.3; }
+.karar .ok { font-weight: 900; font-size: 50px; color: var(--tur); }
+.karar .m { font-weight: 900; font-size: 42px; color: var(--tur); width: 300px; text-align: right; }
+</style></head><body>
+
+<!-- 1 KAPAK -->
+<section class="kapak">
+  <img src="girdiler/kisi.png" style="position:absolute; right:-150px; bottom:-40px; height:900px; filter: drop-shadow(0 30px 60px rgba(0,0,0,.6));">
+  <div style="position:absolute; inset:0; background: linear-gradient(90deg, rgba(2,26,59,.95) 0%, rgba(2,26,59,.75) 45%, rgba(2,26,59,0) 75%);"></div>
+  <div style="position:relative; margin-top: 60px; max-width: 640px;">
+    <div class="rozet">BABALAR GİBİ E-TİCARET</div>
+    <h1 style="margin-top: 50px;">E-TİCARETE<br>BAŞLAMANIN<br><span class="vurgu">3 YOLU</span></h1>
+    <p style="font-size: 44px;">Hangisi sana uygun?<br>Kaydet, sonra karar ver.</p>
+  </div>
+  <div class="alt"><span>@sifirdansatisa</span><span class="no">1/8 →</span></div>
+</section>
+
+<!-- 2 MESELE -->
+<section>
+  <div class="rozet">ÖNCE BUNU BİL</div>
+  <h2>İlk karar<br><span class="vurgu">ürün değil.</span></h2>
+  <p>Çoğu kişi <b>"ne satayım?"</b> diye başlar.</p>
+  <p>Asıl ilk soru:<br><span class="vurgu" style="font-weight:900; font-size:56px;">hangi modelle satacaksın?</span></p>
+  <div class="alt"><span>@sifirdansatisa</span><span class="no">2/8</span></div>
+</section>
+
+<!-- 3 GELENEKSEL -->
+<section>
+  <div class="buyuknum">1</div>
+  <div class="rozet">YOL 1</div>
+  <h2>GELENEKSEL<br>MODEL</h2>
+  <p>Ürünü alırsın, depolarsın, kendin gönderirsin.</p>
+  <div class="arti"><div class="isaret">+</div><div>Tam kontrol, kendi markan</div></div>
+  <div class="eksi"><div class="isaret">–</div><div>Yüksek sermaye, stok riski, depo ve kargo yükü</div></div>
+  <div class="alt"><span>@sifirdansatisa</span><span class="no">3/8</span></div>
+</section>
+
+<!-- 4 DROPSHIPPING -->
+<section>
+  <div class="buyuknum">2</div>
+  <div class="rozet">YOL 2</div>
+  <h2>KLASİK<br>DROPSHIPPING</h2>
+  <p>Stok tutmazsın, sipariş gelince tedarikçi gönderir.</p>
+  <div class="arti"><div class="isaret">+</div><div>Düşük başlangıç sermayesi</div></div>
+  <div class="eksi"><div class="isaret">–</div><div>Tedarikçiyi, mağazayı, ödemeyi kendin kurarsın; kargo süresi ve kalite senin elinde değil</div></div>
+  <div class="alt"><span>@sifirdansatisa</span><span class="no">4/8</span></div>
+</section>
+
+<!-- 5 YENİ NESİL -->
+<section>
+  <div class="buyuknum">3</div>
+  <div class="rozet">YOL 3</div>
+  <h2>YENİ NESİL<br>MODEL</h2>
+  <p>Stok yok, şirket yok. Mağaza, tedarikçi ve kargo <b>tek panelden.</b></p>
+  <div class="arti"><div class="isaret">+</div><div>Hızlı başlangıç, düşük sermaye</div></div>
+  <div class="eksi"><div class="isaret">–</div><div>Müşteriyi bulmak yine senin işin</div></div>
+  <div class="alt"><span>@sifirdansatisa</span><span class="no">5/8</span></div>
+</section>
+
+<!-- 6 ÖZET TABLO -->
+<section class="krem">
+  <div class="rozet">KAYDET</div>
+  <h2 style="color: var(--lac);">3 MODEL<br>YAN YANA</h2>
+  <table>
+    <tr><th></th><th>Geleneksel</th><th>Dropshipping</th><th style="color:var(--tur)">Yeni nesil</th></tr>
+    <tr><td>Sermaye</td><td class="kotu">Yüksek</td><td class="iyi">Düşük</td><td class="iyi">Düşük</td></tr>
+    <tr><td>Stok</td><td class="kotu">Var</td><td class="iyi">Yok</td><td class="iyi">Yok</td></tr>
+    <tr><td>Şirket</td><td class="kotu">Gerekli</td><td class="kotu">Gerekli</td><td class="iyi">Gerekmez</td></tr>
+    <tr><td>Yönetim</td><td class="kotu">Çok</td><td class="orta">Orta</td><td class="iyi">Az</td></tr>
+  </table>
+  <div class="alt" style="color: var(--lac);"><span>@sifirdansatisa</span><span class="no">6/8</span></div>
+</section>
+
+<!-- 7 KARAR -->
+<section>
+  <div class="rozet">KARAR</div>
+  <h2>HANGİSİ<br><span class="vurgu">SANA UYGUN?</span></h2>
+  <div class="karar" style="margin-top:44px;"><div class="k">Sermayen ve depon varsa</div><div class="m">Geleneksel</div></div>
+  <div class="karar"><div class="k">Tedarikçiyle uğraşabilirsen</div><div class="m">Dropshipping</div></div>
+  <div class="karar"><div class="k">Stoksuz ve hızlı başlamak istiyorsan</div><div class="m">Yeni nesil</div></div>
+  <p style="font-weight:800;">Hepsi herkese uymaz.</p>
+  <div class="alt"><span>@sifirdansatisa</span><span class="no">7/8</span></div>
+</section>
+
+<!-- 8 ÇAĞRI -->
+<section class="tur">
+  <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; height: 100%; text-align:center;">
+    <svg width="230" height="290" viewBox="0 0 100 126"><path d="M10,6 Q10,0 16,0 L84,0 Q90,0 90,6 L90,120 L50,94 L10,120 Z" fill="#021A3B"/></svg>
+    <h1 style="margin-top:50px; color: var(--lac);">KAYDET</h1>
+    <p style="font-weight:800; font-size: 50px; margin-top: 20px;">Başlarken tekrar bak.</p>
+  </div>
+  <div class="alt" style="color: var(--lac);"><span>@sifirdansatisa</span><span class="no">8/8</span></div>
+</section>
+
+</body></html>
