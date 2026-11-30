@@ -4,76 +4,76 @@
    "k": "n1",
    "metin": "E-ticarete başlamak istiyorsun ama seni durduran bir şeyler var, değil mi?",
    "bas": 0.12,
-   "son": 3.337
+   "son": 4.545
   },
   {
    "k": "n2",
    "metin": "Belki sermayen yok.",
-   "bas": 3.587,
-   "son": 4.857
+   "bas": 4.795,
+   "son": 6.143
   },
   {
    "k": "n3",
    "metin": "Belki satacak bir ürünün.",
-   "bas": 5.007,
-   "son": 6.279
+   "bas": 6.293,
+   "son": 7.537
   },
   {
    "k": "n4",
    "metin": "Belki de nereden başlayacağını bilmiyorsun.",
-   "bas": 6.429,
-   "son": 8.459
+   "bas": 7.687,
+   "son": 9.988
   },
   {
    "k": "n5",
    "metin": "Peki, bunların düşündüğün kadar büyük engeller olmadığını söylesek?",
-   "bas": 8.759,
-   "son": 11.834
+   "bas": 10.288,
+   "son": 14.122
   },
   {
    "k": "n6",
    "metin": "Altı Aralık'ta, Ankara'da sana e-ticaretin farklı bir yüzünü göstereceğiz.",
-   "bas": 12.134,
-   "son": 15.851
+   "bas": 14.422,
+   "son": 19.371
   },
   {
    "k": "n7",
    "metin": "Stok tutmadan, kendi ürünün olmadan nasıl başlayabileceğini,",
-   "bas": 16.001,
-   "son": 19.382
+   "bas": 19.521,
+   "son": 23.456
   },
   {
    "k": "n8",
    "metin": "ve bir günde kendi mağazana nasıl sahip olabileceğini anlatacağız.",
-   "bas": 19.532,
-   "son": 23.202
+   "bas": 23.606,
+   "son": 27.242
   },
   {
    "k": "n9",
    "metin": "Ama mağaza tek başına yetmez.",
-   "bas": 23.452,
-   "son": 25.126
+   "bas": 27.492,
+   "son": 29.077
   },
   {
    "k": "n10",
    "metin": "Müşteriyi nasıl bulacağını, sosyal medyayı nasıl kullanacağını ve satışa giden yolu da adım adım konuşacağız.",
-   "bas": 25.276,
-   "son": 30.963
+   "bas": 29.227,
+   "son": 35.903
   },
   {
    "k": "n11",
    "metin": "Üç saatini ayır. Aylardır kafandaki soru işaretlerini birlikte giderelim.",
-   "bas": 31.263,
-   "son": 35.346
+   "bas": 36.203,
+   "son": 41.074
   },
   {
    "k": "n12",
    "metin": "Başvurun alındı. Altı Aralık Pazar, saat on dörtte, ODTÜ Teknokent'te görüşmek üzere!",
-   "bas": 35.696,
-   "son": 40.902
+   "bas": 41.424,
+   "son": 47.113
   }
  ],
- "bitis": 41.6,
+ "bitis": 47.81,
  "ses": "ses.wav",
- "takipTik": 37.7
+ "takipTik": 43.42
 }

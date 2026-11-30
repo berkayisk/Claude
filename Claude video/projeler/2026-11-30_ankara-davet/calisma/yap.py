@@ -7,7 +7,7 @@ BOSLUK = {"n2": 0.25, "n5": 0.3, "n6": 0.3, "n9": 0.25, "n11": 0.3, "n12": 0.35}
 VARSAYILAN = 0.15
 VO = "calisma/vo_hizli"   # seslendirme 1,18x (kullanıcı: daha hızlı anlatmalı)
 
-def hizli(HIZ=1.10):   # davet videosu: biraz daha sakin tempo
+def hizli(HIZ=1.0):   # ElevenLabs Doğa sesi doğal hızında (kullanıcı seçimi)
     os.makedirs(VO, exist_ok=True); D = json.load(open("calisma/vo/sureler.json")); Y = {}
     for k, v in D.items():
         h = {"n12": 1.0}.get(k, HIZ)   # son satır (tarih/yer) normal hızda: 1,10x'te "ODTÜ" → "Ottu" duyuluyor
