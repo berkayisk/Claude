@@ -1,4 +1,4 @@
-# @eticaretteperdearkasi — 30 günlük yayın (2–31 Aralık 2026)
+# @eticaretteperdearkasi — 30 günlük yayın (1–30 Aralık 2026; takvim 1 gün öne kaydı)
 
 Kullanıcı kararı (2026-12-01): her gün 18.00 (İstanbul) paylaşım; tek günler Reels + karusel, çift günler sadece Reels
 (ızgara: Reels · Karusel · Reels). Her gün 15.00'a kadar hazır → kullanıcıya onaya gönder → onay gelirse 18.00'da paylaş.
@@ -30,3 +30,7 @@ Onay yoksa PAYLAŞMA, kullanıcıya bildir. Takvim: `takvim.json` (durum: plan �
 
 ## Ses kararı (2026-12-01)
 Kullanıcı 66 sn temiz kayıt gönderdi → ElevenLabs IVC "Berkay Işık (klon)" voice_id lPN1bl0fmYkwfPrYJaMk (kredi harcamaz). eleven_ses.py varsayılanı Berkay. Sonra vazgeçildi: yayın sesi Doğa (2026-12-01).
+
+## Takvim kayması (2026-12-01)
+Kullanıcı karuseli 1 Aralık'ta paylattı, Reels'i de 1 Aralık 18.00'de istedi → gün N = (1 Aralık + N−1). takvim.json tarihleri güncellendi; 31 Aralık boş.
+Gün 1 Reels paylaşımı: tek seferlik hatırlatma (send_later) 1 Aralık 18.00.
