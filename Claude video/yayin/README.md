@@ -22,3 +22,8 @@ Onay yoksa PAYLAŞMA, kullanıcıya bildir. Takvim: `takvim.json` (durum: plan �
 - durum=onaylandi ise: Windsor instagram create_video_post (video_url, cover_url, caption) → karusel günü create_carousel_post
   (image_urls, caption) → sabitlenmiş yorumu create_comment ile ekle (sabitleme API'de yok: kullanıcıya hatırlat). durum=paylasildi.
 - Değilse paylaşma; kullanıcıya "onay gelmedi, paylaşılmadı" de.
+
+## Zamanlanmış görevler (bu oturuma bağlı)
+- Üretim: trig_014owYWEV5f9VjQ9d2E7VPZW — her gün 12.31 İstanbul, 2–31 Aralık
+- Paylaşım: trig_01CoLrQCbWZzQaQowQA53ntR — her gün ~18.00 İstanbul (sunucu 18.02 olarak planladı), 2–31 Aralık
+- ElevenLabs kotası: 40.000 karakter/ay, 1 Aralık itibarıyla 4.725 kullanıldı, sıfırlanma 26 Aralık.
