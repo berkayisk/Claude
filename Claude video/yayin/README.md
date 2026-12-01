@@ -1,0 +1,24 @@
+# @eticaretteperdearkasi — 30 günlük yayın (2–31 Aralık 2026)
+
+Kullanıcı kararı (2026-12-01): her gün 18.00 (İstanbul) paylaşım; tek günler Reels + karusel, çift günler sadece Reels
+(ızgara: Reels · Karusel · Reels). Her gün 15.00'a kadar hazır → kullanıcıya onaya gönder → onay gelirse 18.00'da paylaş.
+Onay yoksa PAYLAŞMA, kullanıcıya bildir. Takvim: `takvim.json` (durum: plan → uretildi → onaylandi → paylasildi / atlandi).
+
+## Günlük üretim (12.30 görevi)
+1. `takvim.json`'dan bugünün kaydı. Konu araştırması (WebSearch), her rakam kaynaklı (SENARYO.md'ye kaynak listesi).
+2. Reels: 25–30 sn (ilk rapor dersi: izleme 13–19 sn), ilk 1 sn rakam/çatışma, tek kolay yorum sorusu + "satıcı arkadaşına gönder".
+   Şablon: `projeler/2026-11-28_spanx-tek-urun` (Berkay karakteri, CEKIMLER + kam, GUVENLI güvenli bölge, calisma/yap.py).
+   Proje klasörü: `projeler/<tarih>_g<NN>-<kısa-ad>/`. Ses: kullanıcının klonu (araclar/berkay_ses.py, VO 1,18x);
+   ElevenLabs'te kullanıcının kendi IVC klonu oluşturulursa ona geç (araclar/eleven_ses.py --ses ...).
+3. Kapak: Hesap.tsx tarzı Reels kapağı (1080x1920) → JPEG.
+4. Karusel günleri: `projeler/2026-11-30_karusel-3-model/karusel.html` şablonu, 6–9 slayt 1080x1350, kanal renkleri değil
+   perde arkası hesabının renkleri; **JPEG** (Instagram karusel JPEG ister). Handle: @eticaretteperdearkasi.
+5. Açıklama + sabitlenmiş yorum (3 hashtag), `yayin/<tarih>/paket.json` (reels_caption, karusel_caption, yorum).
+6. Yayın dosyaları `yayin/<tarih>/` (reel.mp4 ≤ ~15 MB, kapak.jpg, k01.jpg…) → commit + push (depo herkese açık;
+   Instagram için genel URL: https://raw.githubusercontent.com/berkayisk/claude/claude/remotion-ffmpeg-video-wnswa7/Claude%20video/yayin/<tarih>/<dosya>).
+7. SendUserFile ile video + kapak + karusel + açıklamaları gönder, "onay" iste. takvim durum=uretildi.
+
+## Paylaşım (18.00 görevi)
+- durum=onaylandi ise: Windsor instagram create_video_post (video_url, cover_url, caption) → karusel günü create_carousel_post
+  (image_urls, caption) → sabitlenmiş yorumu create_comment ile ekle (sabitleme API'de yok: kullanıcıya hatırlat). durum=paylasildi.
+- Değilse paylaşma; kullanıcıya "onay gelmedi, paylaşılmadı" de.

@@ -28,3 +28,7 @@ projeler/*/out/*
 # proje ses varlıkları (müzik lisansı yeniden dağıtıma izin vermez)
 projeler/*/audio/muzik/
 projeler/*/girdiler/fonts/
+
+# 30 günlük yayın paketleri (Instagram'a genel URL ile verilir)
+!yayin/
+!yayin/**
