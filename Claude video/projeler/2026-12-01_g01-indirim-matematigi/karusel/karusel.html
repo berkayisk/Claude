@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<style>
+@font-face { font-family: P; font-weight: 600; src: url(../girdiler/fonts/Poppins-SemiBold.ttf); }
+@font-face { font-family: P; font-weight: 700; src: url(../girdiler/fonts/Poppins-Bold.ttf); }
+@font-face { font-family: P; font-weight: 800; src: url(../girdiler/fonts/Poppins-ExtraBold.ttf); }
+@font-face { font-family: P; font-weight: 900; src: url(../girdiler/fonts/Poppins-Black.ttf); }
+/* @eticaretteperdearkasi paleti: gece laciverti + turuncu + krem */
+:root { --zemin:#141a2e; --kart:#1f2740; --tur:#FF8A1F; --krem:#FFF6E8; --yesil:#2ED47A; --kirmizi:#FF5A5A; --soluk:#9fb3cc; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+section { width: 1080px; height: 1350px; position: relative; overflow: hidden; font-family: P, sans-serif; color: white;
+  background: radial-gradient(ellipse at 50% 15%, #26315a 0%, var(--zemin) 70%); padding: 120px 110px 150px;
+  display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+section.tur { background: linear-gradient(160deg, #ff9a3c 0%, var(--tur) 55%, #e8650a 100%); color: #141a2e; }
+.alt { position: absolute; left: 110px; right: 110px; bottom: 60px; display: flex; justify-content: space-between; font-weight: 700; font-size: 30px; opacity: .75; }
+.no { background: rgba(255,255,255,.12); border-radius: 999px; padding: 4px 20px; }
+.tur .no { background: rgba(20,26,46,.12); }
+.rozet { display: inline-block; background: var(--tur); color: #141a2e; font-weight: 900; font-size: 34px; letter-spacing: 2px; border-radius: 999px; padding: 10px 30px; }
+h1 { font-weight: 900; font-size: 112px; line-height: 1.0; letter-spacing: -2px; }
+h2 { font-weight: 900; font-size: 96px; line-height: 1.03; letter-spacing: -1px; margin-top: 30px; }
+p { font-weight: 600; font-size: 48px; line-height: 1.35; margin-top: 34px; }
+.vurgu { color: var(--tur); }
+.num { position: absolute; right: 60px; top: 30px; font-weight: 900; font-size: 380px; line-height: 1; color: rgba(255,138,31,.12); }
+.ipucu { width: 100%; margin-top: 40px; background: var(--kart); border-left: 12px solid var(--tur); border-radius: 22px; padding: 30px 34px; font-weight: 700; font-size: 42px; line-height: 1.3; }
+.ipucu b { color: var(--tur); }
+.kaynak { margin-top: 26px; font-weight: 600; font-size: 28px; color: var(--soluk); }
+.liste { width: 100%; margin-top: 30px; }
+.liste div { display: flex; align-items: center; gap: 22px; font-weight: 800; font-size: 44px; padding: 14px 0; border-bottom: 3px solid rgba(20,26,46,.15); }
+.liste span { flex: none; width: 64px; height: 64px; border-radius: 32px; background: #141a2e; color: var(--tur); display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 36px; }
+</style></head><body>
+
+<section>
+  <div class="rozet">SATICI İÇİN</div>
+  <h1 style="margin-top:50px;">ÜRÜN<br>SAYFANDA<br>OLMASI<br>GEREKEN<br><span class="vurgu">7 ŞEY</span></h1>
+  <p>Biri eksikse müşteri sepetten çıkıyor.</p>
+  <div class="alt"><span>@eticaretteperdearkasi</span><span class="no">1/10 →</span></div>
+</section>
+
+<section>
+  <div class="rozet">NEDEN ÖNEMLİ?</div>
+  <h2>Her 10 sepetten<br><span class="vurgu">7'si terk ediliyor.</span></h2>
+  <p>Müşteri ürününü beğendi, sepete ekledi… ve gitti. Çoğu zaman sebep ürün değil, <b>sayfadaki eksik.</b></p>
+  <div class="kaynak">Ortalama sepet terk oranı %70,22 · Baymard Institute (50 araştırmanın ortalaması)</div>
+  <div class="alt"><span>@eticaretteperdearkasi</span><span class="no">2/10</span></div>
+</section>
+
+<section>
+  <div class="num">1</div>
+  <div class="rozet">1</div>
+  <h2>Net bir<br>ürün başlığı</h2>
+  <p>Ne olduğu, kime uygun ve en önemli özelliği tek satırda.</p>
+  <div class="ipucu">"Kadın Mont" değil<br><b>"Su Geçirmez Kadın Mont, Kapüşonlu, 0 °C'ye Kadar"</b></div>
+  <div class="alt"><span>@eticaretteperdearkasi</span><span class="no">3/10</span></div>
+</section>
+
+<section>
+  <div class="num">2</div>
+  <div class="rozet">2</div>
+  <h2>En az 5<br>fotoğraf</h2>
+  <p>Müşteri ürüne dokunamaz; fotoğraf onun eli.</p>
+  <div class="ipucu">Ön · arka · yakın detay · <b>ölçek</b> (elde, üstte) · <b>kullanım anı</b></div>
+  <div class="alt"><span>@eticaretteperdearkasi</span><span class="no">4/10</span></div>
+</section>
+
+<section>
+  <div class="num">3</div>
+  <div class="rozet">3</div>
+  <h2>Özellik değil,<br><span class="vurgu">fayda</span></h2>
+  <p>Müşteri malzemeyi değil, hayatına ne kattığını alır.</p>
+  <div class="ipucu">"10.000 mAh batarya" değil<br><b>"Telefonunu 2 kez tam şarj eder"</b></div>
+  <div class="alt"><span>@eticaretteperdearkasi</span><span class="no">5/10</span></div>
+</section>
+
+<section>
+  <div class="num">4</div>
+  <div class="rozet">4</div>
+  <h2>Toplam fiyat,<br><span class="vurgu">sürpriz yok</span></h2>
+  <p>Kargo ve ek ücretler en başta görünsün.</p>
+  <div class="ipucu">Sepet terkinin en büyük nedeni: <b>ödemede ortaya çıkan ek maliyetler</b> (kargo, vergi, ücret).</div>
+  <div class="kaynak">Baymard Institute, sepet terk nedenleri araştırması</div>
+  <div class="alt"><span>@eticaretteperdearkasi</span><span class="no">6/10</span></div>
+</section>
+
+<section>
+  <div class="num">5</div>
+  <div class="rozet">5</div>
+  <h2>Teslim<br>süresi</h2>
+  <p>Müşterinin aklındaki soru: <b>"Ne zaman elimde?"</b></p>
+  <div class="ipucu">"1–3 iş günü" yerine <b>"Bugün siparişte Perşembe kapında"</b></div>
+  <div class="alt"><span>@eticaretteperdearkasi</span><span class="no">7/10</span></div>
+</section>
+
+<section>
+  <div class="num">6</div>
+  <div class="rozet">6</div>
+  <h2>Gerçek<br>yorumlar</h2>
+  <p>Müşteri seni değil, senden alanı dinler.</p>
+  <div class="ipucu">İlk siparişlerden sonra yorum iste; <b>fotoğraflı yorumları</b> en üste çıkar.</div>
+  <div class="alt"><span>@eticaretteperdearkasi</span><span class="no">8/10</span></div>
+</section>
+
+<section>
+  <div class="num">7</div>
+  <div class="rozet">7</div>
+  <h2>Kısa ve görünür<br><span class="vurgu">iade koşulu</span></h2>
+  <p>"Ya olmazsa?" korkusunu satın almadan önce çöz.</p>
+  <div class="ipucu"><b>"14 gün içinde ücretsiz iade"</b> gibi tek cümle, sepete ekle düğmesinin yanında.</div>
+  <div class="alt"><span>@eticaretteperdearkasi</span><span class="no">9/10</span></div>
+</section>
+
+<section class="tur">
+  <h2 style="margin-top:0; color:#141a2e;">KONTROL<br>LİSTESİ</h2>
+  <div class="liste">
+    <div><span>1</span>Net başlık</div>
+    <div><span>2</span>En az 5 fotoğraf</div>
+    <div><span>3</span>Fayda odaklı açıklama</div>
+    <div><span>4</span>Kargo dahil net fiyat</div>
+    <div><span>5</span>Teslim tarihi</div>
+    <div><span>6</span>Gerçek yorumlar</div>
+    <div><span>7</span>Görünür iade koşulu</div>
+  </div>
+  <p style="font-weight:900; font-size:52px;">📌 Kaydet, sayfanı kontrol et.</p>
+  <div class="alt" style="color:#141a2e;"><span>@eticaretteperdearkasi</span><span class="no">10/10</span></div>
+</section>
+</body></html>

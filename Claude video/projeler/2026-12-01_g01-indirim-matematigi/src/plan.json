@@ -1,0 +1,55 @@
+{
+ "vo": [
+  {
+   "k": "n1",
+   "metin": "Yüzde otuz indirim yaptın. Aynı kârı almak için kaç kat fazla satman gerekiyor?",
+   "bas": 0.12,
+   "son": 4.509
+  },
+  {
+   "k": "n2",
+   "metin": "Diyelim ki yüz liralık ürününün, kırk lirası kâr.",
+   "bas": 4.659,
+   "son": 7.508
+  },
+  {
+   "k": "n3",
+   "metin": "Yüzde otuz indirimle fiyat yetmiş liraya iniyor, kârın on liraya düşüyor.",
+   "bas": 7.628,
+   "son": 11.739
+  },
+  {
+   "k": "n4",
+   "metin": "Eski kârı yakalamak için, tam dört kat satman lazım.",
+   "bas": 11.889,
+   "son": 15.254
+  },
+  {
+   "k": "n5",
+   "metin": "Yüzde yirmi indirimde iki kat. Yüzde otuz beşte, sekiz kat.",
+   "bas": 15.454,
+   "son": 18.651
+  },
+  {
+   "k": "n6",
+   "metin": "Yani indirimi rakibine göre değil, kendi kâr marjına göre yap.",
+   "bas": 18.851,
+   "son": 22.126
+  },
+  {
+   "k": "n7",
+   "metin": "Sen en son yüzde kaç indirim yaptın? Yaz, birlikte hesaplayalım.",
+   "bas": 22.376,
+   "son": 25.742
+  },
+  {
+   "k": "n8",
+   "metin": "E-ticaretin perde arkası için, beni de takip et.",
+   "bas": 25.942,
+   "son": 28.789
+  }
+ ],
+ "bitis": 29.49,
+ "ses": "ses.wav",
+ "takipTik": 28.0
+}

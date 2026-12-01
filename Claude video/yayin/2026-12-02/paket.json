@@ -1,0 +1,24 @@
+{
+ "tarih": "2026-12-02",
+ "reels_caption": "%30 indirim yaptın. Aynı kârı almak için kaç kat satman lazım? 👇\n\n100 ₺'lik ürününün 40 ₺'si kâr olsun.\n%30 indirimle fiyat 70 ₺'ye iner, kârın 10 ₺'ye düşer.\nEski kârı yakalamak için 4 kat satmalısın.\n\n📊 Kâr marjın %40 iken:\n%20 indirim → 2 kat satış\n%30 indirim → 4 kat satış\n%35 indirim → 8 kat satış\n\nFormül: gereken satış = marj ÷ (marj − indirim)\n(ürün maliyetin değişmediği varsayımıyla)\n\nİndirimi rakibine göre değil, kendi kâr marjına göre yap.\n\nSen en son yüzde kaç indirim yaptın? Yorumlara yaz, birlikte hesaplayalım 💬\n📤 İndirime girmek üzere olan satıcı arkadaşına gönder.\n\n#eticaret #indirim #kârmarjı",
+ "reels_yorum": "Kendi rakamınla hesapla: kâr marjını ve indirim oranını yaz, kaç kat satman gerektiğini söyleyeyim 👇",
+ "karusel_caption": "Ürünün iyi ama satmıyor mu? Önce ürün sayfana bak 👇\n\nOnline alışverişte her 10 sepetten 7'si terk ediliyor (Baymard Institute). Çoğu zaman sebep ürün değil, sayfadaki eksik.\n\n1️⃣ Net başlık\n2️⃣ En az 5 fotoğraf\n3️⃣ Özellik değil fayda\n4️⃣ Kargo dahil net fiyat\n5️⃣ Teslim tarihi\n6️⃣ Gerçek yorumlar\n7️⃣ Görünür iade koşulu\n\n📌 Kaydet, ürün sayfanı bu listeyle kontrol et.\nSende hangisi eksik? Numarasını yorumlara yaz 💬\n\n#eticaret #ürünsayfası #satış",
+ "karusel_alt_text": "Ürün sayfasında olması gereken 7 şey: net başlık, en az 5 fotoğraf, fayda odaklı açıklama, kargo dahil net fiyat, teslim tarihi, gerçek yorumlar, görünür iade koşulu.",
+ "karusel": [
+  "k01.jpg",
+  "k02.jpg",
+  "k03.jpg",
+  "k04.jpg",
+  "k05.jpg",
+  "k06.jpg",
+  "k07.jpg",
+  "k08.jpg",
+  "k09.jpg",
+  "k10.jpg"
+ ],
+ "kaynaklar": [
+  "Baymard Institute — ortalama sepet terk oranı %70,22 (50 araştırma): https://baymard.com/lists/cart-abandonment-rate",
+  "Baymard — sepet terk nedenleri, ek maliyetler 1 numara: https://baymard.com/blog/cart-abandonment-rate-statistics",
+  "İndirim matematiği: gereken satış çarpanı = m/(m−d), m=kâr marjı, d=indirim (fiyata oranla), maliyet sabit."
+ ]
+}
