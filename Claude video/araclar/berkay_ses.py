@@ -53,6 +53,7 @@ def sayi_yazi(n):
 
 def norm(x):
     x = x.replace("İ", "i").replace("I", "ı").lower().replace("-", " ").replace("â", "a").replace("î", "i").replace("û", "u")
+    x = re.sub(r"%\s*(\d+)", r"yüzde \1", x)            # Whisper "yüzde otuz" → "%30" yazar
     x = re.sub(r"(\d+)[.,](\d+)", r"\1 \2", x)          # 99.99 / 99,99 -> iki sayı
     x = re.sub(r"\d+", lambda m: sayi_yazi(m.group()), x)
     return re.sub(r"[^a-zçğıöşü ]", "", x).split()

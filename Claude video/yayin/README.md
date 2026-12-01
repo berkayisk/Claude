@@ -27,3 +27,6 @@ Onay yoksa PAYLAŞMA, kullanıcıya bildir. Takvim: `takvim.json` (durum: plan �
 - Üretim: trig_014owYWEV5f9VjQ9d2E7VPZW — her gün 12.31 İstanbul, 2–31 Aralık
 - Paylaşım: trig_01CoLrQCbWZzQaQowQA53ntR — her gün ~18.00 İstanbul (sunucu 18.02 olarak planladı), 2–31 Aralık
 - ElevenLabs kotası: 40.000 karakter/ay, 1 Aralık itibarıyla 4.725 kullanıldı, sıfırlanma 26 Aralık.
+
+## Ses kararı (2026-12-01)
+Kullanıcı 66 sn temiz kayıt gönderdi → ElevenLabs IVC "Berkay Işık (klon)" voice_id lPN1bl0fmYkwfPrYJaMk (kredi harcamaz). eleven_ses.py varsayılanı Berkay. 30 günlük yayın bu sesle (kullanıcı deneme sesini onaylarsa).
