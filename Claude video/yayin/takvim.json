@@ -9,14 +9,18 @@
    "tarih": "2026-12-01",
    "reels": "%30 indirim yaptın, kaç kat fazla satmalısın?",
    "karusel": "Ürün sayfanda olması gereken 7 şey",
-   "durum": "onaylandi",
+   "durum": "paylasildi",
    "proje": "projeler/2026-12-01_g01-indirim-matematigi",
    "karusel_durum": "paylasildi",
    "karusel_media_id": "17997128009850650",
    "karusel_paylasim": "2026-12-01 (kullanıcı isteğiyle erken)",
-   "not": "Karusel kullanıcı isteğiyle 1 Aralık'ta paylaşıldı; Reels onay bekliyor (18.00, 2 Aralık).",
+   "not": "Karusel 1 Aralık'ta erken, Reels 1 Aralık 18.00'de paylaşıldı.",
    "klasor": "yayin/2026-12-02",
-   "onay": "2026-12-01 kullanıcı: Reels 1 Aralık 18.00'de paylaşılsın"
+   "onay": "2026-12-01 kullanıcı: Reels 1 Aralık 18.00'de paylaşılsın",
+   "reels_media_id": "18124894613018183",
+   "reels_link": "https://www.instagram.com/reel/DgaQY73KUfA/",
+   "reels_yorum_id": "17958227124317726",
+   "reels_paylasim": "2026-12-01 18:00"
   },
   {
    "gun": 2,
