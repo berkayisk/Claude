@@ -8,8 +8,8 @@ Onay yoksa PAYLAŞMA, kullanıcıya bildir. Takvim: `takvim.json` (durum: plan �
 1. `takvim.json`'dan bugünün kaydı. Konu araştırması (WebSearch), her rakam kaynaklı (SENARYO.md'ye kaynak listesi).
 2. Reels: 25–30 sn (ilk rapor dersi: izleme 13–19 sn), ilk 1 sn rakam/çatışma, tek kolay yorum sorusu + "satıcı arkadaşına gönder".
    Şablon: `projeler/2026-11-28_spanx-tek-urun` (Berkay karakteri, CEKIMLER + kam, GUVENLI güvenli bölge, calisma/yap.py).
-   Proje klasörü: `projeler/<tarih>_g<NN>-<kısa-ad>/`. Ses: kullanıcının klonu (araclar/berkay_ses.py, VO 1,18x);
-   ElevenLabs'te kullanıcının kendi IVC klonu oluşturulursa ona geç (araclar/eleven_ses.py --ses ...).
+   Proje klasörü: `projeler/<tarih>_g<NN>-<kısa-ad>/`. Ses: KULLANICI ONAYLI ElevenLabs IVC klonu "Berkay"
+   (`python3 araclar/eleven_ses.py satirlar.json calisma/vo --ses Berkay`, hız 1,0–1,1; yap.py hizli HIZ ayarı).
 3. Kapak: Hesap.tsx tarzı Reels kapağı (1080x1920) → JPEG.
 4. Karusel günleri: `projeler/2026-11-30_karusel-3-model/karusel.html` şablonu, 6–9 slayt 1080x1350, kanal renkleri değil
    perde arkası hesabının renkleri; **JPEG** (Instagram karusel JPEG ister). Handle: @eticaretteperdearkasi.
@@ -29,4 +29,4 @@ Onay yoksa PAYLAŞMA, kullanıcıya bildir. Takvim: `takvim.json` (durum: plan �
 - ElevenLabs kotası: 40.000 karakter/ay, 1 Aralık itibarıyla 4.725 kullanıldı, sıfırlanma 26 Aralık.
 
 ## Ses kararı (2026-12-01)
-Kullanıcı 66 sn temiz kayıt gönderdi → ElevenLabs IVC "Berkay Işık (klon)" voice_id lPN1bl0fmYkwfPrYJaMk (kredi harcamaz). eleven_ses.py varsayılanı Berkay. 30 günlük yayın bu sesle (kullanıcı deneme sesini onaylarsa).
+Kullanıcı 66 sn temiz kayıt gönderdi → ElevenLabs IVC "Berkay Işık (klon)" voice_id lPN1bl0fmYkwfPrYJaMk (kredi harcamaz). eleven_ses.py varsayılanı Berkay. 30 günlük yayın bu sesle — kullanıcı onayladı (2026-12-01).
