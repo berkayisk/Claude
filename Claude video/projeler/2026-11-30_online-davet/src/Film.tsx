@@ -2,7 +2,7 @@ import React from "react";
 import { AbsoluteFill, Audio, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig, Easing, OffthreadVideo, Sequence } from "remotion";
 import plan from "./plan.json";
 
-// Online etkinlik (24 Kasım 21.00, Zoom) davet videosu. Sade hareketli yazı + kodla çizilmiş görseller. Marka adı yok (voice.md).
+// Online etkinlik (Salı 21.00, Zoom) davet videosu. Sade hareketli yazı + kodla çizilmiş görseller. Marka adı yok (voice.md).
 // Kanal renkleri: lacivert + turuncu + krem. Instagram güvenli bölgesi: önemli her şey x 60–950 (ortalı 80–1000), y 250–1500.
 const R = { lacivert: "#021A3B", kart: "#0B1A33", turuncu: "#F67102", krem: "#F4F1E2", pembe: "#E6245E", yesil: "#2ED47A", soluk: "#8FA0BF" };
 const POP = "'PoppinsF', sans-serif";
@@ -140,18 +140,14 @@ const SAHNELER: Sahne[] = [
       </Orta>
     </>);
   } },
-  // 5 — 24 Kasım Salı 21.00, tek bağlantı, canlı yayın (laptop)
+  // 5 — Bu Salı 21.00, tek bağlantı, canlı yayın (laptop)
   { bas: n("n5") - 0.1, son: n("n6") - 0.1, render: (t) => {
     const g = sp(t, n("n5"), 10);
     return (<>
       <Zemin t={t} />
       <Orta y={290} gap={34}>
         <div style={{ display: "flex", gap: 24, alignItems: "center", opacity: g, transform: `translateY(${(1 - g) * -200}px)` }}>
-          <div style={{ width: 230, background: "white", borderRadius: 24, overflow: "hidden" }}>
-            <div style={{ background: R.turuncu, color: "white", fontFamily: POP, fontWeight: 900, fontSize: 34, textAlign: "center", padding: "6px 0" }}>KASIM</div>
-            <div style={{ fontFamily: POP, fontWeight: 900, fontSize: 120, color: R.lacivert, textAlign: "center", lineHeight: 1.1 }}>24</div>
-            <div style={{ fontFamily: POP, fontWeight: 800, fontSize: 30, color: R.lacivert, textAlign: "center", paddingBottom: 8 }}>SALI</div>
-          </div>
+          <div style={{ background: "white", borderRadius: 24, padding: "18px 34px", fontFamily: POP, fontWeight: 900, fontSize: 92, color: R.lacivert, lineHeight: 1 }}>BU<br /><span style={{ color: R.turuncu }}>SALI</span></div>
           <div style={{ display: "flex", alignItems: "center", gap: 14 }}><Ikon tip="saat" boy={110} /><div style={{ fontFamily: POP, fontWeight: 900, fontSize: 110, color: "white" }}>21.00</div></div>
         </div>
         <Laptop g={sp(t, n("n5") + 2.2)} t={t}>
@@ -196,7 +192,7 @@ const SAHNELER: Sahne[] = [
           <div style={{ fontFamily: POP, fontWeight: 900, fontSize: 52, color: "white" }}>ONLINE · CANLI YAYIN</div>
         </div>
         <div style={{ width: 900, background: R.krem, borderRadius: 36, padding: "40px 46px", boxShadow: "0 30px 80px rgba(0,0,0,0.4)", opacity: kart, transform: `translateY(${(1 - kart) * 300}px)` }}>
-          {[["📅", "24 Kasım 2026, Salı"], ["⏰", "21.00"], ["💻", "Zoom · nerede olursan ol"]].map(([e, m], i) => (
+          {[["📅", "Bu Salı"], ["⏰", "21.00"], ["💻", "Zoom · nerede olursan ol"]].map(([e, m], i) => (
             <div key={i} style={{ display: "flex", alignItems: "center", gap: 24, marginBottom: i < 2 ? 26 : 0 }}>
               <div style={{ fontSize: 58 }}>{e}</div><div style={{ fontFamily: POP, fontWeight: 800, fontSize: 50, color: R.lacivert }}>{m}</div></div>))}
         </div>
@@ -208,7 +204,7 @@ const SAHNELER: Sahne[] = [
 ];
 
 // ---------- altyazı (güvenli bölge: alttan 1500'e hizalı) ----------
-const VURGU = ["şehir", "binlerce", "sınırları", "merak", "nereden", "sana", "geliyor", "yirmi", "dört", "kasım", "dokuzda", "tek", "canlı", "yol", "mağazanı", "sorularını", "sistemi", "ilk", "açıklamada", "ekran"];
+const VURGU = ["salı", "şehir", "binlerce", "sınırları", "merak", "nereden", "sana", "geliyor", "yirmi", "dört", "dokuzda", "tek", "canlı", "yol", "mağazanı", "sorularını", "sistemi", "ilk", "açıklamada", "ekran"];
 const Altyazi: React.FC<{ t: number }> = ({ t }) => {
   const v = VOS.find((x) => t >= x.bas - 0.05 && t < x.son + 0.2);
   if (!v) return null;
