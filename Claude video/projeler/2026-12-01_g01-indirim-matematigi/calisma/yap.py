@@ -7,7 +7,7 @@ BOSLUK = {"n2": 0.15, "n4": 0.15, "n5": 0.2, "n6": 0.2, "n7": 0.25, "n8": 0.2}  
 VARSAYILAN = 0.12
 VO = "calisma/vo_hizli"   # seslendirme 1,18x (kullanıcı: daha hızlı anlatmalı)
 
-def hizli(HIZ=1.05):   # Berkay IVC klonu (ElevenLabs), hafif hızlandırma
+def hizli(HIZ=1.1):   # Doğa sesi (kullanıcı kararı 2026-12-01), 30 sn hedefi için hafif hızlandırma
     os.makedirs(VO, exist_ok=True); D = json.load(open("calisma/vo/sureler.json")); Y = {}
     for k, v in D.items():
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"calisma/vo/{k}.wav", "-af", f"atempo={HIZ}", "-ar", "48000", f"{VO}/{k}.wav"], check=True)
@@ -81,7 +81,9 @@ def miks():
     for n, t, g in E: koy(fx[n], max(0, t), g)
     out[:, 0] += vo_bus * db(2.0); out[:, 1] += vo_bus * db(2.0)
     sf.write("calisma/ham_miks.wav", out, SR)
-    subprocess.run(["python3", "../../araclar/loudnorm2.py", "calisma/ham_miks.wav", "calisma/ses_norm.m4a"], check=True)
+    # tepe koruması: loudnorm (linear) tepeyi tutturamazsa -1 dBTP aşılır → önce yumuşak sınırlayıcı
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", "calisma/ham_miks.wav", "-af", "alimiter=limit=0.5:attack=5:release=60:level=disabled", "calisma/ham_miks_l.wav"], check=True)
+    subprocess.run(["python3", "../../araclar/loudnorm2.py", "calisma/ham_miks_l.wav", "calisma/ses_norm.m4a"], check=True)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", "calisma/ses_norm.m4a", "-ar", str(SR), "girdiler/ses.wav"], check=True)
     os.remove("calisma/ses_norm.m4a"); print("ses -> girdiler/ses.wav")
 

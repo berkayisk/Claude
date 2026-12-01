@@ -3,7 +3,7 @@ Kullanım: python3 araclar/eleven_ses.py satirlar.json cikti_klasoru [--ses Doga
 satirlar.json: berkay_ses.py ile aynı biçim ([{"k","metin","yazim"?}]). "yazim" varsa seslendirmeye o gider.
 Her satır Whisper ile birebir doğrulanır (≤4 deneme), baş/son sessizlik kırpılır, 48 kHz mono WAV.
 Çıktı: <k>.wav + sureler.json {k: [metin, süre, skor, whisper, 0]} (yap.py ile uyumlu).
-Sesler: Berkay (kullanıcının kendi IVC klonu, 66 sn temiz kayıt — 2026-12-01, 30 günlük yayının sesi), Doga (derin, net — kullanıcı seçimi 2026-11-30), Emrullah, Fatih, Kadir, Mehmet."""
+Sesler: Berkay (kullanıcının IVC klonu — kullanılmıyor, kullanıcı kararı 2026-12-01), Doga (VARSAYILAN: derin, net — 30 günlük yayının sesi), Emrullah, Fatih, Kadir, Mehmet."""
 import sys, os, json, re, difflib, subprocess, urllib.request, numpy as np, soundfile as sf
 
 SESLER = {"Berkay": "lPN1bl0fmYkwfPrYJaMk", "Doga": "IuRRIAcbQK5AQk1XevPj", "Emrullah": "DpEiQMnL9WxMsymCsjPY", "Fatih": "7VqWGAWwo2HMrylfKrcm",
@@ -22,7 +22,7 @@ def uret(metin, vid, deneme):
                                  headers={"xi-api-key": "proxy-injected", "Content-Type": "application/json"})
     return urllib.request.urlopen(req, timeout=180).read()
 
-def main(girdi, cikti, ses="Berkay"):
+def main(girdi, cikti, ses="Doga"):
     from faster_whisper import WhisperModel
     wm = WhisperModel("mobiuslabsgmbh/faster-whisper-large-v3-turbo", device="cpu", compute_type="int8")
     os.makedirs(cikti, exist_ok=True); vid = SESLER[ses]; d = {}
@@ -49,5 +49,5 @@ def main(girdi, cikti, ses="Berkay"):
         json.dump(d, open(f"{cikti}/sureler.json", "w"), ensure_ascii=False, indent=1)
 
 if __name__ == "__main__":
-    ses = sys.argv[sys.argv.index("--ses") + 1] if "--ses" in sys.argv else "Berkay"
+    ses = sys.argv[sys.argv.index("--ses") + 1] if "--ses" in sys.argv else "Doga"
     main(sys.argv[1], sys.argv[2], ses)

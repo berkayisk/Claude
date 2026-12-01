@@ -4,52 +4,52 @@
    "k": "n1",
    "metin": "Yüzde otuz indirim yaptın. Aynı kârı almak için kaç kat fazla satman gerekiyor?",
    "bas": 0.12,
-   "son": 4.509
+   "son": 4.903
   },
   {
    "k": "n2",
    "metin": "Diyelim ki yüz liralık ürününün, kırk lirası kâr.",
-   "bas": 4.659,
-   "son": 7.508
+   "bas": 5.053,
+   "son": 7.882
   },
   {
    "k": "n3",
    "metin": "Yüzde otuz indirimle fiyat yetmiş liraya iniyor, kârın on liraya düşüyor.",
-   "bas": 7.628,
-   "son": 11.739
+   "bas": 8.002,
+   "son": 12.587
   },
   {
    "k": "n4",
    "metin": "Eski kârı yakalamak için, tam dört kat satman lazım.",
-   "bas": 11.889,
-   "son": 15.254
+   "bas": 12.737,
+   "son": 16.038
   },
   {
    "k": "n5",
    "metin": "Yüzde yirmi indirimde iki kat. Yüzde otuz beşte, sekiz kat.",
-   "bas": 15.454,
-   "son": 18.651
+   "bas": 16.238,
+   "son": 20.224
   },
   {
    "k": "n6",
    "metin": "Yani indirimi rakibine göre değil, kendi kâr marjına göre yap.",
-   "bas": 18.851,
-   "son": 22.126
+   "bas": 20.424,
+   "son": 24.069
   },
   {
    "k": "n7",
    "metin": "Sen en son yüzde kaç indirim yaptın? Yaz, birlikte hesaplayalım.",
-   "bas": 22.376,
-   "son": 25.742
+   "bas": 24.319,
+   "son": 28.046
   },
   {
    "k": "n8",
    "metin": "E-ticaretin perde arkası için, beni de takip et.",
-   "bas": 25.942,
-   "son": 28.789
+   "bas": 28.246,
+   "son": 31.217
   }
  ],
- "bitis": 29.49,
+ "bitis": 31.92,
  "ses": "ses.wav",
- "takipTik": 28.0
+ "takipTik": 30.65
 }
