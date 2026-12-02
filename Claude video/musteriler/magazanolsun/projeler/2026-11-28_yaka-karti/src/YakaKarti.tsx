@@ -285,10 +285,11 @@ export const YakaKartiD3: React.FC<{ ad: string; unvan: string; foto: string }> 
       <svg width={W} height={H} style={{ position: "absolute" }}>
         <defs><clipPath id="d3foto"><path d={`M${cx - D / 2},${cy} A${D / 2},${D / 2} 0 0 0 ${cx + D / 2},${cy} L${cx + D / 2},0 L${cx - D / 2},0 Z`} /></clipPath></defs>
         <Halkalar cx={cx} cy={cy} renk={AH.zemin} r0={D / 2 + 60} adim={86} n={12} kalin={22} op={0.07} />
-        <circle cx={cx} cy={cy} r={D / 2 + 12} fill={AH.zemin} />
-        <circle cx={cx} cy={cy} r={D / 2} fill={AH.halka} />
+        <circle cx={cx} cy={cy} r={D / 2 + 12} fill={L ? "#FF2D6F" : AH.zemin} />
+        <circle cx={cx} cy={cy} r={D / 2} fill={T.halka} />
         <g clipPath="url(#d3foto)"><image href={staticFile(foto)} x={cx - D * 0.5625} y={cy - D / 2 - D * 0.156} width={D * 1.125} height={D * 1.32} preserveAspectRatio="xMidYMid meet" /></g>
-        <rect x={0} y={H - 150} width={W} height={150} fill={AH.zemin} />
+        <rect x={0} y={H - 150} width={W} height={150} fill={L ? "#001435" : AH.zemin} />
+        {L ? <rect x={0} y={H - 150} width={W} height={6} fill="#FF2D6F" /> : null}
       </svg>
       <div style={{ position: "absolute", top: 300, left: 120, fontFamily: POP, lineHeight: 1.02 }}>
         <div style={{ fontWeight: 800, fontSize: 118, color: AH.zemin }}>{ilk}</div>
@@ -301,13 +302,19 @@ export const YakaKartiD3: React.FC<{ ad: string; unvan: string; foto: string }> 
 };
 
 // D3 v2 — açık zemin, fotoğraf ortada, isim altında, unvan + "Mağazanolsun Partner"; desen: halka | dalga | capraz
-export const YakaKartiD3v2: React.FC<{ ad: string; unvan: string; foto: string; ek?: string; desen?: "halka" | "dalga" | "capraz" | "topo" | "zikzak" | "isin" | "m"; mKonum?: "sag" | "sol" | "alt"; mOp?: number }> = ({ ad, unvan, foto, ek = "Mağazanolsun Partner", desen = "halka", mKonum = "sag", mOp = 0.07 }) => {
+export const YakaKartiD3v2: React.FC<{ ad: string; unvan: string; foto: string; ek?: string; desen?: "halka" | "dalga" | "capraz" | "topo" | "zikzak" | "isin" | "m"; mKonum?: "sag" | "sol" | "alt"; mOp?: number; tema?: "acik" | "lacivert" }> = ({ ad, unvan, foto, ek = "Mağazanolsun Partner", desen = "halka", mKonum = "sag", mOp = 0.07, tema = "acik" }) => {
   const W = 1252, H = 1724, D = 560, cx = W / 2, cy = 640;
-  const cizgi = AH.zemin;
+  const L = tema === "lacivert";
+  // lacivert tema (kullanıcı referansı 2026-12-02): gece laciverti zemin, magenta vurgular, beyaz yazı
+  const T = L ? { zemin: "#C60B4F", halka: "#8E0A40", acik: "#001435", ad1: "#FF2D6F", ad2: "#FFFFFF", unvan: "#C9D3EF", m: "#1B3A7A" } : { zemin: AH.zemin, halka: AH.halka, acik: AH.acik, ad1: AH.zemin, ad2: "#2a1420", unvan: "#7a4a5c", m: "" };
+  const cizgi = T.zemin;
   return (
-    <AbsoluteFill style={{ background: AH.acik }}>
+    <AbsoluteFill style={{ background: L ? "radial-gradient(ellipse at 50% 35%, #0a2560 0%, #001435 60%, #000a22 100%)" : AH.acik }}>
       <Font />
       <svg width={W} height={H} style={{ position: "absolute" }}>
+        {L ? <><defs><linearGradient id="lvDalga" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#C60B4F" /><stop offset="1" stopColor="#6e0a3a" /></linearGradient></defs>
+          <path d={`M0,${H - 330} C300,${H - 260} 620,${H - 200} ${W},${H - 300} L${W},${H} L0,${H} Z`} fill="url(#lvDalga)" opacity={0.95} />
+          <path d={`M0,${H - 360} C300,${H - 290} 620,${H - 230} ${W},${H - 330}`} fill="none" stroke="#FF2D6F" strokeWidth={6} opacity={0.7} /></> : null}
         <defs><clipPath id={`d3v2${desen}`}><path d={`M${cx - D / 2},${cy} A${D / 2},${D / 2} 0 0 0 ${cx + D / 2},${cy} L${cx + D / 2},0 L${cx - D / 2},0 Z`} /></clipPath></defs>
         {desen === "halka" ? <Halkalar cx={cx} cy={cy} renk={cizgi} r0={D / 2 + 60} adim={86} n={13} kalin={20} op={0.045} /> : null}
         {desen === "dalga" ? (
@@ -322,7 +329,10 @@ export const YakaKartiD3v2: React.FC<{ ad: string; unvan: string; foto: string; 
         {desen === "m" ? (() => {
           // logodaki M (girdiler/m_harf.png, 1728x1740); dörtte biri kartın dışında
           const k = { sag: { w: 1500, x: W - 1125, y: 120 }, sol: { w: 1500, x: -375, y: 120 }, alt: { w: 1250, x: 1, y: H - 944 } }[mKonum];
-          return <image href={staticFile("m_harf.png")} x={k.x} y={k.y} width={k.w} height={k.w * 1740 / 1728} opacity={mOp} />;
+          const hh = k.w * 1740 / 1728;
+          if (L) return <><defs><mask id="mMaske"><image href={staticFile("m_harf.png")} x={k.x} y={k.y} width={k.w} height={hh} style={{ filter: "brightness(0) invert(1)" }} /></mask></defs>
+            <rect x={k.x} y={k.y} width={k.w} height={hh} fill={T.m} opacity={0.38} mask="url(#mMaske)" /></>;
+          return <image href={staticFile("m_harf.png")} x={k.x} y={k.y} width={k.w} height={hh} opacity={mOp} />;
         })() : null}
         {desen === "topo" ? (
           <g fill="none" stroke={cizgi} strokeOpacity={0.07} strokeWidth={8}>
@@ -343,15 +353,16 @@ export const YakaKartiD3v2: React.FC<{ ad: string; unvan: string; foto: string; 
             {Array.from({ length: 48 }).map((_, i) => { const a = (i / 48) * Math.PI * 2;
               return <line key={i} x1={cx + Math.cos(a) * (D / 2 + 50)} y1={cy + Math.sin(a) * (D / 2 + 50)} x2={cx + Math.cos(a) * 1800} y2={cy + Math.sin(a) * 1800} />; })}
           </g>) : null}
-        <circle cx={cx} cy={cy} r={D / 2 + 12} fill={AH.zemin} />
-        <circle cx={cx} cy={cy} r={D / 2} fill={AH.halka} />
+        <circle cx={cx} cy={cy} r={D / 2 + 12} fill={L ? "#FF2D6F" : AH.zemin} />
+        <circle cx={cx} cy={cy} r={D / 2} fill={T.halka} />
         <g clipPath={`url(#d3v2${desen})`}><image href={staticFile(foto)} x={cx - D * 0.5625} y={cy - D / 2 - D * 0.156} width={D * 1.125} height={D * 1.32} preserveAspectRatio="xMidYMid meet" /></g>
-        <rect x={0} y={H - 150} width={W} height={150} fill={AH.zemin} />
+        <rect x={0} y={H - 150} width={W} height={150} fill={L ? "#001435" : AH.zemin} />
+        {L ? <rect x={0} y={H - 150} width={W} height={6} fill="#FF2D6F" /> : null}
       </svg>
       <div style={{ position: "absolute", top: cy + D / 2 + 70, width: W, textAlign: "center", fontFamily: POP }}>
-        <div style={{ fontWeight: 800, fontSize: 104, lineHeight: 1, letterSpacing: 1 }}><span style={{ color: AH.zemin }}>{ad.split(" ")[0]}</span> <span style={{ color: "#2a1420" }}>{ad.split(" ").slice(1).join(" ")}</span></div>
-        <div style={{ marginTop: 26, fontWeight: 600, fontSize: 46, color: "#7a4a5c" }}>{unvan}</div>
-        <div style={{ marginTop: 22, display: "inline-block", background: AH.zemin, color: "white", fontWeight: 700, fontSize: 40, borderRadius: 999, padding: "10px 38px", letterSpacing: 1 }}>{ek}</div>
+        <div style={{ fontWeight: 800, fontSize: 104, lineHeight: 1, letterSpacing: 1 }}><span style={{ color: T.ad1 }}>{ad.split(" ")[0]}</span> <span style={{ color: T.ad2 }}>{ad.split(" ").slice(1).join(" ")}</span></div>
+        <div style={{ marginTop: 26, fontWeight: 600, fontSize: 46, color: T.unvan }}>{unvan}</div>
+        <div style={{ marginTop: 22, display: "inline-block", background: T.zemin, color: "white", fontWeight: 700, fontSize: 40, borderRadius: 999, padding: "10px 38px", letterSpacing: 1 }}>{ek}</div>
       </div>
       <div style={{ position: "absolute", width: W, bottom: 38, display: "flex", justifyContent: "center" }}><Img src={staticFile("logo_beyaz.png")} style={{ width: 330 }} /></div>
     </AbsoluteFill>
