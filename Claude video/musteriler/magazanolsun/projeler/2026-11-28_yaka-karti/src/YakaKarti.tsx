@@ -1,4 +1,6 @@
 import React from "react";
+import QRj from "./qr.json";
+const QR = QRj as number[][];
 import { AbsoluteFill, Img, staticFile } from "remotion";
 
 // Mağazanolsun yaka kartı — sade, net, canlı. Renkler eski karttan örneklendi.
@@ -304,7 +306,7 @@ export const YakaKartiD3: React.FC<{ ad: string; unvan: string; foto: string }> 
 };
 
 // D3 v2 — açık zemin, fotoğraf ortada, isim altında, unvan + "Mağazanolsun Partner"; desen: halka | dalga | capraz
-export const YakaKartiD3v2: React.FC<{ ad: string; unvan: string; foto: string; ek?: string; desen?: "halka" | "dalga" | "capraz" | "topo" | "zikzak" | "isin" | "m"; mKonum?: "sag" | "sol" | "alt"; mOp?: number; tema?: "acik" | "lacivert" }> = ({ ad, unvan, foto, ek = "Mağazanolsun Partner", desen = "halka", mKonum = "sag", mOp = 0.07, tema = "acik" }) => {
+export const YakaKartiD3v2: React.FC<{ ad: string; unvan: string; foto: string; ek?: string; desen?: "halka" | "dalga" | "capraz" | "topo" | "zikzak" | "isin" | "m"; mKonum?: "sag" | "sol" | "alt"; mOp?: number; tema?: "acik" | "lacivert"; qr?: "yok" | "altSag" | "altSol" | "ustSag" | "orta" }> = ({ ad, unvan, foto, ek = "Mağazanolsun Partner", desen = "halka", mKonum = "sag", mOp = 0.07, tema = "acik", qr = "yok" }) => {
   const W = 1252, H = 1724, D = 560, cx = W / 2, cy = 640;
   const L = tema === "lacivert";
   // lacivert tema (kullanıcı referansı 2026-12-02): gece laciverti zemin, magenta vurgular, beyaz yazı
@@ -366,11 +368,16 @@ export const YakaKartiD3v2: React.FC<{ ad: string; unvan: string; foto: string; 
         <div style={{ marginTop: 22, display: "inline-block", background: T.zemin, color: "white", fontWeight: 700, fontSize: 40, borderRadius: 999, padding: "10px 38px", letterSpacing: 1 }}>{ek}</div>
       </div>
       <div style={{ position: "absolute", width: W, bottom: 38, display: "flex", justifyContent: "center" }}><Img src={staticFile("logo_beyaz.png")} style={{ width: 330 }} /></div>
-      {L ? (
-        // temsili kare kod (kullanıcı 2026-12-02): sağ alt köşe, magenta alanda küçük beyaz kutu
-        <div style={{ position: "absolute", right: 80, bottom: 66, width: 128, height: 128, background: "white", borderRadius: 18, padding: 12, boxShadow: "0 8px 24px rgba(0,0,0,0.25)" }}>
-          <Img src={staticFile("qr_temsili.png")} style={{ width: 104, height: 104, imageRendering: "pixelated", display: "block" }} />
-        </div>) : null}
+      {qr !== "yok" ? (() => {
+        // temsili kare kod (kullanıcı 2026-12-02): arka plansız, 4 konum seçeneği
+        const K = L
+          ? { altSag: { r: 80, b: 62, boy: 128, renk: "#FFFFFF" }, altSol: { l: 80, b: 62, boy: 128, renk: "#FFFFFF" }, ustSag: { r: 80, t: 80, boy: 140, renk: "#FFFFFF" }, orta: { l: W / 2 - 65, t: cy + D / 2 + 395, boy: 130, renk: "#FFFFFF" } }
+          : { altSag: { r: 80, b: 185, boy: 128, renk: AH.zemin }, altSol: { l: 80, b: 185, boy: 128, renk: AH.zemin }, ustSag: { r: 80, t: 80, boy: 140, renk: AH.zemin }, orta: { l: W / 2 - 65, t: cy + D / 2 + 395, boy: 130, renk: AH.zemin } };
+        const k = (K as any)[qr]; const n = QR.length, m = k.boy / n;
+        return <svg width={k.boy} height={k.boy} style={{ position: "absolute", left: k.l, right: k.r, top: k.t, bottom: k.b }} shapeRendering="crispEdges">
+          {QR.flatMap((sat, y) => sat.map((v, x) => v ? <rect key={`${x}-${y}`} x={x * m} y={y * m} width={m + 0.3} height={m + 0.3} fill={k.renk} /> : null))}
+        </svg>;
+      })() : null}
     </AbsoluteFill>
   );
 };
