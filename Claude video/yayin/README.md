@@ -33,4 +33,5 @@ Kullanıcı 66 sn temiz kayıt gönderdi → ElevenLabs IVC "Berkay Işık (klon
 
 ## Takvim kayması (2026-12-01)
 Kullanıcı karuseli 1 Aralık'ta paylattı, Reels'i de 1 Aralık 18.00'de istedi → gün N = (1 Aralık + N−1). takvim.json tarihleri güncellendi; 31 Aralık boş.
+Klasör: her günün yayın klasörü takvim.json "klasor" alanında (gün 1 = yayin/2026-12-02, gün 2 = yayin/2026-12-02_g02; sonrakiler yayin/<tarih>).
 Gün 1 Reels paylaşımı: tek seferlik hatırlatma (send_later) 1 Aralık 18.00.
