@@ -18,7 +18,7 @@ export type KapakVeri = { gorsel: string; satir1: string; satir2?: string; no?: 
 
 export const GunesKapak: React.FC<{ v: KapakVeri; logo: string }> = ({ v, logo }) => {
   const Y = v.baslikY ?? 1150;
-  const uzun = v.satir1.length > 16;
+  const uzun = Math.max(...v.satir1.split("\n").map((x) => x.length)) > 16;   // "\n" ile satır bölünebilir
   return (
     <AbsoluteFill style={{ background: SIYAH }}>
       <Img src={v.gorsel} style={{ width: 1080, height: 1920, objectFit: "cover", objectPosition: v.odak ?? "50% 50%" }} />
@@ -30,7 +30,7 @@ export const GunesKapak: React.FC<{ v: KapakVeri; logo: string }> = ({ v, logo }
       {/* başlık */}
       <div style={{ position: "absolute", top: Y, left: 0, right: 0, display: "flex", flexDirection: "column", alignItems: "center", gap: 18 }}>
         <div style={{ background: SARI, padding: "10px 34px 4px", transform: "skewX(-10deg)", boxShadow: "0 16px 40px rgba(0,0,0,0.6)", maxWidth: 1000 }}>
-          <div style={{ transform: "skewX(10deg)", fontFamily: F, fontWeight: 900, fontStyle: "italic", fontSize: uzun ? 92 : 112, lineHeight: 1.0, color: SIYAH, textAlign: "center" }}>{v.satir1}</div>
+          <div style={{ transform: "skewX(10deg)", fontFamily: F, fontWeight: 900, fontStyle: "italic", fontSize: uzun ? 92 : 112, lineHeight: 1.0, color: SIYAH, textAlign: "center", whiteSpace: "pre-line" }}>{v.satir1}</div>
         </div>
         {v.satir2 ? (
           <div style={{ background: SIYAH, padding: "6px 28px", transform: "skewX(-10deg)", border: `3px solid ${SARI}` }}>
