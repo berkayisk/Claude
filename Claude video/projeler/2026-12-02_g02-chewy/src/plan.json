@@ -1,0 +1,55 @@
+{
+ "vo": [
+  {
+   "k": "n1",
+   "metin": "Herkes, Amazon onları ezer dedi. Bugün yılda on iki buçuk milyar doların üstünde satıyorlar.",
+   "bas": 0.12,
+   "son": 4.837
+  },
+  {
+   "k": "n2",
+   "metin": "Evcil hayvan mağazası Chewy, Amazon'la fiyatta değil, ilgide yarıştı.",
+   "bas": 4.987,
+   "son": 8.976
+  },
+  {
+   "k": "n3",
+   "metin": "Yedi gün yirmi dört saat açık müşteri hattı. Hayvanını kaybeden müşteriye çiçek ve not.",
+   "bas": 9.096,
+   "son": 14.034
+  },
+  {
+   "k": "n4",
+   "metin": "Bazılarına, dostlarının elle boyanmış portresi.",
+   "bas": 14.184,
+   "son": 17.147
+  },
+  {
+   "k": "n5",
+   "metin": "İki bin on yedide, üç virgül otuz beş milyar dolara satıldılar.",
+   "bas": 17.347,
+   "son": 20.893
+  },
+  {
+   "k": "n6",
+   "metin": "Bugün satışlarının yüzde seksen üçü, otomatik tekrar eden siparişlerden geliyor.",
+   "bas": 21.093,
+   "son": 25.586
+  },
+  {
+   "k": "n7",
+   "metin": "Sen müşterini en son ne zaman şaşırttın? Yorumlara yaz.",
+   "bas": 25.836,
+   "son": 29.518
+  },
+  {
+   "k": "n8",
+   "metin": "E-ticaretin perde arkası için, beni de takip et.",
+   "bas": 29.718,
+   "son": 32.566
+  }
+ ],
+ "bitis": 33.27,
+ "ses": "ses.wav",
+ "takipTik": 32.02
+}

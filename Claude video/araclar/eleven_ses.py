@@ -41,7 +41,7 @@ def main(girdi, cikti, ses="Doga"):
             print(f"  {k} deneme {i}: {sk:.3f} | {tr}", flush=True)
             if sk > en[0] or i == 0: en = (sk, a.copy(), tr) if sk > en[0] else en
             if sk >= 0.999: break
-            if i >= 1 and sk >= 0.95 and tr.lower() == en[2].lower(): break   # aynı okuma tekrar ediyor: yazım farkı, kredi harcama
+            if i >= 1 and sk >= 0.9 and tr.lower().replace(" ", "") == en[2].lower().replace(" ", ""): break   # aynı okuma tekrar ediyor: yazım farkı, kredi harcama
         sk, a, tr = en
         sf.write(f"{cikti}/{k}.wav", a, 48000); os.remove(f"{cikti}/{k}.mp3")
         d[k] = [metin, round(len(a) / 48000, 2), round(sk, 3), tr, 0]
