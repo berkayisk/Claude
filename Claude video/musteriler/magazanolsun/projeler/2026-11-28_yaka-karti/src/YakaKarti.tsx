@@ -366,6 +366,11 @@ export const YakaKartiD3v2: React.FC<{ ad: string; unvan: string; foto: string; 
         <div style={{ marginTop: 22, display: "inline-block", background: T.zemin, color: "white", fontWeight: 700, fontSize: 40, borderRadius: 999, padding: "10px 38px", letterSpacing: 1 }}>{ek}</div>
       </div>
       <div style={{ position: "absolute", width: W, bottom: 38, display: "flex", justifyContent: "center" }}><Img src={staticFile("logo_beyaz.png")} style={{ width: 330 }} /></div>
+      {L ? (
+        // temsili kare kod (kullanıcı 2026-12-02): sağ alt köşe, magenta alanda küçük beyaz kutu
+        <div style={{ position: "absolute", right: 80, bottom: 66, width: 128, height: 128, background: "white", borderRadius: 18, padding: 12, boxShadow: "0 8px 24px rgba(0,0,0,0.25)" }}>
+          <Img src={staticFile("qr_temsili.png")} style={{ width: 104, height: 104, imageRendering: "pixelated", display: "block" }} />
+        </div>) : null}
     </AbsoluteFill>
   );
 };
