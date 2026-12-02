@@ -291,8 +291,7 @@ export const YakaKartiD3: React.FC<{ ad: string; unvan: string; foto: string }> 
         <circle cx={cx} cy={cy} r={D / 2 + 12} fill={L ? "#FF2D6F" : AH.zemin} />
         <circle cx={cx} cy={cy} r={D / 2} fill={T.halka} />
         <g clipPath="url(#d3foto)"><image href={staticFile(foto)} x={cx - D * 0.5625} y={cy - D / 2 - D * 0.156} width={D * 1.125} height={D * 1.32} preserveAspectRatio="xMidYMid meet" /></g>
-        <rect x={0} y={H - 150} width={W} height={150} fill={L ? "#001435" : AH.zemin} />
-        {L ? <rect x={0} y={H - 150} width={W} height={6} fill="#FF2D6F" /> : null}
+        {L ? null : <rect x={0} y={H - 150} width={W} height={150} fill={AH.zemin} />}
       </svg>
       <div style={{ position: "absolute", top: 300, left: 120, fontFamily: POP, lineHeight: 1.02 }}>
         <div style={{ fontWeight: 800, fontSize: 118, color: AH.zemin }}>{ilk}</div>
@@ -359,8 +358,7 @@ export const YakaKartiD3v2: React.FC<{ ad: string; unvan: string; foto: string; 
         <circle cx={cx} cy={cy} r={D / 2 + 12} fill={L ? "#FF2D6F" : AH.zemin} />
         <circle cx={cx} cy={cy} r={D / 2} fill={T.halka} />
         <g clipPath={`url(#d3v2${desen})`}><image href={staticFile(foto)} x={cx - D * 0.5625} y={cy - D / 2 - D * 0.156} width={D * 1.125} height={D * 1.32} preserveAspectRatio="xMidYMid meet" /></g>
-        <rect x={0} y={H - 150} width={W} height={150} fill={L ? "#001435" : AH.zemin} />
-        {L ? <rect x={0} y={H - 150} width={W} height={6} fill="#FF2D6F" /> : null}
+        {L ? null : <rect x={0} y={H - 150} width={W} height={150} fill={AH.zemin} />}
       </svg>
       <div style={{ position: "absolute", top: cy + D / 2 + 70, width: W, textAlign: "center", fontFamily: POP }}>
         <div style={{ fontWeight: 800, fontSize: 104, lineHeight: 1, letterSpacing: 1 }}><span style={{ color: T.ad1 }}>{ad.split(" ")[0]}</span> <span style={{ color: T.ad2 }}>{ad.split(" ").slice(1).join(" ")}</span></div>
