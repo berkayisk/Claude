@@ -23,7 +23,7 @@ function UrunFormu({ u }: { u?: Urun }) {
       {alan("old_price", "Üstü çizili fiyat", u?.old_price, { type: "number", min: 0 })}
       {alan("price_note", "Fiyat notu", u?.price_note, { placeholder: "tek seferlik, aylık…" })}
       {alan("sort", "Sıra", u?.sort ?? 0, { type: "number" })}
-      <div className="sm:col-span-2">{alan("payment_url", "Ödeme linki (iyzico / PayTR / Shopier)", u?.payment_url, { type: "url", placeholder: "https://…" })}</div>
+      <div className="sm:col-span-2">{alan("payment_url", "Shopier ürün linki", u?.payment_url, { type: "url", placeholder: "https://www.shopier.com/…" })}</div>
       {alan("level", "Basamak (1-3)", u?.level, { type: "number", min: 1, max: 3 })}
       {alan("bonus_cap", "Bonus tavanı", u?.bonus_cap ?? 70, { type: "number", min: 0 })}
       <div className="sm:col-span-2 lg:col-span-4">{alan("tagline", "Kısa açıklama", u?.tagline)}</div>
@@ -44,7 +44,7 @@ export default async function Urunler() {
   const urunler = (data as Urun[]) ?? [];
   return (
     <div className="space-y-4">
-      <p className="text-sm text-soluk">Fiyat ve ödeme linkini buradan değiştirirsin; satış sayfaları hemen güncellenir. Ödeme linki boşsa &quot;Satın al&quot; butonu WhatsApp&apos;a yönlendirir.</p>
+      <p className="text-sm text-soluk">Fiyatı ve Shopier linkini buradan değiştirirsin; sitedeki vitrin hemen güncellenir. Shopier linki boşsa &quot;Satın al&quot; butonu Shopier mağaza ana sayfana gider. Fiyatı Shopier&apos;da da aynı tut.</p>
       <details className="kart p-5" open={urunler.length === 0}>
         <summary className="cursor-pointer font-semibold">+ Yeni ürün</summary>
         <div className="mt-5"><UrunFormu /></div>
@@ -56,7 +56,7 @@ export default async function Urunler() {
             <span className="rozet bg-zemin">{TURLER.find((t) => t[0] === u.kind)?.[1]}</span>
             <span className="text-sm text-soluk">{u.price != null ? `${u.price} TL` : "Teklif"}</span>
             {!u.is_published && <span className="rozet bg-kirmizi text-white">Gizli</span>}
-            {!u.payment_url && u.price != null && <span className="text-xs text-soluk">ödeme linki yok</span>}
+            {!u.payment_url && u.price != null && <span className="text-xs text-soluk">Shopier linki yok</span>}
           </summary>
           <div className="mt-5"><UrunFormu u={u} /></div>
         </details>

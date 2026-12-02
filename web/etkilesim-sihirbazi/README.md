@@ -1,14 +1,14 @@
 # Etkileşim Sihirbazı web sitesi
 
-Satış sayfaları, üye paneli (video eğitim, izleme yüzdesi, ödev yükleme), Merdiven Ligi (otomatik puan, herkese açık sıralama)
+Vitrin sayfaları (satış Shopier'da), üye paneli (video eğitim, izleme yüzdesi, ödev yükleme), Merdiven Ligi (otomatik puan, herkese açık sıralama)
 ve yönetim paneli tek bir Next.js uygulamasında. Veritabanı, giriş ve dosyalar Supabase'te.
 
 ```
 src/app/               sayfalar
   page.tsx             ana sayfa
-  merdiven, egitim/[slug], atolyeler, hazir-icerik, hizmetler   satış sayfaları
+  merdiven, egitim/[slug], atolyeler, hazir-icerik, hizmetler   vitrin; butonlar Shopier'a gider
   lig                  herkese açık sıralama
-  hukuki/[slug]        sözleşme taslakları (src/lib/hukuki.ts)
+  hukuki/[slug]        KVKK, üyelik, lig ve çerez metinleri (src/lib/hukuki.ts)
   giris                üye girişi
   panel/...            üye alanı: eğitimlerim, dersi izle, ödevler, hesabım
   yonetim/...          yönetim paneli (sadece role = admin)
@@ -56,7 +56,7 @@ Bu klasör `berkayisk/Claude` deposunun `web/etkilesim-sihirbazi` klasöründe. 
 2. **Root Directory: `web/etkilesim-sihirbazi`**. Framework: Next.js (otomatik).
 3. Environment Variables (`.env.example` ile aynı adlar):
    `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY`,
-   `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_WHATSAPP` (905xxxxxxxxx biçiminde).
+   `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_SHOPIER` (mağaza adresi), `NEXT_PUBLIC_WHATSAPP` (905xxxxxxxxx biçiminde).
 4. Deploy. Birkaç dakikada `xxx.vercel.app` adresinde açılır.
 5. Vercel'in ücretsiz (Hobby) planı ticari kullanıma izin vermez; satış yapan site için **Pro (20 $/ay)**. Netlify de aynı kodu çalıştırır.
 6. Sonraki her `git push` siteyi otomatik günceller.
@@ -67,14 +67,22 @@ Bu klasör `berkayisk/Claude` deposunun `web/etkilesim-sihirbazi` klasöründe. 
    `www` için CNAME) alan adı panelinde gir. SSL kendiliğinden gelir.
 3. `NEXT_PUBLIC_SITE_URL` ve Supabase Site URL'yi yeni adresle güncelle, Vercel'de Redeploy.
 
-### 5. Ödeme
-Site kart bilgisi almaz; her ürün için ödeme kuruluşunun **ödeme linki** kullanılır:
-- **Shopier**: şahıs için en hızlı açılan; ürün başına link.
-- **iyzico Link** veya **PayTR Link**: şirket/şahıs işletmesi ister, komisyon daha düşük.
-Linki oluştur → Yönetim → Ürünler ve fiyatlar → ürünün "Ödeme linki" alanına yapıştır. Link boşsa "Satın al" butonu WhatsApp'a gider.
+### 5. Satış: Shopier
+Satış sitede değil Shopier'da yapılır. Site; vitrin, üye girişi, video izleme, ödev ve lig içindir.
+1. Shopier'da mağaza aç, her ürünü (İlk Basamak, Yükseliş, Zirve, Merdiven Paketi, atölyeler, içerik paketleri)
+   **dijital ürün** olarak ekle. Fiyatları sitedekiyle aynı tut.
+2. Shopier'ın satıcı bilgileri ve sözleşme ayarlarını doldur: **Ön Bilgilendirme Formu ve Mesafeli Satış Sözleşmesi orada
+   gösterilir**, bu yüzden siteden kaldırıldı.
+3. Her ürünün açıklamasına şu cümleyi ekle (cayma hakkı istisnası için önemli):
+   > Bu ürün dijital içeriktir. Ödemeden sonra giriş bilgileriniz WhatsApp'tan gönderilir ve eğitime erişim hemen açılır.
+   > Mesafeli Sözleşmeler Yönetmeliği md. 15/1-(ğ) uyarınca, erişim açıldıktan sonra cayma hakkı kullanılamaz.
+   > Satın alarak bunu kabul etmiş olursunuz.
+4. Ürün linklerini Yönetim → Ürünler ve fiyatlar → "Shopier ürün linki" alanına yapıştır.
+   Link boşsa buton, `NEXT_PUBLIC_SHOPIER` ortam değişkenindeki mağaza adresine gider.
+5. Shopier faturayı senin adına kesmez; e-arşiv faturayı kendin (ya da mali müşavirin) kesersin.
 
 ### 6. Satış geldiğinde
-1. Ödeme bildirimi gelir (e-posta / panel).
+1. Shopier'dan sipariş bildirimi gelir (e-posta / Shopier paneli). Alıcının adı, e-postası ve telefonu siparişte yazar.
 2. Yönetim → Üyeler → ad, e-posta, telefon, ürün(ler) → **Üyeyi oluştur**.
 3. Çıkan şifreyi **WhatsApp'tan gönder** butonuyla yolla. Üye en son aktif döneme otomatik eklenir; Merdiven Paketi alana üç basamak birden açılır.
 4. Faturayı e-arşivden kes.
@@ -96,5 +104,5 @@ Yönetim → Dersler ve ödevler → ürünü seç → her dersin yanındaki **V
 | Vercel Pro | 20 $ |
 | Supabase Pro (video için) | 25 $ |
 | Alan adı | yılda 300–600 TL |
-| Ödeme kuruluşu | satış başına %3–5 komisyon |
+| Shopier | satış başına komisyon (güncel oranı Shopier'dan kontrol et) |
 | E-arşiv fatura / mali müşavir | duruma göre |
