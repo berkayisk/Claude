@@ -13,11 +13,26 @@ KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(KOK, "araclar"))
 SUPHE = -0.40
 
+BIR = ["", "bir", "iki", "üç", "dört", "beş", "altı", "yedi", "sekiz", "dokuz"]
+ON = ["", "on", "yirmi", "otuz", "kırk", "elli", "altmış", "yetmiş", "seksen", "doksan"]
+def sayi_yazi(n):
+    """0–9999 arası sayıyı Türkçe yazıya çevirir (Whisper rakam yazınca karşılaştırma için)"""
+    if n == 0: return "sıfır"
+    p = []
+    if n >= 1000: p += ([] if n // 1000 == 1 else [BIR[n // 1000]]) + ["bin"]; n %= 1000
+    if n >= 100: p += ([] if n // 100 == 1 else [BIR[n // 100]]) + ["yüz"]; n %= 100
+    p += [ON[n // 10], BIR[n % 10]]
+    return " ".join(x for x in p if x)
+
 def norm(x):
     x = x.replace("İ", "i").replace("I", "ı").lower().replace("-", " ")
-    sayi = {"58": "elli sekiz", "%": " yüzde ", "30": "otuz", "3": "üç", "1": "bir", "2": "iki"}
-    for a, b in sayi.items(): x = x.replace(a, " " + b + " ")
-    return re.sub(r"[^a-zçğıöşü ]", " ", x).split()
+    x = re.sub(r"%\s*(\d+)", lambda m: " yüzde " + m.group(1), x)
+    x = re.sub(r"\d+", lambda m: " " + sayi_yazi(int(m.group())) + " ", x)
+    return [w for w in re.sub(r"[^a-zçğıöşü ]", " ", x).split()]
+
+def esit(a, b):
+    """kelime dizilerini birleştirip karşılaştır (Whisper 'kişide'yi 'kişi de' yazabiliyor)"""
+    return difflib.SequenceMatcher(None, "".join(a), "".join(b)).ratio()
 
 def uret(metin, ses, model, onceki, sonraki, seed):
     govde = {"text": metin, "model_id": model, "language_code": "tr", "seed": seed}
@@ -55,10 +70,10 @@ def main(girdi, cikti, ses, model, deneme):
                 a = wav48(uret(s.get("yazim", metin), ses, s.get("model", model), onceki, sonraki, 1000 + 37 * j))
             a16 = librosa.resample(a, orig_sr=48000, target_sr=16000)
             tr = " ".join(x.text for x in wm.transcribe(np.concatenate([np.zeros(8000, np.float32), a16, np.zeros(8000, np.float32)]), language="tr", condition_on_previous_text=False)[0]).strip()
-            sk = difflib.SequenceMatcher(None, norm(metin), norm(tr)).ratio()
+            sk = esit(norm(metin), norm(tr))
             gop = min(o for _, o, _ in dn.kelime_puanlari(a16, metin))
             print(f"  {k} deneme {j}: whisper {sk:.3f} gop {gop:.2f} | {tr}", flush=True)
-            puan = sk + (0 if gop >= SUPHE else -0.3 + gop * 0.2)
+            puan = sk + gop * 0.2 + (0 if gop >= SUPHE else -0.3)
             if en is None or puan > en[0]: en = (puan, a, sk, gop, tr)
             if sk >= 0.999 and gop >= SUPHE: break
         _, a, sk, gop, tr = en

@@ -1,0 +1,86 @@
+{
+ "s01": [
+  "Köpekle büyüyen bebeklerde egzama neden daha az görülüyor?",
+  3.55,
+  1.0,
+  -0.04,
+  "Köpekle büyüyen bebeklerde egzama neden daha az görülüyor?"
+ ],
+ "s02": [
+  "Ve kediyle neden aynı şey olmuyor?",
+  1.9,
+  1.0,
+  -0.39,
+  "Ve kediyle neden aynı şey olmuyor?"
+ ],
+ "s04": [
+  "erken yaşta köpekle temas eden çocuklarda egzama riski yaklaşık yüzde yirmi sekiz daha düşük bulundu.",
+  6.16,
+  1.0,
+  -0.06,
+  "Erken yaşta köpekle temas eden çocuklarda egzama riski yaklaşık %28 daha düşük bulundu."
+ ],
+ "s05": [
+  "Kediyle ise anlamlı bir fark çıkmadı.",
+  2.13,
+  1.0,
+  -0.22,
+  "Kediyle ise anlamlı bir fark çıkmadı."
+ ],
+ "s06": [
+  "Peki köpeğin farkı ne?",
+  1.32,
+  1.0,
+  -0.01,
+  "Peki köpeğin farkı ne?"
+ ],
+ "s07": [
+  "Araştırmacılara göre olası açıklama: mikrop çeşitliliği.",
+  3.25,
+  1.0,
+  -0.13,
+  "Araştırmacılara göre olası açıklama mikrop çeşitliliği."
+ ],
+ "s08": [
+  "Köpekler eve dışarıdan çok daha fazla çeşit mikrop taşıyabiliyor.",
+  3.56,
+  1.0,
+  -0.27,
+  "Köpekler eve dışarıdan çok daha fazla çeşit mikrop taşıyabiliyor."
+ ],
+ "s09": [
+  "Bu çeşitlilik, bebeğin gelişen bağışıklık sistemini erkenden eğitiyor olabilir.",
+  4.6,
+  1.0,
+  -0.05,
+  "Bu çeşitlilik, bebeğin gelişen bağışıklık sistemini erkenden eğitiyor olabilir."
+ ],
+ "s10": [
+  "Çiftlikte büyüyen bebeklerde egzamanın daha az görülmesi de bu fikri destekliyor.",
+  4.8,
+  1.0,
+  -0.07,
+  "Çiftlikte büyüyen bebeklerde egzamanın daha az görülmesi de bu fikri destekliyor."
+ ],
+ "s11": [
+  "Ama dikkat: Bu bir ilişki, kesin kanıt değil. Egzama için köpek almak bir tedavi değil.",
+  5.81,
+  1.0,
+  -0.05,
+  "Ama dikkat! Bu bir ilişki. Kesin kanıt değil. Egzama için köpek almak bir tedavi değil."
+ ],
+ "s12": [
+  "Senin evinde köpek mi var, kedi mi? Yorumlara yaz.",
+  3.02,
+  1.0,
+  -0.08,
+  "Senin evinde köpek mi var, kedi mi? Yorumlara yaz."
+ ],
+ "s03": [
+  "Bebekleri doğumdan itibaren takip eden yirmi bir çalışmayı birleştiren bir meta-analizde,",
+  5.15,
+  1.0,
+  -0.03,
+  "Bebekleri doğumdan itibaren takip eden 21 çalışmayı birleştiren bir meta analizde,"
+ ]
+}
