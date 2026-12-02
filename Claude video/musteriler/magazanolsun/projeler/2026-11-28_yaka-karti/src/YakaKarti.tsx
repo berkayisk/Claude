@@ -285,6 +285,9 @@ export const YakaKartiD3: React.FC<{ ad: string; unvan: string; foto: string }> 
       <svg width={W} height={H} style={{ position: "absolute" }}>
         <defs><clipPath id="d3foto"><path d={`M${cx - D / 2},${cy} A${D / 2},${D / 2} 0 0 0 ${cx + D / 2},${cy} L${cx + D / 2},0 L${cx - D / 2},0 Z`} /></clipPath></defs>
         <Halkalar cx={cx} cy={cy} renk={AH.zemin} r0={D / 2 + 60} adim={86} n={12} kalin={22} op={0.07} />
+        {L ? <><defs><linearGradient id="lvDalga" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#C60B4F" /><stop offset="1" stopColor="#6e0a3a" /></linearGradient></defs>
+          <path d={`M0,${H - 330} C300,${H - 260} 620,${H - 200} ${W},${H - 300} L${W},${H} L0,${H} Z`} fill="url(#lvDalga)" opacity={0.95} />
+          <path d={`M0,${H - 360} C300,${H - 290} 620,${H - 230} ${W},${H - 330}`} fill="none" stroke="#FF2D6F" strokeWidth={6} opacity={0.7} /></> : null}
         <circle cx={cx} cy={cy} r={D / 2 + 12} fill={L ? "#FF2D6F" : AH.zemin} />
         <circle cx={cx} cy={cy} r={D / 2} fill={T.halka} />
         <g clipPath="url(#d3foto)"><image href={staticFile(foto)} x={cx - D * 0.5625} y={cy - D / 2 - D * 0.156} width={D * 1.125} height={D * 1.32} preserveAspectRatio="xMidYMid meet" /></g>
@@ -312,9 +315,6 @@ export const YakaKartiD3v2: React.FC<{ ad: string; unvan: string; foto: string; 
     <AbsoluteFill style={{ background: L ? "radial-gradient(ellipse at 50% 35%, #0a2560 0%, #001435 60%, #000a22 100%)" : AH.acik }}>
       <Font />
       <svg width={W} height={H} style={{ position: "absolute" }}>
-        {L ? <><defs><linearGradient id="lvDalga" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#C60B4F" /><stop offset="1" stopColor="#6e0a3a" /></linearGradient></defs>
-          <path d={`M0,${H - 330} C300,${H - 260} 620,${H - 200} ${W},${H - 300} L${W},${H} L0,${H} Z`} fill="url(#lvDalga)" opacity={0.95} />
-          <path d={`M0,${H - 360} C300,${H - 290} 620,${H - 230} ${W},${H - 330}`} fill="none" stroke="#FF2D6F" strokeWidth={6} opacity={0.7} /></> : null}
         <defs><clipPath id={`d3v2${desen}`}><path d={`M${cx - D / 2},${cy} A${D / 2},${D / 2} 0 0 0 ${cx + D / 2},${cy} L${cx + D / 2},0 L${cx - D / 2},0 Z`} /></clipPath></defs>
         {desen === "halka" ? <Halkalar cx={cx} cy={cy} renk={cizgi} r0={D / 2 + 60} adim={86} n={13} kalin={20} op={0.045} /> : null}
         {desen === "dalga" ? (
@@ -353,6 +353,9 @@ export const YakaKartiD3v2: React.FC<{ ad: string; unvan: string; foto: string; 
             {Array.from({ length: 48 }).map((_, i) => { const a = (i / 48) * Math.PI * 2;
               return <line key={i} x1={cx + Math.cos(a) * (D / 2 + 50)} y1={cy + Math.sin(a) * (D / 2 + 50)} x2={cx + Math.cos(a) * 1800} y2={cy + Math.sin(a) * 1800} />; })}
           </g>) : null}
+        {L ? <><defs><linearGradient id="lvDalga" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#C60B4F" /><stop offset="1" stopColor="#6e0a3a" /></linearGradient></defs>
+          <path d={`M0,${H - 330} C300,${H - 260} 620,${H - 200} ${W},${H - 300} L${W},${H} L0,${H} Z`} fill="url(#lvDalga)" opacity={0.95} />
+          <path d={`M0,${H - 360} C300,${H - 290} 620,${H - 230} ${W},${H - 330}`} fill="none" stroke="#FF2D6F" strokeWidth={6} opacity={0.7} /></> : null}
         <circle cx={cx} cy={cy} r={D / 2 + 12} fill={L ? "#FF2D6F" : AH.zemin} />
         <circle cx={cx} cy={cy} r={D / 2} fill={T.halka} />
         <g clipPath={`url(#d3v2${desen})`}><image href={staticFile(foto)} x={cx - D * 0.5625} y={cy - D / 2 - D * 0.156} width={D * 1.125} height={D * 1.32} preserveAspectRatio="xMidYMid meet" /></g>
