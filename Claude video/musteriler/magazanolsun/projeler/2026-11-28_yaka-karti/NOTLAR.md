@@ -19,3 +19,4 @@
 - LACİVERT TEMA (2026-12-02, kullanıcı referansı: lacivert #001435 + magenta #C60B4F): D3v2 prop tema="lacivert" (Still YakaKartiLacivert). M filigranı maske ile lacivert-mavi, altta magenta dalga, isim magenta+beyaz. Berkay için girdiler/berkay_isik_dekupe4_k.png (küçültülmüş; büyük dosya SVG image'da yarım yükleniyordu). Çıktı: ciktilar/Yaka_Karti_<Ad>_lacivert.png/.pdf
 - Temsili kare kod (2026-12-02): girdiler/qr_temsili.png (https://magazanolsun.com, lacivert), sağ alt magenta alanda 128 px beyaz kutu (≈11 mm), kesimden ≈4 mm içeride. Gerçek link verilince sadece bu PNG değişir.
 - QR v2 (2026-12-02): arka plansız kod (src/qr.json, SVG kareler), prop qr = altSag | altSol | ustSag | orta, iki temada (lacivert: beyaz kod, açık: ahududu kod). 16 seçenek: ciktilar/qr_secenek/ + KARSILASTIRMA_<tema>_<kişi>.jpg. Seçim bekleniyor.
+- SEÇİLEN QR: sağ üst (ustSag), 172 px (≈1,5 cm). Dört kart: ciktilar/qr_sag_ust/Yaka_Karti_<Ad>_<lacivert|beyaz>.png/.pdf

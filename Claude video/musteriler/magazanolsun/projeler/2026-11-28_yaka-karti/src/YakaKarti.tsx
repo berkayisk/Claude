@@ -371,8 +371,8 @@ export const YakaKartiD3v2: React.FC<{ ad: string; unvan: string; foto: string; 
       {qr !== "yok" ? (() => {
         // temsili kare kod (kullanıcı 2026-12-02): arka plansız, 4 konum seçeneği
         const K = L
-          ? { altSag: { r: 80, b: 62, boy: 128, renk: "#FFFFFF" }, altSol: { l: 80, b: 62, boy: 128, renk: "#FFFFFF" }, ustSag: { r: 80, t: 80, boy: 140, renk: "#FFFFFF" }, orta: { l: W / 2 - 65, t: cy + D / 2 + 395, boy: 130, renk: "#FFFFFF" } }
-          : { altSag: { r: 80, b: 185, boy: 128, renk: AH.zemin }, altSol: { l: 80, b: 185, boy: 128, renk: AH.zemin }, ustSag: { r: 80, t: 80, boy: 140, renk: AH.zemin }, orta: { l: W / 2 - 65, t: cy + D / 2 + 395, boy: 130, renk: AH.zemin } };
+          ? { altSag: { r: 80, b: 62, boy: 128, renk: "#FFFFFF" }, altSol: { l: 80, b: 62, boy: 128, renk: "#FFFFFF" }, ustSag: { r: 80, t: 80, boy: 172, renk: "#FFFFFF" }, orta: { l: W / 2 - 65, t: cy + D / 2 + 395, boy: 130, renk: "#FFFFFF" } }
+          : { altSag: { r: 80, b: 185, boy: 128, renk: AH.zemin }, altSol: { l: 80, b: 185, boy: 128, renk: AH.zemin }, ustSag: { r: 80, t: 80, boy: 172, renk: AH.zemin }, orta: { l: W / 2 - 65, t: cy + D / 2 + 395, boy: 130, renk: AH.zemin } };
         const k = (K as any)[qr]; const n = QR.length, m = k.boy / n;
         return <svg width={k.boy} height={k.boy} style={{ position: "absolute", left: k.l, right: k.r, top: k.t, bottom: k.b }} shapeRendering="crispEdges">
           {QR.flatMap((sat, y) => sat.map((v, x) => v ? <rect key={`${x}-${y}`} x={x * m} y={y * m} width={m + 0.3} height={m + 0.3} fill={k.renk} /> : null))}
