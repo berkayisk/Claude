@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>İlk Basamak Yol Haritası</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--zemin:#0b0d12;--kart:#15181f;--kart2:#1b1f28;--cizgi:#262b36;--sari:#FFE600;--turuncu:#ff9d00;--soluk:#9aa1ae;--beyaz:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--zemin);color:var(--beyaz);font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased}
+.sahne{position:relative;overflow:hidden;background:
+  radial-gradient(ellipse 60% 55% at 85% 10%,rgba(255,230,0,.10),transparent 70%),
+  radial-gradient(ellipse 50% 50% at 0% 100%,rgba(255,157,0,.06),transparent 70%),var(--zemin)}
+.sahne::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:48px 48px;pointer-events:none}
+.ust{font-weight:800;letter-spacing:4px;color:var(--sari);text-transform:uppercase}
+.anton{font-family:Anton,sans-serif;text-transform:uppercase;letter-spacing:.5px;line-height:1}
+.cip{display:inline-flex;align-items:baseline;gap:8px;padding:8px 14px;border:1px solid var(--cizgi);background:rgba(21,24,31,.85);border-radius:10px}
+.cip b{font-family:Anton;font-size:30px;color:var(--sari);font-weight:400}
+.cip span{font-weight:700;font-size:14px;letter-spacing:2px;color:var(--soluk);text-transform:uppercase}
+
+/* hafta sütunu */
+.hafta{position:absolute;background:linear-gradient(180deg,var(--kart2),var(--kart));border:1px solid var(--cizgi);border-top:3px solid var(--sari);border-radius:16px 16px 0 0;padding:18px 18px 16px}
+.hafta .hb{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:4px}
+.hafta .no{font-family:Anton;font-size:40px;line-height:1}
+.hafta .no em{font-style:normal;color:var(--sari)}
+.hafta .hedef{font-size:13px;font-weight:700;color:var(--soluk);letter-spacing:1.5px;text-transform:uppercase;text-align:right}
+.modul{margin-top:12px}
+.mb{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.mno{flex:none;width:28px;height:28px;border-radius:7px;background:var(--sari);color:#111;font-family:Anton;font-size:17px;display:grid;place-items:center}
+.mad{font-family:Anton;font-size:21px;text-transform:uppercase;letter-spacing:.4px}
+.ders{display:flex;gap:10px;align-items:baseline;padding:3.5px 0 3.5px 38px;font-size:15.5px;font-weight:600;line-height:1.25;color:#e9ebef;white-space:nowrap}
+.ders .kod{flex:none;width:48px;font-weight:800;font-size:13.5px;color:var(--sari);letter-spacing:.3px}
+.odev{margin:5px 0 6px 38px;display:flex;align-items:center;gap:8px;padding:6px 10px;border-radius:8px;border:1.5px dashed rgba(255,230,0,.55);background:rgba(255,230,0,.06);font-size:13.5px;font-weight:700;white-space:nowrap}
+.odev .ok{flex:none;font-weight:900;color:#111;background:var(--sari);border-radius:5px;padding:1px 6px;font-size:12.5px}
+.odev .p{margin-left:auto;color:var(--sari);font-weight:800}
+.odev.zor{border-style:solid;border-color:var(--sari);background:rgba(255,230,0,.12)}
+.odev .z{font-size:10.5px;letter-spacing:1.5px;color:#111;background:var(--turuncu);border-radius:4px;padding:2px 5px;font-weight:900}
+
+/* 4. hafta altı */
+.sonu{position:absolute;left:18px;right:18px;bottom:16px;display:grid;gap:10px}
+.sonu .bn{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;background:rgba(255,230,0,.08);border:1px solid rgba(255,230,0,.35)}
+.sonu .bn b{font-family:Anton;font-size:30px;color:var(--sari);font-weight:400;line-height:1}
+.sonu .bn span{font-size:14px;font-weight:700;line-height:1.3;color:#e9ebef}
+.sonu .sr{display:flex;align-items:center;justify-content:space-between;padding:12px 14px;border-radius:10px;background:var(--sari);color:#111}
+.sonu .sr small{font-weight:900;font-size:11.5px;letter-spacing:2px}
+.sonu .sr strong{font-family:Anton;font-size:24px;font-weight:400;text-transform:uppercase}
+/* yatay */
+#yatay{width:1920px;height:1080px}
+#yatay .baslik{position:absolute;left:72px;top:58px}
+#yatay .baslik h1{font-size:80px;margin-top:12px}
+#yatay .baslik h1 em{font-style:normal;color:var(--sari)}
+#yatay .baslik p{margin-top:14px;font-size:19px;color:var(--soluk);font-weight:600;max-width:880px;line-height:1.4}
+#yatay .yol{position:absolute;left:72px;top:318px;display:flex;align-items:center;gap:10px}
+.durak{display:flex;align-items:center;gap:10px}
+.durak .d{padding:7px 14px;border-radius:999px;border:1.5px solid var(--cizgi);font-weight:800;font-size:14px;letter-spacing:2px;text-transform:uppercase;background:rgba(21,24,31,.85)}
+.durak .ok2{color:var(--sari);font-weight:900}
+.bayrak{position:absolute;display:flex;flex-direction:column;align-items:center}
+.bayrak .b{background:var(--sari);color:#111;font-family:Anton;font-size:30px;padding:10px 20px 8px;border-radius:10px;text-transform:uppercase;letter-spacing:.5px;box-shadow:0 10px 40px rgba(255,230,0,.25)}
+.bayrak .s{width:2px;height:26px;background:var(--sari)}
+.alt{position:absolute;left:0;right:0;bottom:0;height:56px;border-top:1px solid var(--cizgi);background:rgba(11,13,18,.92);display:flex;align-items:center;gap:34px;padding:0 72px;font-size:15px;font-weight:600;color:var(--soluk)}
+.alt b{color:var(--beyaz)}
+.alt .im{margin-left:auto;font-weight:800;letter-spacing:3px;color:var(--sari);text-transform:uppercase;font-size:13px}
+.leg{display:inline-flex;align-items:center;gap:8px}
+.kutu{width:22px;height:14px;border-radius:3px;border:1.5px dashed rgba(255,230,0,.7)}
+.kutu.d{border-style:solid;border-color:var(--sari);background:rgba(255,230,0,.2)}
+
+/* dikey (afiş) */
+#dikey{width:1080px;height:1920px;padding:62px 60px 56px;display:flex;flex-direction:column}
+#dikey h1{font-size:92px;margin-top:12px;line-height:.98}
+#dikey h1 em{font-style:normal;color:var(--sari)}
+#dikey .giris{margin-top:18px;font-size:21px;color:var(--soluk);font-weight:600;line-height:1.45}
+#dikey .ciplar{display:flex;gap:10px;margin-top:24px}
+#dikey .yol{display:flex;align-items:center;gap:8px;margin-top:22px;flex-wrap:wrap}
+#dikey .haftalar{position:relative;margin-top:30px;margin-bottom:24px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+#dikey .hafta{position:relative;border-radius:16px}
+#dikey .ders{font-size:15px}
+#dikey .sonu .bn{display:none}
+#dikey .hafta:last-child{padding-bottom:84px}
+#dikey .kurallar{margin-top:auto;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.kural{border:1px solid var(--cizgi);background:var(--kart);border-radius:12px;padding:14px 14px}
+.kural b{display:block;font-family:Anton;font-size:28px;color:var(--sari);font-weight:400;line-height:1;margin-bottom:6px}
+.kural span{font-size:13.5px;font-weight:600;color:#d7dae0;line-height:1.35}
+#dikey .imza{margin-top:16px;display:flex;justify-content:space-between;font-weight:800;letter-spacing:3px;font-size:13px;text-transform:uppercase;color:var(--soluk)}
+#dikey .imza span:last-child{color:var(--sari)}
+</style>
+</head>
+<body>
+<script>
+const H = [
+ {no:1, hedef:"Ürün ve hesap", moduller:[
+   {no:0, ad:"Giriş", dersler:[["İB-0.1","Hoş geldin"],["İB-0.2","Satışa giden yol",["Ö0","Kendini tanıt",5]]]},
+   {no:1, ad:"Ürün", dersler:[["İB-1.1","Hangi ürünü satmalısın"],["İB-1.2","Platformda ürün seçimi",["Ö1","3 ürün seç",10]]]},
+   {no:2, ad:"Hesap kurulumu", dersler:[["İB-2.1","Instagram profesyonel hesap"],["İB-2.2","Satış yaptıran profil",["Ö2a","Satış yaptıran profil",10,1]],["İB-2.3","Facebook sayfası ve Business Suite"],["İB-2.4","WhatsApp Business",["Ö2b","Hesapları bağla",10,1]]]}]},
+ {no:2, hedef:"İçerik ve ilk Reels", moduller:[
+   {no:3, ad:"Ne üreteceğim", dersler:[["İB-3.1","Satış getiren 5 içerik türü"],["İB-3.2","Yorum getiren taktik: iki seçenek"],["İB-3.3","Haftalık ritim",["Ö3","7 günlük içerik takvimi",10]]]},
+   {no:4, ad:"Nasıl üreteceğim", dersler:[["İB-4.1","ChatGPT ile senaryo, kanca, açıklama"],["İB-4.2","Canva ile post ve story"],["İB-4.3","Ürün fotoğrafından Reels"],["İB-4.4","Yüz göstermeden: seslendirme"],["İB-4.5","10 dakikada sıfırdan Reels",["Ö4a","İlk Reels",15,1],["Ö4b","3 içerik daha",10]]]}]},
+ {no:3, hedef:"Story ve mesajlar", moduller:[
+   {no:5, ad:"Story ve Instagram kanalı", dersler:[["İB-5.1","Story ile satış"],["İB-5.2","Öne çıkanlar ve yayın kanalı",["Ö5","3 gün story",10]]]},
+   {no:6, ad:"Mesajdan siparişe", dersler:[["İB-6.1","İlk cevap: 5 dakika kuralı"],["İB-6.2","WhatsApp karşılama ve hızlı yanıt",["Ö6a","Hazır yanıtlar",10]],["İB-6.3","4 adımlı satış görüşmesi"],["İB-6.4","İtirazlar"],["İB-6.5","Almayana takip ve etiketler",["Ö6b","İlk satış görüşmesi",15,1]]]}]},
+ {no:4, hedef:"Havuz ve plan", moduller:[
+   {no:7, ad:"Havuz", dersler:[["İB-7.1","Havuz: en değerli varlığın"],["İB-7.2","WhatsApp kanalı",["Ö7","WhatsApp kanalı",10]],["İB-7.3","Tekrar satış mesajları"]]},
+   {no:8, ad:"Kapanış", dersler:[["İB-8.1","30 günlük aksiyon planı",["Ö8","30 günlük plan",5]],["İB-8.2","Sırada ne var: Yükseliş"]]}]},
+];
+const odevHTML = o => `<div class="odev${o[3]?" zor":""}"><span class="ok">${o[0]}</span>${o[1]}${o[3]?' <span class="z">ZORUNLU</span>':""}<span class="p">${o[2]} p</span></div>`;
+const sonuHTML = `<div class="sonu"><div class="bn"><b>+20</b><span>Bonus: ilk sipariş<br>Haftanın içeriği +10</span></div><div class="sr"><small>SIRADAKİ BASAMAK</small><strong>Yükseliş →</strong></div></div>`;
+const haftaHTML = h => `<div class="hb"><div class="no">${h.no}<em>.</em> HAFTA</div><div class="hedef">${h.hedef}</div></div>` +
+  h.moduller.map(m => `<div class="modul"><div class="mb"><div class="mno">${m.no}</div><div class="mad">${m.ad}</div></div>` +
+    m.dersler.map(d => `<div class="ders"><span class="kod">${d[0]}</span>${d[1]}</div>` + d.slice(2).map(odevHTML).join("")).join("") + `</div>`).join("") + (h.no === 4 ? sonuHTML : "");
+const durakHTML = ["Ürün","Hesap","İçerik","Mesaj","Sipariş","Havuz"].map((d,i,a)=>`<div class="durak"><div class="d">${d}</div>${i<a.length-1?'<span class="ok2">→</span>':""}</div>`).join("");
+const cipHTML = [["9","modül"],["28","ders"],["12","ödev"],["4","hafta"]].map(c=>`<div class="cip"><b>${c[0]}</b><span>${c[1]}</span></div>`).join("");
+const v = new URLSearchParams(location.search).get("v") || "yatay";
+if (v === "yatay") {
+  // merdiven: soldan sağa yükselen sütunlar
+  const L = 72, G = 22, W = (1920 - 2*L - 3*G) / 4, ALT = 1080 - 56;
+  const ustY = [418, 362, 306, 250];
+  document.body.innerHTML = `<div id="yatay" class="sahne">
+   <div class="baslik"><div class="ust">Etkileşim Sihirbazı · İlk Basamak · Yol haritası</div>
+    <h1 class="anton">Sıfırdan <em>ilk siparişe</em><br>4 hafta</h1>
+    <p>Dersi izle, ödevini teslim et, puanını topla. Ödev bitmeden sonraki basamağa geçme.</p></div>
+   <div class="yol">${durakHTML}</div>
+   ${H.map((h,i)=>`<div class="hafta" style="left:${L+i*(W+G)}px;top:${ustY[i]}px;width:${W}px;height:${ALT-ustY[i]}px">${haftaHTML(h)}</div>`).join("")}
+   <div class="bayrak" style="left:${L+3*(W+G)+W/2}px;top:${ustY[3]-92}px;transform:translateX(-50%)"><div class="b">İlk sipariş</div><div class="s"></div></div>
+   <div class="alt"><span class="leg"><span class="kutu"></span>Ödev</span><span class="leg"><span class="kutu d"></span>Zorunlu ödev</span>
+    <span>Zamanında teslim <b>tam puan</b>, geç teslim <b>yarım puan</b></span><span>Her ders <b>1 puan</b></span><span>Ödevler: <b>130 puan</b></span>
+    <span class="im">@etkilesimsihirbazi</span></div></div>`;
+} else {
+  document.body.innerHTML = `<div id="dikey" class="sahne">
+   <div class="ust">Etkileşim Sihirbazı · İlk Basamak · Yol haritası</div>
+   <h1 class="anton">Sıfırdan<br><em>ilk siparişe</em><br>4 hafta</h1>
+   <p class="giris">Her hafta bir basamak. Dersi izle, ödevini teslim et, puanını topla. Ödevi bitmeden sonraki basamağa geçme: ilk siparişe en kısa yol bu sıra.</p>
+   <div class="ciplar">${cipHTML}</div>
+   <div class="yol">${durakHTML}</div>
+   <div class="haftalar">${H.map(h=>`<div class="hafta">${haftaHTML(h)}</div>`).join("")}</div>
+   <div class="kurallar">
+    <div class="kural"><b>Tam puan</b><span>Haftanın pazarı 23:59'a kadar teslim. Sonrası yarım puan.</span></div>
+    <div class="kural"><b>4 zorunlu</b><span>Ö2a, Ö2b, Ö4a, Ö6b. Eksikse ligde birinci olunmaz.</span></div>
+    <div class="kural"><b>+1 ders</b><span>Her ders %90 izlenince 1 puan. İleri sarma sayılmaz.</span></div>
+    <div class="kural"><b>+70 bonus</b><span>İlk sipariş 20 puan, haftanın içeriği 10 puan.</span></div>
+   </div>
+   <div class="imza"><span>Merdiven Ligi · İlk Basamak · Yükseliş · Zirve</span><span>@etkilesimsihirbazi</span></div></div>`;
+}
+</script>
+</body>
+</html>
