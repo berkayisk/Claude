@@ -12,9 +12,15 @@ body { width: 1080px; height: var(--h); background: #020c22; font-family: P, san
 .foto::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(2,12,34,0) 45%, rgba(2,12,34,.8) 80%, #020c22 100%); }
 .yazi { position: absolute; left: 90px; right: 90px; top: var(--at); color: #F4F1E2; }
 .ust { font-weight: 800; font-size: 34px; letter-spacing: 6px; color: #F67102; }
-.baslik { font-weight: 900; font-size: 170px; line-height: 1; letter-spacing: -3px; margin-top: 14px; }
+.baslik { font-weight: 900; font-size: 170px; line-height: 1; letter-spacing: -3px; margin-top: 14px; text-shadow: 0 6px 0 rgba(0,0,0,.35), 0 18px 40px rgba(0,0,0,.6); }
+.baslik span { text-shadow: 0 6px 0 #8a3a00, 0 0 50px rgba(246,113,2,.55), 0 18px 40px rgba(0,0,0,.6); }
+.alt { font-weight: 600; font-size: 38px; line-height: 1.4; color: rgba(244,241,226,.88); margin-top: 26px; }
+.alt b { color: #F4F1E2; font-weight: 800; }
+.izgara { display: grid; grid-template-columns: auto 1fr; column-gap: 34px; row-gap: 14px; align-items: baseline; }
+.izgara .e { font-weight: 800; font-size: 26px; letter-spacing: 4px; color: #F67102; }
+.izgara .d { font-weight: 600; font-size: 36px; color: #F4F1E2; }
 .baslik span { color: #F67102; }
-.cizgi { width: 120px; height: 8px; border-radius: 4px; background: #F67102; margin: 40px 0 34px; }
+.cizgi { width: 120px; height: 8px; border-radius: 4px; background: #F67102; margin: 34px 0 30px; }
 .bilgi { font-weight: 600; font-size: 40px; line-height: 1.45; color: rgba(244,241,226,.9); }
 </style></head><body>
 <div class="kart">
@@ -22,8 +28,13 @@ body { width: 1080px; height: var(--h); background: #020c22; font-family: P, san
   <div class="yazi">
     <div class="ust">ANKARA ETKİNLİĞİ</div>
     <div class="baslik">Son <span>10</span><br>kişi.</div>
+    <div class="alt">Yeni nesil e-ticaret etkinliğinde<br><b>100 kişilik kontenjanın son 10 yeri.</b></div>
     <div class="cizgi"></div>
-    <div class="bilgi">6 Aralık Pazar · 14.00<br>ODTÜ Teknokent</div>
+    <div class="izgara">
+      <div class="e">TARİH</div><div class="d">6 Aralık Pazar · 14.00–17.00</div>
+      <div class="e">YER</div><div class="d">COZONE ODTÜ Teknokent, Çankaya</div>
+      <div class="e">KATILIM</div><div class="d">250 TL</div>
+    </div>
   </div>
 </div>
 </body></html>
