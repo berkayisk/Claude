@@ -3,7 +3,7 @@ export const SITE = {
   ad: "Etkileşim Sihirbazı",
   kisaAd: "Etkileşim Sihirbazı",
   aciklama:
-    "Stoksuz ve şirketsiz satış yapanlar için sosyal medya eğitimi, hazır içerik paketleri ve sosyal medya yönetimi.",
+    "Sosyal medyadan satış yapmak isteyen herkes için video eğitim, hazır içerik paketleri ve sosyal medya yönetimi.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
   whatsapp: process.env.NEXT_PUBLIC_WHATSAPP || "",
   // Shopier mağaza adresi; ürüne özel link girilmemişse "Satın al" buraya gider

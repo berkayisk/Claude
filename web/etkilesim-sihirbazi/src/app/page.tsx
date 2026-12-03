@@ -31,7 +31,7 @@ export default async function AnaSayfa() {
       <section className="relative overflow-hidden border-b border-cizgi">
         <div className="wrap grid min-h-[calc(100dvh-4rem)] items-center gap-10 py-12 lg:grid-cols-[1.15fr_0.85fr] lg:py-0">
           <div className="giris-anim">
-            <p className="ust-etiket">Stoksuz ve şirketsiz satış yapanlar için</p>
+            <p className="ust-etiket">Dükkânı olan, evden üreten, stoksuz satan: herkes için</p>
             <h1 className="baslik mt-4 text-[clamp(3rem,8vw,6.5rem)]">
               Sosyal medyadan <span className="vurgu">ilk siparişine</span> adım adım
             </h1>
@@ -180,7 +180,7 @@ export default async function AnaSayfa() {
             <p className="ust-etiket">Biz kimiz</p>
             <h2 className="baslik mt-3 text-5xl sm:text-6xl">Berkay Işık ve Onur Altunay</h2>
             <p className="mt-5 text-lg leading-relaxed text-soluk">
-              @etkilesimsihirbazi&apos;nda her gün sosyal medya, etkileşim ve satış üzerine içerik üretiyoruz. Aynı platformda biz de satış yapıyoruz;
+              @etkilesimsihirbazi&apos;nda her gün sosyal medya, etkileşim ve satış üzerine içerik üretiyoruz. Biz de sosyal medyadan satış yapıyoruz;
               eğitimde anlattığımız her adımı kendi hesaplarımızda deniyoruz.
             </p>
             <a href="https://www.instagram.com/etkilesimsihirbazi/" target="_blank" rel="noreferrer" className="btn-cizgi mt-8">Instagram&apos;da takip et</a>

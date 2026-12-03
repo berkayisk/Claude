@@ -36,6 +36,11 @@ html,body{background:var(--zemin);color:var(--beyaz);font-family:Inter,sans-seri
 .odev.zor{border-style:solid;border-color:var(--sari);background:rgba(255,230,0,.12)}
 .odev .z{font-size:10.5px;letter-spacing:1.5px;color:#111;background:var(--turuncu);border-radius:4px;padding:2px 5px;font-weight:900}
 
+/* günlük şerit */
+.gunluk{display:flex;align-items:center;gap:14px;margin:8px 0 2px;padding:7px 10px;border-radius:8px;background:linear-gradient(90deg,rgba(255,157,0,.22),rgba(255,157,0,.06));border-left:3px solid var(--turuncu);font-size:13.5px;font-weight:700;white-space:nowrap}
+.gunluk .gg{font-weight:900;letter-spacing:2px;font-size:11.5px;color:var(--turuncu)}
+.gunluk b{color:var(--sari);font-weight:900}
+.hafta1not{margin:8px 0 2px;padding:7px 10px;border-radius:8px;background:rgba(255,255,255,.04);border-left:3px solid var(--cizgi);font-size:13.5px;font-weight:700;color:var(--soluk)}
 /* 4. hafta altı */
 .sonu{position:absolute;left:18px;right:18px;bottom:16px;display:grid;gap:10px}
 .sonu .bn{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;background:rgba(255,230,0,.08);border:1px solid rgba(255,230,0,.35)}
@@ -66,12 +71,12 @@ html,body{background:var(--zemin);color:var(--beyaz);font-family:Inter,sans-seri
 
 /* dikey (afiş) */
 #dikey{width:1080px;height:1920px;padding:62px 60px 56px;display:flex;flex-direction:column}
-#dikey h1{font-size:92px;margin-top:12px;line-height:.98}
+#dikey h1{font-size:84px;margin-top:12px;line-height:.98}
 #dikey h1 em{font-style:normal;color:var(--sari)}
-#dikey .giris{margin-top:18px;font-size:21px;color:var(--soluk);font-weight:600;line-height:1.45}
+#dikey .giris{margin-top:14px;font-size:20px;color:var(--soluk);font-weight:600;line-height:1.45}
 #dikey .ciplar{display:flex;gap:10px;margin-top:24px}
 #dikey .yol{display:flex;align-items:center;gap:8px;margin-top:22px;flex-wrap:wrap}
-#dikey .haftalar{position:relative;margin-top:30px;margin-bottom:24px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+#dikey .haftalar{position:relative;margin-top:24px;margin-bottom:18px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
 #dikey .hafta{position:relative;border-radius:16px}
 #dikey .ders{font-size:15px}
 #dikey .sonu .bn{display:none}
@@ -87,27 +92,28 @@ html,body{background:var(--zemin);color:var(--beyaz);font-family:Inter,sans-seri
 <body>
 <script>
 const H = [
- {no:1, hedef:"Ürün ve hesap", moduller:[
+ {no:1, hedef:"Kurulum haftası", moduller:[
    {no:0, ad:"Giriş", dersler:[["İB-0.1","Hoş geldin"],["İB-0.2","Satışa giden yol",["Ö0","Kendini tanıt",5]]]},
-   {no:1, ad:"Ürün", dersler:[["İB-1.1","Hangi ürünü satmalısın"],["İB-1.2","Platformda ürün seçimi",["Ö1","3 ürün seç",10]]]},
+   {no:1, ad:"Ürün ve müşteri", dersler:[["İB-1.1","Hangi ürünle başlamalısın"],["İB-1.2","Müşterini tanı",["Ö1","Ürün ve müşteri kartı",10]]]},
    {no:2, ad:"Hesap kurulumu", dersler:[["İB-2.1","Instagram profesyonel hesap"],["İB-2.2","Satış yaptıran profil",["Ö2a","Satış yaptıran profil",10,1]],["İB-2.3","Facebook sayfası ve Business Suite"],["İB-2.4","WhatsApp Business",["Ö2b","Hesapları bağla",10,1]]]}]},
  {no:2, hedef:"İçerik ve ilk Reels", moduller:[
    {no:3, ad:"Ne üreteceğim", dersler:[["İB-3.1","Satış getiren 5 içerik türü"],["İB-3.2","Yorum getiren taktik: iki seçenek"],["İB-3.3","Haftalık ritim",["Ö3","7 günlük içerik takvimi",10]]]},
-   {no:4, ad:"Nasıl üreteceğim", dersler:[["İB-4.1","ChatGPT ile senaryo, kanca, açıklama"],["İB-4.2","Canva ile post ve story"],["İB-4.3","Ürün fotoğrafından Reels"],["İB-4.4","Yüz göstermeden: seslendirme"],["İB-4.5","10 dakikada sıfırdan Reels",["Ö4a","İlk Reels",15,1],["Ö4b","3 içerik daha",10]]]}]},
+   {no:4, ad:"Nasıl üreteceğim", dersler:[["İB-4.1","ChatGPT ile senaryo, kanca, açıklama"],["İB-4.2","Canva ile post ve story"],["İB-4.3","Ürün fotoğrafından Reels"],["İB-4.4","Yüz göstermeden: seslendirme"],["İB-4.5","10 dakikada sıfırdan Reels",["Ö4a","İlk Reels",15,1]]]}]},
  {no:3, hedef:"Story ve mesajlar", moduller:[
-   {no:5, ad:"Story ve Instagram kanalı", dersler:[["İB-5.1","Story ile satış"],["İB-5.2","Öne çıkanlar ve yayın kanalı",["Ö5","3 gün story",10]]]},
+   {no:5, ad:"Story ve Instagram kanalı", dersler:[["İB-5.1","Story ile satış",["Ö5","Satış story serisi",10]],["İB-5.2","Öne çıkanlar ve yayın kanalı"]]},
    {no:6, ad:"Mesajdan siparişe", dersler:[["İB-6.1","İlk cevap: 5 dakika kuralı"],["İB-6.2","WhatsApp karşılama ve hızlı yanıt",["Ö6a","Hazır yanıtlar",10]],["İB-6.3","4 adımlı satış görüşmesi"],["İB-6.4","İtirazlar"],["İB-6.5","Almayana takip ve etiketler",["Ö6b","İlk satış görüşmesi",15,1]]]}]},
  {no:4, hedef:"Havuz ve plan", moduller:[
-   {no:7, ad:"Havuz", dersler:[["İB-7.1","Havuz: en değerli varlığın"],["İB-7.2","WhatsApp kanalı",["Ö7","WhatsApp kanalı",10]],["İB-7.3","Tekrar satış mesajları"]]},
-   {no:8, ad:"Kapanış", dersler:[["İB-8.1","30 günlük aksiyon planı",["Ö8","30 günlük plan",5]],["İB-8.2","Sırada ne var: Yükseliş"]]}]},
+   {no:7, ad:"Havuz", dersler:[["İB-7.1","Havuz: en değerli varlığın"],["İB-7.2","WhatsApp kanalı",["Ö7","WhatsApp kanalı + 3 duyuru",10]],["İB-7.3","Tekrar satış mesajları"]]},
+   {no:8, ad:"Kapanış", dersler:[["İB-8.1","30 günlük aksiyon planı",["Ö8","Sonraki 30 günün planı",5]],["İB-8.2","Sırada ne var: Yükseliş"]]}]},
 ];
 const odevHTML = o => `<div class="odev${o[3]?" zor":""}"><span class="ok">${o[0]}</span>${o[1]}${o[3]?' <span class="z">ZORUNLU</span>':""}<span class="p">${o[2]} p</span></div>`;
+const gunlukHTML = `<div class="gunluk"><span class="gg">HER GÜN</span><span>1 içerik <b>+3</b></span><span>3 story <b>+1</b></span></div>`;
 const sonuHTML = `<div class="sonu"><div class="bn"><b>+20</b><span>Bonus: ilk sipariş<br>Haftanın içeriği +10</span></div><div class="sr"><small>SIRADAKİ BASAMAK</small><strong>Yükseliş →</strong></div></div>`;
-const haftaHTML = h => `<div class="hb"><div class="no">${h.no}<em>.</em> HAFTA</div><div class="hedef">${h.hedef}</div></div>` +
+const haftaHTML = h => `<div class="hb"><div class="no">${h.no}<em>.</em> HAFTA</div><div class="hedef">${h.hedef}</div></div>` + (h.no > 1 ? gunlukHTML : "") +
   h.moduller.map(m => `<div class="modul"><div class="mb"><div class="mno">${m.no}</div><div class="mad">${m.ad}</div></div>` +
     m.dersler.map(d => `<div class="ders"><span class="kod">${d[0]}</span>${d[1]}</div>` + d.slice(2).map(odevHTML).join("")).join("") + `</div>`).join("") + (h.no === 4 ? sonuHTML : "");
 const durakHTML = ["Ürün","Hesap","İçerik","Mesaj","Sipariş","Havuz"].map((d,i,a)=>`<div class="durak"><div class="d">${d}</div>${i<a.length-1?'<span class="ok2">→</span>':""}</div>`).join("");
-const cipHTML = [["9","modül"],["28","ders"],["12","ödev"],["4","hafta"]].map(c=>`<div class="cip"><b>${c[0]}</b><span>${c[1]}</span></div>`).join("");
+const cipHTML = [["9","modül"],["28","ders"],["11","ödev"],["21","gün içerik"]].map(c=>`<div class="cip"><b>${c[0]}</b><span>${c[1]}</span></div>`).join("");
 const v = new URLSearchParams(location.search).get("v") || "yatay";
 if (v === "yatay") {
   // merdiven: soldan sağa yükselen sütunlar
@@ -121,20 +127,20 @@ if (v === "yatay") {
    ${H.map((h,i)=>`<div class="hafta" style="left:${L+i*(W+G)}px;top:${ustY[i]}px;width:${W}px;height:${ALT-ustY[i]}px">${haftaHTML(h)}</div>`).join("")}
    <div class="bayrak" style="left:${L+3*(W+G)+W/2}px;top:${ustY[3]-92}px;transform:translateX(-50%)"><div class="b">İlk sipariş</div><div class="s"></div></div>
    <div class="alt"><span class="leg"><span class="kutu"></span>Ödev</span><span class="leg"><span class="kutu d"></span>Zorunlu ödev</span>
-    <span>Zamanında teslim <b>tam puan</b>, geç teslim <b>yarım puan</b></span><span>Her ders <b>1 puan</b></span><span>Ödevler: <b>130 puan</b></span>
+    <span>Zamanında teslim <b>tam puan</b>, geç teslim <b>yarım puan</b></span><span>Her gün: içerik <b>+3</b>, 3 story <b>+1</b>, 7 gün seri <b>+5</b></span><span>Ödevler: <b>110 puan</b></span>
     <span class="im">@etkilesimsihirbazi</span></div></div>`;
 } else {
   document.body.innerHTML = `<div id="dikey" class="sahne">
    <div class="ust">Etkileşim Sihirbazı · İlk Basamak · Yol haritası</div>
    <h1 class="anton">Sıfırdan<br><em>ilk siparişe</em><br>4 hafta</h1>
-   <p class="giris">Her hafta bir basamak. Dersi izle, ödevini teslim et, puanını topla. Ödevi bitmeden sonraki basamağa geçme: ilk siparişe en kısa yol bu sıra.</p>
+   <p class="giris">Her hafta bir basamak. Dersi izle, ödevini teslim et, puanını topla. 2. haftadan itibaren her gün 1 içerik ve 3 story: puanın yarısı buradan.</p>
    <div class="ciplar">${cipHTML}</div>
    <div class="yol">${durakHTML}</div>
    <div class="haftalar">${H.map(h=>`<div class="hafta">${haftaHTML(h)}</div>`).join("")}</div>
    <div class="kurallar">
     <div class="kural"><b>Tam puan</b><span>Haftanın pazarı 23:59'a kadar teslim. Sonrası yarım puan.</span></div>
     <div class="kural"><b>4 zorunlu</b><span>Ö2a, Ö2b, Ö4a, Ö6b. Eksikse ligde birinci olunmaz.</span></div>
-    <div class="kural"><b>+1 ders</b><span>Her ders %90 izlenince 1 puan. İleri sarma sayılmaz.</span></div>
+    <div class="kural"><b>Her gün</b><span>1 içerik +3, 3 story +1, 7 gün seri +5. 2. haftadan itibaren.</span></div>
     <div class="kural"><b>+70 bonus</b><span>İlk sipariş 20 puan, haftanın içeriği 10 puan.</span></div>
    </div>
    <div class="imza"><span>Merdiven Ligi · İlk Basamak · Yükseliş · Zirve</span><span>@etkilesimsihirbazi</span></div></div>`;

@@ -72,7 +72,7 @@ do $$ begin
   end if;
   -- İlk Basamak
   perform pg_temp.modul('ilk-basamak', 0, 'Giriş', array['İB-0.1|Hoş geldin','İB-0.2|Satışa giden yol']);
-  perform pg_temp.modul('ilk-basamak', 1, 'Ürün', array['İB-1.1|Hangi ürünü satmalısın','İB-1.2|Platformda ürün seçimi']);
+  perform pg_temp.modul('ilk-basamak', 1, 'Ürün ve müşteri', array['İB-1.1|Hangi ürünle başlamalısın','İB-1.2|Müşterini tanı']);
   perform pg_temp.modul('ilk-basamak', 2, 'Hesap kurulumu', array['İB-2.1|Instagram profesyonel hesap','İB-2.2|Satış yaptıran profil','İB-2.3|Facebook sayfası ve Business Suite','İB-2.4|WhatsApp Business']);
   perform pg_temp.modul('ilk-basamak', 3, 'Ne üreteceğim', array['İB-3.1|Satış getiren 5 içerik türü','İB-3.2|Yorum getiren tek taktik: iki seçenek','İB-3.3|Haftalık ritim']);
   perform pg_temp.modul('ilk-basamak', 4, 'Nasıl üreteceğim', array['İB-4.1|ChatGPT ile senaryo, kanca ve açıklama','İB-4.2|Canva ile post ve story','İB-4.3|Ürün fotoğrafından Reels','İB-4.4|Yüz göstermeden: ElevenLabs seslendirme','İB-4.5|10 dakikada sıfırdan bir Reels']);
@@ -109,17 +109,16 @@ select p.id, m.id, v.code, v.title, v.description, v.proof_hint, v.proof_kind, v
 from public.products p
 join (values
   ('Ö0',  'Giriş',              'Kendini tanıt',            'Grupta kendini tanıt ve 30 günlük hedefini yaz.', 'Grup mesajının ekran görüntüsü', 'herhangi', 5, false, 1, 1),
-  ('Ö1',  'Ürün',               '3 ürün seç',                'Platformdan 3 ürün seç, her birini 3 kritere göre kısaca gerekçelendir.', 'Açıklama alanına yaz', 'metin', 10, false, 1, 2),
-  ('Ö2a', 'Hesap kurulumu',     'Satış yaptıran profil',     'Profesyonel hesap, bio formülü, mağaza linki, en az 2 öne çıkan.', 'Profil ekran görüntüsü', 'dosya', 10, true, 1, 3),
+  ('Ö1',  'Ürün ve müşteri',    'Ürün ve müşteri kartı',     'Kitteki kartı doldur: vitrin ürünün, fiyatı, çözdüğü sorun; müşterin kim ve en çok neyi soruyor.', 'Kartın fotoğrafı ya da açıklama alanına metin', 'herhangi', 10, false, 1, 2),
+  ('Ö2a', 'Hesap kurulumu',     'Satış yaptıran profil',     'Profesyonel hesap, bio formülü, tek link (WhatsApp, site ya da mağaza), en az 2 öne çıkan.', 'Profil ekran görüntüsü', 'dosya', 10, true, 1, 3),
   ('Ö2b', 'Hesap kurulumu',     'Hesapları bağla',           'Business Suite''te Instagram + Facebook + WhatsApp Business bağlı.', 'Bağlı hesaplar ekranının görüntüsü', 'dosya', 10, true, 1, 4),
-  ('Ö3',  'Ne üreteceğim',      '7 günlük içerik takvimi',   'Kitteki şablonla 7 günlük içerik takvimini doldur.', 'Takvim dosyası ya da linki', 'herhangi', 10, false, 2, 5),
+  ('Ö3',  'Ne üreteceğim',      '7 günlük içerik takvimi',   'Gelecek 7 günün içeriğini yaz: her gün 1 içerik + 3 story fikri.', 'Takvim dosyası ya da linki', 'herhangi', 10, false, 2, 5),
   ('Ö4a', 'Nasıl üreteceğim',   'İlk Reels',                 'ChatGPT + Canva ile ürettiğin ilk Reels''i paylaş.', 'Reels linki', 'link', 15, true, 2, 6),
-  ('Ö4b', 'Nasıl üreteceğim',   '3 içerik daha',             '3 içerik daha paylaş; en az biri iki seçenekli soru olsun.', '3 link (açıklama alanına)', 'herhangi', 10, false, 2, 7),
-  ('Ö5',  'Story ve Instagram kanalı', '3 gün story',        '3 gün üst üste story; en az biri anket ya da soru kutusu.', 'Ekran görüntüleri', 'dosya', 10, false, 3, 8),
+  ('Ö5',  'Story ve Instagram kanalı', 'Satış story serisi', 'Bir günde 5 story: ürün, kullanım, yorum/sonuç, anket ya da soru kutusu, nasıl sipariş. Seriyi öne çıkana ekle.', '5 story''nin ekran görüntüleri', 'dosya', 10, false, 3, 8),
   ('Ö6a', 'Mesajdan siparişe',  'Hazır yanıtlar',            'Instagram hazır yanıtlar ve WhatsApp karşılama mesajı kurulu.', 'Ekran görüntüleri', 'dosya', 10, false, 3, 9),
   ('Ö6b', 'Mesajdan siparişe',  'İlk satış görüşmesi',       'Gerçek bir müşteriyle 4 adımlı satış görüşmesi yap.', 'Müşteri adı ve numarası kapatılmış ekran görüntüsü', 'dosya', 15, true, 3, 10),
-  ('Ö7',  'Havuz',              'WhatsApp kanalı',           'WhatsApp kanalı aç, ilk 10 üyeye ulaş.', 'Kanal ekranının görüntüsü', 'dosya', 10, false, 4, 11),
-  ('Ö8',  'Kapanış',            '30 günlük plan',            '30 günlük aksiyon planını doldur.', 'Plan dosyası ya da linki', 'herhangi', 5, false, 4, 12)
+  ('Ö7',  'Havuz',              'WhatsApp kanalı ve ilk 3 duyuru', 'WhatsApp kanalı aç, ilk 10 üyeye ulaş, 3 duyuru paylaş.', 'Kanal ekranının görüntüsü', 'dosya', 10, false, 4, 11),
+  ('Ö8',  'Kapanış',            'Sonraki 30 günün içerik planı', 'Şablonda 30 günlük plan: içerik türleri, günlük story, kanal duyuruları, sipariş hedefi.', 'Plan dosyası ya da linki', 'herhangi', 5, false, 4, 12)
 ) as v(code, module_title, title, description, proof_hint, proof_kind, points, required, due_week, sort) on true
 left join public.modules m on m.product_id = p.id and m.title = v.module_title
 where p.slug = 'ilk-basamak'

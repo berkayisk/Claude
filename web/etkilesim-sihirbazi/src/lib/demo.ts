@@ -64,7 +64,7 @@ const m = (product: string, basliklar: [string, string[]][]): Modul[] =>
 export const DEMO_MUFREDAT: Record<string, Modul[]> = {
   "ilk-basamak": m("ilk-basamak", [
     ["Giriş", ["Hoş geldin", "Satışa giden yol"]],
-    ["Ürün", ["Hangi ürünü satmalısın", "Platformda ürün seçimi"]],
+    ["Ürün ve müşteri", ["Hangi ürünle başlamalısın", "Müşterini tanı"]],
     ["Hesap kurulumu", ["Instagram profesyonel hesap", "Satış yaptıran profil", "Facebook sayfası ve Business Suite", "WhatsApp Business"]],
     ["Ne üreteceğim", ["Satış getiren 5 içerik türü", "Yorum getiren tek taktik: iki seçenek", "Haftalık ritim"]],
     ["Nasıl üreteceğim", ["ChatGPT ile senaryo, kanca ve açıklama", "Canva ile post ve story", "Ürün fotoğrafından Reels", "Yüz göstermeden: ElevenLabs seslendirme", "10 dakikada sıfırdan bir Reels"]],

@@ -6,6 +6,11 @@ Videolarda: **Berkay Işık tek başına** (yaka/el mikrofonu). Kullanıcı kara
 Berkay'ın tek başına çekeceği şekilde yazılır. Onur'la ikili video, skeç, parodi, müşteri-satıcı canlandırması YAZILMAZ;
 "Onur sorar / Onur cevaplar" gibi roller konmaz. Müşteri gerekiyorsa ekranda mesaj olarak (kurguda) gösterilir.
 Onur'u bir videoya Berkay kendisi eklemek isterse ekler; bunu planlarda varsayma.
+
+**Hedef kitle: sosyal medyadan satış yapmak isteyen HERKES** (2026-12-03 kararı). Dükkânı olan, evden üreten, stoksuz satan, hizmet satan.
+Eğitim, içerik ve site metinleri belirli bir satış platformuna (stoksuz platform vb.) bağlanmaz; örnekler bu türlerden karışık verilir.
+Merdiven Ligi puanının yarısı günlük içerikten gelir (2. haftadan itibaren her gün 1 içerik +3, 3 story +1, 7 gün seri +5);
+ödev planı: "İlk Basamak Ödev Planı" belgesi, yol haritası görseli projeler/2026-12-03_es-ib-0-2/yol-haritasi.
 Durum (2026-11-25): 8 gönderi, 90 takipçi, son 30 günde 805 görüntüleme. Yeni hesap; büyütme aşamasında.
 
 Sıfırdan Satışa kanalından ve müşteri işlerinden AYRI bir iş kolu. Kanalın turuncu/lacivert stili, "İlk Ağızdan" kartı,

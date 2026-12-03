@@ -8,7 +8,7 @@ import { Alt } from "@/components/Alt";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
-  title: { default: `${SITE.ad} · Stoksuz satıcılar için sosyal medya eğitimi`, template: `%s · ${SITE.ad}` },
+  title: { default: `${SITE.ad} · Sosyal medyadan satış eğitimi`, template: `%s · ${SITE.ad}` },
   description: SITE.aciklama,
   openGraph: { title: SITE.ad, description: SITE.aciklama, locale: "tr_TR", type: "website", images: ["/img/ekip.webp"] },
 };
