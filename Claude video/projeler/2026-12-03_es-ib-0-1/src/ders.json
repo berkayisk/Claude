@@ -1,0 +1,789 @@
+{
+ "kod": "İB-0.1",
+ "baslik": "Hoş geldin",
+ "seri": "İlk Basamak",
+ "video": "derin_1440.mp4",
+ "yuz": [
+  940,
+  480
+ ],
+ "parcalar": [
+  {
+   "bas": 0,
+   "kare": 363,
+   "tl": 0
+  },
+  {
+   "bas": 366,
+   "kare": 500,
+   "tl": 363
+  },
+  {
+   "bas": 869,
+   "kare": 59,
+   "tl": 863
+  },
+  {
+   "bas": 932,
+   "kare": 735,
+   "tl": 922
+  },
+  {
+   "bas": 1670,
+   "kare": 497,
+   "tl": 1657
+  },
+  {
+   "bas": 2169,
+   "kare": 383,
+   "tl": 2154
+  },
+  {
+   "bas": 2555,
+   "kare": 144,
+   "tl": 2537
+  },
+  {
+   "bas": 2702,
+   "kare": 71,
+   "tl": 2681
+  },
+  {
+   "bas": 2778,
+   "kare": 130,
+   "tl": 2752
+  },
+  {
+   "bas": 2913,
+   "kare": 162,
+   "tl": 2882
+  },
+  {
+   "bas": 3080,
+   "kare": 36,
+   "tl": 3044
+  },
+  {
+   "bas": 3129,
+   "kare": 136,
+   "tl": 3080
+  },
+  {
+   "bas": 3268,
+   "kare": 225,
+   "tl": 3216
+  },
+  {
+   "bas": 3495,
+   "kare": 47,
+   "tl": 3441
+  },
+  {
+   "bas": 3553,
+   "kare": 484,
+   "tl": 3488
+  },
+  {
+   "bas": 4043,
+   "kare": 269,
+   "tl": 3972
+  },
+  {
+   "bas": 4317,
+   "kare": 594,
+   "tl": 4241
+  }
+ ],
+ "altyazi": [
+  {
+   "m": "Merhabalar, ben Berkay",
+   "s": 0.12,
+   "e": 1.6
+  },
+  {
+   "m": "Merdiven eğitim serisinin ilk adımı",
+   "s": 1.6,
+   "e": 3.92
+  },
+  {
+   "m": "olan İlk Basamak eğitim serisinin",
+   "s": 3.92,
+   "e": 6.06
+  },
+  {
+   "m": "ilk bölümüne hoş geldin",
+   "s": 6.46,
+   "e": 7.8
+  },
+  {
+   "m": "Merdiven eğitim serisinde hedefimiz",
+   "s": 7.8,
+   "e": 9.62
+  },
+  {
+   "m": "hiç sosyal medyadan anlamayan birisinin",
+   "s": 9.62,
+   "e": 11.72
+  },
+  {
+   "m": "bile sosyal medya üzerinden",
+   "s": 11.72,
+   "e": 13.6
+  },
+  {
+   "m": "satış yapabileceği",
+   "s": 13.6,
+   "e": 14.56
+  },
+  {
+   "m": "otomasyonlar kurabileceği ve bir sistem",
+   "s": 14.96,
+   "e": 17.06
+  },
+  {
+   "m": "inşa edebileceği hâle getirmek",
+   "s": 17.06,
+   "e": 18.76
+  },
+  {
+   "m": "Merdiven eğitim serisinin isminin Merdiven",
+   "s": 18.76,
+   "e": 20.66
+  },
+  {
+   "m": "olmasının aslında temelde bir nedeni var",
+   "s": 20.66,
+   "e": 23.04
+  },
+  {
+   "m": "Burada üç etapta başlangıç",
+   "s": 23.04,
+   "e": 24.74
+  },
+  {
+   "m": "orta ve ileri seviye olmak üzere farklı",
+   "s": 24.74,
+   "e": 26.9
+  },
+  {
+   "m": "seviyelerde eğitimler vereceğiz",
+   "s": 26.9,
+   "e": 28.92
+  },
+  {
+   "m": "İlk Basamak eğitimimizde hiç sosyal medya",
+   "s": 28.92,
+   "e": 31.867
+  },
+  {
+   "m": "bilmeyen birinin sosyal",
+   "s": 31.867,
+   "e": 33.127
+  },
+  {
+   "m": "medya hesap kurulumları",
+   "s": 33.127,
+   "e": 34.527
+  },
+  {
+   "m": "adım adım sosyal medyasını inşa etmesi",
+   "s": 34.527,
+   "e": 37.307
+  },
+  {
+   "m": "ve ilk siparişini alacağı sürece kadar",
+   "s": 37.307,
+   "e": 39.527
+  },
+  {
+   "m": "ilerlemesiyle ilgili",
+   "s": 39.527,
+   "e": 40.607
+  },
+  {
+   "m": "birçok eğitimimiz olacak",
+   "s": 40.987,
+   "e": 42.487
+  },
+  {
+   "m": "İlk Basamak eğitim serimiz dokuz modül",
+   "s": 42.487,
+   "e": 44.727
+  },
+  {
+   "m": "28 dersten oluşuyor ve bununla beraber",
+   "s": 45.287,
+   "e": 47.667
+  },
+  {
+   "m": "devamlılığınızı sağlayarak daha",
+   "s": 47.667,
+   "e": 49.707
+  },
+  {
+   "m": "verimli bir eğitim aşaması geçirebilmeniz",
+   "s": 49.707,
+   "e": 51.627
+  },
+  {
+   "m": "için bir ödev sistemi kurduk",
+   "s": 51.627,
+   "e": 53.427
+  },
+  {
+   "m": "Ödev sistemi sonucunda yaptığınız",
+   "s": 53.787,
+   "e": 56.027
+  },
+  {
+   "m": "ödevlerin zamanında verilmesi ve doğru",
+   "s": 56.027,
+   "e": 58.567
+  },
+  {
+   "m": "şekilde yapılmasıyla puanlar alacaksınız",
+   "s": 58.567,
+   "e": 61.267
+  },
+  {
+   "m": "Aldığınız puanlar sonucunda",
+   "s": 61.267,
+   "e": 62.967
+  },
+  {
+   "m": "ödüllendirileceksiniz de",
+   "s": 62.967,
+   "e": 64.306
+  },
+  {
+   "m": "Web sitemizde bunlarla ilgili",
+   "s": 64.707,
+   "e": 66.627
+  },
+  {
+   "m": "detaylar zaten mevcut",
+   "s": 66.627,
+   "e": 67.947
+  },
+  {
+   "m": "Mutlaka bunları da inceleyin",
+   "s": 67.947,
+   "e": 69.427
+  },
+  {
+   "m": "İlk Basamak'ın ardından Yükseliş eğitimimiz",
+   "s": 69.427,
+   "e": 71.587
+  },
+  {
+   "m": "Yükseliş eğitimimizin ardından",
+   "s": 71.98,
+   "e": 73.4
+  },
+  {
+   "m": "da Zirve eğitimimiz gelecek",
+   "s": 73.4,
+   "e": 75.04
+  },
+  {
+   "m": "Sizi ilk Basamak'tan Zirve'ye kadar",
+   "s": 75.42,
+   "e": 77.6
+  },
+  {
+   "m": "çıkaracak bir eğitim inşa ettik",
+   "s": 77.6,
+   "e": 79.7
+  },
+  {
+   "m": "İlk Basamak eğitimi aslında gerçekten",
+   "s": 79.7,
+   "e": 81.94
+  },
+  {
+   "m": "tamamen sıfırda olanlara uygun bir eğitim",
+   "s": 81.94,
+   "e": 84.72
+  },
+  {
+   "m": "Çünkü burada biz Instagram hesap kurulumuna",
+   "s": 84.72,
+   "e": 87.64
+  },
+  {
+   "m": "kadar eğitimler veriyor olacağız",
+   "s": 87.64,
+   "e": 89.5
+  },
+  {
+   "m": "Profesyonel hesaba nasıl geçiş yapılır?",
+   "s": 89.5,
+   "e": 91.873
+  },
+  {
+   "m": "Profesyonel hesaba geçiş yapıldıktan",
+   "s": 91.873,
+   "e": 93.733
+  },
+  {
+   "m": "sonra kategoriler nasıl seçilmelidir?",
+   "s": 93.733,
+   "e": 96.207
+  },
+  {
+   "m": "Hangi kategoride nasıl ilerlenmelidir?",
+   "s": 96.207,
+   "e": 98.787
+  },
+  {
+   "m": "Biyografi yazılarınız",
+   "s": 98.787,
+   "e": 99.927
+  },
+  {
+   "m": "nasıl oluşturulmalıdır?",
+   "s": 100.287,
+   "e": 101.62
+  },
+  {
+   "m": "Profil resminiz",
+   "s": 101.62,
+   "e": 102.787
+  },
+  {
+   "m": "kullanıcı adınız ve bunun yanı sıra",
+   "s": 102.787,
+   "e": 104.827
+  },
+  {
+   "m": "isminiz bile bizim için çok çok önemli",
+   "s": 104.827,
+   "e": 107.347
+  },
+  {
+   "m": "Dolayısıyla bunların nasıl yapılacağıyla",
+   "s": 107.347,
+   "e": 109.267
+  },
+  {
+   "m": "ilgili size detaylı",
+   "s": 109.267,
+   "e": 110.327
+  },
+  {
+   "m": "bilgiler veriyor olacağız",
+   "s": 110.327,
+   "e": 111.387
+  },
+  {
+   "m": "Story kullanımınız",
+   "s": 111.787,
+   "e": 112.967
+  },
+  {
+   "m": "paylaşımlarınızın düzeni",
+   "s": 112.967,
+   "e": 114.487
+  },
+  {
+   "m": "paylaşım saatleriniz, açıklama yazılarınız",
+   "s": 114.84,
+   "e": 117.693
+  },
+  {
+   "m": "bunların tamamına bu eğitim",
+   "s": 117.693,
+   "e": 119.293
+  },
+  {
+   "m": "serisinde değiniyor olacağız",
+   "s": 119.293,
+   "e": 120.793
+  },
+  {
+   "m": "Aynı zamanda Merdiven eğitiminin",
+   "s": 120.793,
+   "e": 122.933
+  },
+  {
+   "m": "tamamını takip eden arkadaşlarımız için",
+   "s": 122.933,
+   "e": 124.953
+  },
+  {
+   "m": "özel avantajlar da sunuyor olacağız",
+   "s": 125.373,
+   "e": 127.513
+  },
+  {
+   "m": "Çünkü ilk Basamak eğitimiyle",
+   "s": 127.513,
+   "e": 128.872
+  },
+  {
+   "m": "başlayıp Zirve basamağına kadar",
+   "s": 128.872,
+   "e": 130.513
+  },
+  {
+   "m": "ilerliyor olmanız çok çok önemli",
+   "s": 130.513,
+   "e": 132.533
+  },
+  {
+   "m": "Dolayısıyla buradaki devamlılığınızı",
+   "s": 132.533,
+   "e": 134.173
+  },
+  {
+   "m": "sağlamak adına birçok noktada",
+   "s": 134.173,
+   "e": 136.273
+  },
+  {
+   "m": "size destek sağlayacağız",
+   "s": 136.273,
+   "e": 137.693
+  },
+  {
+   "m": "Bu video eğitimimizi kısaca tanıtmakla",
+   "s": 137.693,
+   "e": 139.873
+  },
+  {
+   "m": "ilgili olan ilk bölümümüzdü",
+   "s": 139.873,
+   "e": 141.527
+  },
+  {
+   "m": "Devam bölümlerinde artık detaylıca",
+   "s": 141.527,
+   "e": 143.407
+  },
+  {
+   "m": "neler yapacağımıza",
+   "s": 143.407,
+   "e": 144.607
+  },
+  {
+   "m": "nasıl ilerleyeceğimize değiniyor olacağız",
+   "s": 144.607,
+   "e": 146.327
+  },
+  {
+   "m": "Bir sonraki videomuzda",
+   "s": 146.327,
+   "e": 147.507
+  },
+  {
+   "m": "sizlerle birlikte sosyal",
+   "s": 147.507,
+   "e": 148.747
+  },
+  {
+   "m": "medyada satışa giden yolu inceleyeceğiz",
+   "s": 148.747,
+   "e": 151.187
+  },
+  {
+   "m": "Adım adım nasıl ilerlemelisiniz",
+   "s": 151.187,
+   "e": 152.927
+  },
+  {
+   "m": "neler yapmalısınız?",
+   "s": 152.927,
+   "e": 154.167
+  },
+  {
+   "m": "Bir yol haritası şeklinde size",
+   "s": 154.167,
+   "e": 156.107
+  },
+  {
+   "m": "bunları anlatıyor olacağız",
+   "s": 156.107,
+   "e": 157.487
+  },
+  {
+   "m": "Bir sonraki videomuzda görüşmek üzere",
+   "s": 157.487,
+   "e": 159.327
+  },
+  {
+   "m": "Ödevlerinizi tamamlamayı unutmayın",
+   "s": 159.327,
+   "e": 160.907
+  }
+ ],
+ "olaylar": [
+  {
+   "tip": "altbant",
+   "ad": "Berkay Işık",
+   "unvan": "Etkileşim Sihirbazı",
+   "s": 0.12,
+   "son": 8.84
+  },
+  {
+   "tip": "liste",
+   "taraf": "sag",
+   "baslik": "Hedef",
+   "alt": "Hiç bilmeyen biri bile:",
+   "ogeler": [
+    {
+     "metin": "Sosyal medyadan satış yapar",
+     "s": 13.5
+    },
+    {
+     "metin": "Otomasyonlar kurar",
+     "s": 14.86
+    },
+    {
+     "metin": "Kendi sistemini inşa eder",
+     "s": 16.54
+    }
+   ],
+   "s": 8.83,
+   "son": 19.22
+  },
+  {
+   "tip": "merdiven",
+   "taraf": "sag",
+   "baslik": "3 basamak",
+   "ogeler": [
+    {
+     "metin": "İlk Basamak",
+     "alt": "Başlangıç",
+     "s": 23.92
+    },
+    {
+     "metin": "Yükseliş",
+     "alt": "Orta seviye",
+     "s": 24.64
+    },
+    {
+     "metin": "Zirve",
+     "alt": "İleri seviye",
+     "s": 25.02
+    }
+   ],
+   "s": 22.89,
+   "son": 29.5
+  },
+  {
+   "tip": "panel",
+   "cesit": "yol",
+   "baslik": "Sıfırdan ilk siparişe",
+   "ogeler": [
+    {
+     "metin": "Hesap kurulumu",
+     "s": 33.327
+    },
+    {
+     "metin": "Adım adım inşa",
+     "s": 34.427
+    },
+    {
+     "metin": "İlk sipariş",
+     "s": 37.367
+    }
+   ],
+   "s": 33.177,
+   "son": 40.907
+  },
+  {
+   "tip": "rakam",
+   "taraf": "sol",
+   "baslik": "İlk Basamak",
+   "ogeler": [
+    {
+     "metin": "9",
+     "alt": "modül",
+     "s": 43.947
+    },
+    {
+     "metin": "28",
+     "alt": "ders",
+     "s": 45.187
+    }
+   ],
+   "s": 43.897,
+   "son": 47.987
+  },
+  {
+   "tip": "akis",
+   "taraf": "sag",
+   "baslik": "Merdiven Ligi",
+   "ogeler": [
+    {
+     "metin": "Ödev",
+     "alt": "zamanında ve doğru",
+     "s": 53.687
+    },
+    {
+     "metin": "Puan",
+     "alt": "her ödev puan getirir",
+     "s": 59.847
+    },
+    {
+     "metin": "Ödül",
+     "alt": "en çok puan toplayana",
+     "s": 62.867
+    }
+   ],
+   "s": 53.637,
+   "son": 65.106
+  },
+  {
+   "tip": "merdiven",
+   "taraf": "sol",
+   "baslik": "Merdiven",
+   "ilerle": true,
+   "ogeler": [
+    {
+     "metin": "İlk Basamak",
+     "alt": "Başlangıç",
+     "s": 69.327
+    },
+    {
+     "metin": "Yükseliş",
+     "alt": "Orta seviye",
+     "s": 70.567
+    },
+    {
+     "metin": "Zirve",
+     "alt": "İleri seviye",
+     "s": 73.54
+    }
+   ],
+   "s": 69.277,
+   "son": 80.0
+  },
+  {
+   "tip": "panel",
+   "cesit": "telefon",
+   "baslik": "Hesap kurulumundan başlıyoruz",
+   "ogeler": [
+    {
+     "metin": "Profesyonel hesap",
+     "s": 86.96
+    }
+   ],
+   "s": 85.7,
+   "son": 89.42
+  },
+  {
+   "tip": "liste",
+   "taraf": "sag",
+   "baslik": "Bu eğitimde",
+   "tikli": true,
+   "ogeler": [
+    {
+     "metin": "Profesyonel hesaba geçiş",
+     "s": 89.4
+    },
+    {
+     "metin": "Kategori seçimi",
+     "s": 94.053
+    },
+    {
+     "metin": "Biyografi",
+     "s": 98.687
+    },
+    {
+     "metin": "Profil resmi ve kullanıcı adı",
+     "s": 101.52
+    },
+    {
+     "metin": "İsim alanı",
+     "s": 104.727
+    },
+    {
+     "metin": "Story kullanımı",
+     "s": 111.687
+    },
+    {
+     "metin": "Paylaşım düzeni ve saatleri",
+     "s": 112.867
+    },
+    {
+     "metin": "Açıklama yazıları",
+     "s": 116.353
+    }
+   ],
+   "s": 89.35,
+   "son": 121.133
+  },
+  {
+   "tip": "siradaki",
+   "taraf": "sag",
+   "kod2": "İB-0.2",
+   "baslik2": "Satışa giden yol",
+   "not": "Ödevini tamamlamayı unutma",
+   "s": 146.177,
+   "son": 161.167
+  }
+ ],
+ "temel": [
+  {
+   "t": 0.0,
+   "mod": "genis"
+  },
+  {
+   "t": 18.71,
+   "mod": "yakin"
+  },
+  {
+   "t": 79.65,
+   "mod": "genis"
+  },
+  {
+   "t": 120.743,
+   "mod": "yakin"
+  },
+  {
+   "t": 137.643,
+   "mod": "genis"
+  }
+ ],
+ "kamera": [
+  {
+   "s": 8.48,
+   "e": 19.22,
+   "mod": "kisi_sol"
+  },
+  {
+   "s": 22.54,
+   "e": 29.5,
+   "mod": "kisi_sol"
+  },
+  {
+   "s": 43.547,
+   "e": 47.987,
+   "mod": "kisi_sag"
+  },
+  {
+   "s": 53.287,
+   "e": 65.106,
+   "mod": "kisi_sol"
+  },
+  {
+   "s": 68.927,
+   "e": 80.0,
+   "mod": "kisi_sag"
+  },
+  {
+   "s": 89.0,
+   "e": 121.133,
+   "mod": "kisi_sol"
+  },
+  {
+   "s": 145.827,
+   "e": 161.167,
+   "mod": "kisi_sol"
+  }
+ ],
+ "toplamKare": 4835,
+ "muzik": null,
+ "muzikSes": 0.05
+}
