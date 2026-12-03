@@ -1,0 +1,6 @@
+# Ege Işık yaka kartı (2026-12-03)
+- Referans: referanslar/ege_isik_eski.jpg. İstek: yerleşim ve detaylar aynı, yazı tipi/bannerlar profesyonel.
+- Ölçü bizim kartlarla aynı: 100x140 mm + 3 mm taşma → 1252x1724 @300 dpi. kart.html → `node cek.js` → ciktilar/Yaka_Karti_Ege_Isik.png/.pdf
+- Fotoğraf: referanstan BiRefNet dekupe (girdiler/ege_dekupe.png, 2x büyütülmüş _2x). Kaynak düşük çözünürlüklü; baskıda net olsun diye orijinal fotoğraf istenebilir.
+- Logo: m_harf → magenta M (girdiler/m_magenta.png) + logo_beyaz'ın yazı kısmı (girdiler/logo_yazi.png). Font Poppins.
+- Askı deliği yeri üst ortada koyu yuva olarak bırakıldı.

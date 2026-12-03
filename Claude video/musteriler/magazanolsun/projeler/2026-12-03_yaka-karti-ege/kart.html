@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<!-- Ege Işık yaka kartı — mevcut kartın yerleşimi korunarak profesyonel sürüm.
+     100x140 mm + 3 mm taşma = 1252x1724 px @300 dpi. Kesim çizgisi kenardan 35 px içeride. -->
+<style>
+@font-face { font-family: P; font-weight: 500; src: url(girdiler/fonts/Poppins-Medium.ttf); }
+@font-face { font-family: P; font-weight: 600; src: url(girdiler/fonts/Poppins-SemiBold.ttf); }
+@font-face { font-family: P; font-weight: 700; src: url(girdiler/fonts/Poppins-Bold.ttf); }
+@font-face { font-family: P; font-weight: 800; src: url(girdiler/fonts/Poppins-ExtraBold.ttf); }
+@font-face { font-family: P; font-weight: 900; src: url(girdiler/fonts/Poppins-Black.ttf); }
+:root { --mag: #E3125B; --mag2: #A80A47; --lac: #04112F; --lac2: #0B2560; --mavi: #1B3A7A; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { width: 1252px; height: 1724px; }
+.kart { position: relative; width: 1252px; height: 1724px; overflow: hidden; font-family: P, sans-serif; color: white;
+  background: radial-gradient(ellipse 80% 60% at 50% 38%, #0d2a6b 0%, var(--lac) 62%, #020920 100%); }
+.abs { position: absolute; }
+.cerceve { left: 62px; top: 62px; right: 62px; bottom: 62px; border: 4px solid rgba(227,18,91,.75); border-radius: 44px; }
+.delik { left: 526px; top: 92px; width: 200px; height: 52px; border-radius: 26px; background: #020920; box-shadow: inset 0 0 0 3px rgba(255,255,255,.18); }
+.logo { top: 196px; left: 0; width: 1252px; display: flex; justify-content: center; align-items: center; gap: 26px; }
+.ikon { width: 128px; height: 129px; background: var(--mag); -webkit-mask: url(girdiler/m_dolu.png) center / contain no-repeat; mask: url(girdiler/m_dolu.png) center / contain no-repeat; }
+.banner { top: 352px; left: 186px; width: 880px; height: 128px; }
+.banner .cizgi { position: absolute; inset: 0; transform: translate(22px, 16px) skewX(-14deg); border: 3px solid rgba(255,255,255,.55); border-radius: 10px; }
+.banner .zemin { position: absolute; inset: 0; transform: skewX(-14deg); border-radius: 10px;
+  background: linear-gradient(180deg, #F2286C 0%, var(--mag) 45%, var(--mag2) 100%); box-shadow: 0 18px 40px rgba(0,0,0,.35); }
+.banner .yazi { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 78px; letter-spacing: 3px; }
+.isim { top: 1312px; left: 106px; width: 1040px; height: 178px; }
+.isim .zemin { position: absolute; inset: 0; transform: skewX(-14deg); border-radius: 14px; background: linear-gradient(180deg, #0F2B6E 0%, #061638 100%);
+  box-shadow: 0 0 0 4px var(--mag), 0 20px 50px rgba(0,0,0,.45); }
+.isim .yazi { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 128px; letter-spacing: 4px; line-height: 1; padding-top: 6px; }
+.iletisim { top: 1548px; left: 0; width: 1252px; display: flex; justify-content: center; align-items: center; gap: 28px; }
+.oge { display: flex; align-items: center; gap: 16px; }
+.kutu { width: 72px; height: 72px; border-radius: 20px; background: linear-gradient(180deg, #F2286C, var(--mag2)); display: flex; align-items: center; justify-content: center; }
+.tel { font-weight: 700; font-size: 44px; letter-spacing: 1px; }
+.ig { font-weight: 600; font-size: 37px; }
+.ayrac { width: 3px; height: 60px; background: rgba(227,18,91,.8); border-radius: 2px; }
+</style></head><body>
+<div class="kart">
+  <!-- dalgalar + M filigranı (fotoğrafın arkasında) -->
+  <svg class="abs" width="1252" height="1724" style="left:0;top:0">
+    <defs>
+      <linearGradient id="dSol" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E3125B" /><stop offset="1" stop-color="#7A0838" /></linearGradient>
+      <linearGradient id="dSag" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#E3125B" /><stop offset="1" stop-color="#7A0838" /></linearGradient>
+      <mask id="mM"><image href="girdiler/m_dolu.png" x="790" y="560" width="560" height="564" /></mask>
+    </defs>
+    <rect x="790" y="560" width="560" height="564" fill="#1B3A7A" opacity="0.55" mask="url(#mM)" />
+    <path d="M0,880 C180,900 300,980 420,1120 L460,1290 C330,1250 170,1210 0,1215 Z" fill="url(#dSol)" opacity="0.95" />
+    <path d="M0,840 C200,860 330,950 450,1090" fill="none" stroke="#FF4F88" stroke-width="4" opacity="0.7" />
+    <path d="M1252,1010 C1080,1030 960,1080 860,1170 L820,1300 C960,1265 1110,1250 1252,1255 Z" fill="url(#dSag)" opacity="0.95" />
+    <path d="M1252,970 C1070,990 940,1045 835,1140" fill="none" stroke="#FF4F88" stroke-width="4" opacity="0.7" />
+    <linearGradient id="taban" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E3125B" stop-opacity="0" /><stop offset="0.5" stop-color="#E3125B" stop-opacity="0.9" /><stop offset="1" stop-color="#E3125B" stop-opacity="0" /></linearGradient>
+    <rect x="160" y="1650" width="932" height="4" rx="2" fill="url(#taban)" />
+  </svg>
+  <img class="abs" src="girdiler/ege_dekupe_2x.png" style="left:283px; top:540px; width:686px;">
+  <div class="abs cerceve"></div>
+  <div class="abs delik"></div>
+  <div class="abs logo"><img src="girdiler/m_magenta.png" style="width:128px;"><img src="girdiler/logo_yazi.png" style="height:122px; margin-top:22px;"></div>
+  <div class="abs banner"><div class="cizgi"></div><div class="zemin"></div><div class="yazi">YETKİLİ PARTNER</div></div>
+  <div class="abs isim"><div class="zemin"></div><div class="yazi">EGE IŞIK</div></div>
+  <div class="abs iletisim">
+    <div class="oge"><div class="kutu"><svg width="38" height="38" viewBox="0 0 24 24"><path fill="white" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg></div><div class="tel">0507 878 4881</div></div>
+    <div class="ayrac"></div>
+    <div class="oge"><div class="kutu"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="white" stroke="none"/></svg></div><div class="ig">anahtarteslimeticaret</div></div>
+  </div>
+</div>
+</body></html>
