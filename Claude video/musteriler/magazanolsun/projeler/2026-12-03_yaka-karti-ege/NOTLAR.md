@@ -6,3 +6,4 @@
 - Askı deliği yeri üst ortada koyu yuva olarak bırakıldı.
 - v2: yan dalgalar 'kanat' gibi bulundu → radyal degrade (kenarda magenta, içe doğru şeffaf) + 14 px bulanıklık; üstte solan ince parlak çizgi.
 - v3 (kullanıcı: 'o kısmı buradaki gibi yap'): dalgalar ilk referanstaki gibi dolgun magenta yüzeyler (sol üst 865'ten, sağ 1150'den), üst kenarda parlak çizgi, aşağı doğru dikey degrade ile isim panelinin altında şeffaflaşır.
+- v4: kırmızılık kartın en altına kadar (dalgalar + isim panelinin arkasından başlayan tam genişlik magenta taban, koyu magentaya iner).
