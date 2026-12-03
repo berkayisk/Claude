@@ -38,18 +38,20 @@ body { width: 1252px; height: 1724px; }
   <!-- dalgalar + M filigranı (fotoğrafın arkasında) -->
   <svg class="abs" width="1252" height="1724" style="left:0;top:0">
     <defs>
-      <radialGradient id="dSol" gradientUnits="userSpaceOnUse" cx="-40" cy="1060" r="780"><stop offset="0" stop-color="#E3125B" stop-opacity="0.95" /><stop offset="0.45" stop-color="#B00A4A" stop-opacity="0.65" /><stop offset="1" stop-color="#5a0630" stop-opacity="0" /></radialGradient>
-      <radialGradient id="dSag" gradientUnits="userSpaceOnUse" cx="1292" cy="1140" r="720"><stop offset="0" stop-color="#E3125B" stop-opacity="0.95" /><stop offset="0.45" stop-color="#B00A4A" stop-opacity="0.65" /><stop offset="1" stop-color="#5a0630" stop-opacity="0" /></radialGradient>
+      <linearGradient id="dSol" gradientUnits="userSpaceOnUse" x1="0" y1="865" x2="0" y2="1540"><stop offset="0" stop-color="#E3125B" /><stop offset="0.6" stop-color="#8a0a40" /><stop offset="1" stop-color="#4a0522" stop-opacity="0" /></linearGradient>
+      <linearGradient id="dSag" gradientUnits="userSpaceOnUse" x1="0" y1="1150" x2="0" y2="1560"><stop offset="0" stop-color="#E3125B" /><stop offset="0.55" stop-color="#8a0a40" /><stop offset="1" stop-color="#4a0522" stop-opacity="0" /></linearGradient>
       <linearGradient id="cSol" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="620" y2="0"><stop offset="0" stop-color="#FF5A92" stop-opacity="0.9" /><stop offset="1" stop-color="#FF5A92" stop-opacity="0" /></linearGradient>
       <linearGradient id="cSag" gradientUnits="userSpaceOnUse" x1="1252" y1="0" x2="660" y2="0"><stop offset="0" stop-color="#FF5A92" stop-opacity="0.9" /><stop offset="1" stop-color="#FF5A92" stop-opacity="0" /></linearGradient>
-      <filter id="yumusak" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="14" /></filter>
+      <filter id="parla" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="5" /></filter>
       <mask id="mM"><image href="girdiler/m_dolu.png" x="790" y="560" width="560" height="564" /></mask>
     </defs>
     <rect x="790" y="560" width="560" height="564" fill="#1B3A7A" opacity="0.55" mask="url(#mM)" />
-    <path d="M0,860 C230,880 390,990 570,1220 C650,1330 700,1500 720,1724 L0,1724 Z" fill="url(#dSol)" filter="url(#yumusak)" />
-    <path d="M0,830 C240,850 410,960 600,1200" fill="none" stroke="url(#cSol)" stroke-width="3" />
-    <path d="M1252,980 C1050,1000 900,1080 760,1260 C700,1350 660,1520 650,1724 L1252,1724 Z" fill="url(#dSag)" filter="url(#yumusak)" />
-    <path d="M1252,950 C1040,970 880,1050 730,1240" fill="none" stroke="url(#cSag)" stroke-width="3" />
+    <path d="M0,865 C160,878 300,950 420,1070 L420,1724 L0,1724 Z" fill="url(#dSol)" />
+    <path d="M0,865 C160,878 300,950 420,1070" fill="none" stroke="#FF4F88" stroke-width="8" filter="url(#parla)" opacity="0.8" />
+    <path d="M0,865 C160,878 300,950 420,1070" fill="none" stroke="#FF7AA8" stroke-width="2.5" opacity="0.9" />
+    <path d="M1252,1150 C1110,1165 990,1210 870,1300 L870,1724 L1252,1724 Z" fill="url(#dSag)" />
+    <path d="M1252,1150 C1110,1165 990,1210 870,1300" fill="none" stroke="#FF4F88" stroke-width="8" filter="url(#parla)" opacity="0.8" />
+    <path d="M1252,1150 C1110,1165 990,1210 870,1300" fill="none" stroke="#FF7AA8" stroke-width="2.5" opacity="0.9" />
     <linearGradient id="taban" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E3125B" stop-opacity="0" /><stop offset="0.5" stop-color="#E3125B" stop-opacity="0.9" /><stop offset="1" stop-color="#E3125B" stop-opacity="0" /></linearGradient>
     <rect x="160" y="1650" width="932" height="4" rx="2" fill="url(#taban)" />
   </svg>

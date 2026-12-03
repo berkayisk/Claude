@@ -5,3 +5,4 @@
 - Logo: m_harf → magenta M (girdiler/m_magenta.png) + logo_beyaz'ın yazı kısmı (girdiler/logo_yazi.png). Font Poppins.
 - Askı deliği yeri üst ortada koyu yuva olarak bırakıldı.
 - v2: yan dalgalar 'kanat' gibi bulundu → radyal degrade (kenarda magenta, içe doğru şeffaf) + 14 px bulanıklık; üstte solan ince parlak çizgi.
+- v3 (kullanıcı: 'o kısmı buradaki gibi yap'): dalgalar ilk referanstaki gibi dolgun magenta yüzeyler (sol üst 865'ten, sağ 1150'den), üst kenarda parlak çizgi, aşağı doğru dikey degrade ile isim panelinin altında şeffaflaşır.
