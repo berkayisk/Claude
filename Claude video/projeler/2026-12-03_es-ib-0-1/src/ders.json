@@ -10,88 +10,33 @@
  "parcalar": [
   {
    "bas": 0,
-   "kare": 363,
+   "kare": 3076,
    "tl": 0
   },
   {
-   "bas": 366,
-   "kare": 500,
-   "tl": 363
-  },
-  {
-   "bas": 869,
-   "kare": 59,
-   "tl": 863
-  },
-  {
-   "bas": 932,
-   "kare": 735,
-   "tl": 922
-  },
-  {
-   "bas": 1670,
-   "kare": 497,
-   "tl": 1657
-  },
-  {
-   "bas": 2169,
-   "kare": 383,
-   "tl": 2154
-  },
-  {
-   "bas": 2555,
-   "kare": 144,
-   "tl": 2537
-  },
-  {
-   "bas": 2702,
-   "kare": 71,
-   "tl": 2681
-  },
-  {
-   "bas": 2778,
-   "kare": 130,
-   "tl": 2752
-  },
-  {
-   "bas": 2913,
-   "kare": 162,
-   "tl": 2882
-  },
-  {
-   "bas": 3080,
+   "bas": 3081,
    "kare": 36,
-   "tl": 3044
+   "tl": 3076
   },
   {
    "bas": 3129,
-   "kare": 136,
-   "tl": 3080
+   "kare": 414,
+   "tl": 3112
   },
   {
-   "bas": 3268,
-   "kare": 225,
-   "tl": 3216
-  },
-  {
-   "bas": 3495,
-   "kare": 47,
-   "tl": 3441
-  },
-  {
-   "bas": 3553,
-   "kare": 484,
-   "tl": 3488
+   "bas": 3555,
+   "kare": 483,
+   "tl": 3526
   },
   {
    "bas": 4043,
-   "kare": 269,
-   "tl": 3972
+   "kare": 270,
+   "tl": 4009
   },
   {
-   "bas": 4317,
-   "kare": 594,
-   "tl": 4241
+   "bas": 4318,
+   "kare": 593,
+   "tl": 4279
   }
  ],
  "altyazi": [
@@ -101,18 +46,18 @@
    "e": 1.6
   },
   {
-   "m": "Merdiven eğitim serisinin ilk adımı",
+   "m": "Merdiven eğitim serisinin",
    "s": 1.6,
-   "e": 3.92
+   "e": 3.06
   },
   {
-   "m": "olan İlk Basamak eğitim serisinin",
-   "s": 3.92,
-   "e": 6.06
+   "m": "ilk adımı olan İlk Basamak",
+   "s": 3.48,
+   "e": 5.08
   },
   {
-   "m": "ilk bölümüne hoş geldin",
-   "s": 6.46,
+   "m": "eğitim serisinin ilk bölümüne hoş geldin",
+   "s": 5.08,
    "e": 7.8
   },
   {
@@ -126,394 +71,349 @@
    "e": 11.72
   },
   {
-   "m": "bile sosyal medya üzerinden",
+   "m": "bile sosyal medya üzerinden satış yapabileceği",
    "s": 11.72,
-   "e": 13.6
-  },
-  {
-   "m": "satış yapabileceği",
-   "s": 13.6,
-   "e": 14.56
+   "e": 14.66
   },
   {
    "m": "otomasyonlar kurabileceği ve bir sistem",
-   "s": 14.96,
-   "e": 17.06
+   "s": 15.06,
+   "e": 17.16
   },
   {
    "m": "inşa edebileceği hâle getirmek",
-   "s": 17.06,
-   "e": 18.76
+   "s": 17.16,
+   "e": 18.86
   },
   {
    "m": "Merdiven eğitim serisinin isminin Merdiven",
-   "s": 18.76,
-   "e": 20.66
+   "s": 18.86,
+   "e": 20.76
   },
   {
    "m": "olmasının aslında temelde bir nedeni var",
-   "s": 20.66,
-   "e": 23.04
+   "s": 20.76,
+   "e": 23.14
   },
   {
    "m": "Burada üç etapta başlangıç",
-   "s": 23.04,
-   "e": 24.74
+   "s": 23.14,
+   "e": 24.84
   },
   {
    "m": "orta ve ileri seviye olmak üzere farklı",
-   "s": 24.74,
-   "e": 26.9
+   "s": 24.84,
+   "e": 27.0
   },
   {
    "m": "seviyelerde eğitimler vereceğiz",
-   "s": 26.9,
-   "e": 28.92
+   "s": 27.0,
+   "e": 28.7
   },
   {
    "m": "İlk Basamak eğitimimizde hiç sosyal medya",
-   "s": 28.92,
-   "e": 31.867
+   "s": 29.12,
+   "e": 32.2
   },
   {
-   "m": "bilmeyen birinin sosyal",
-   "s": 31.867,
-   "e": 33.127
-  },
-  {
-   "m": "medya hesap kurulumları",
-   "s": 33.127,
-   "e": 34.527
+   "m": "bilmeyen birinin sosyal medya hesap kurulumları",
+   "s": 32.2,
+   "e": 34.86
   },
   {
    "m": "adım adım sosyal medyasını inşa etmesi",
-   "s": 34.527,
-   "e": 37.307
+   "s": 34.86,
+   "e": 37.64
   },
   {
    "m": "ve ilk siparişini alacağı sürece kadar",
-   "s": 37.307,
-   "e": 39.527
+   "s": 37.64,
+   "e": 39.86
   },
   {
-   "m": "ilerlemesiyle ilgili",
-   "s": 39.527,
-   "e": 40.607
-  },
-  {
-   "m": "birçok eğitimimiz olacak",
-   "s": 40.987,
-   "e": 42.487
+   "m": "ilerlemesiyle ilgili birçok eğitimimiz olacak",
+   "s": 39.86,
+   "e": 42.82
   },
   {
    "m": "İlk Basamak eğitim serimiz dokuz modül",
-   "s": 42.487,
-   "e": 44.727
+   "s": 42.82,
+   "e": 45.06
   },
   {
-   "m": "28 dersten oluşuyor ve bununla beraber",
-   "s": 45.287,
-   "e": 47.667
+   "m": "28 dersten oluşuyor ve bununla",
+   "s": 45.62,
+   "e": 47.48
   },
   {
-   "m": "devamlılığınızı sağlayarak daha",
-   "s": 47.667,
-   "e": 49.707
+   "m": "beraber devamlılığınızı",
+   "s": 47.48,
+   "e": 48.92
   },
   {
-   "m": "verimli bir eğitim aşaması geçirebilmeniz",
-   "s": 49.707,
-   "e": 51.627
+   "m": "sağlayarak daha verimli bir eğitim aşaması",
+   "s": 48.92,
+   "e": 51.26
   },
   {
-   "m": "için bir ödev sistemi kurduk",
-   "s": 51.627,
-   "e": 53.427
+   "m": "geçirebilmeniz için bir ödev sistemi kurduk",
+   "s": 51.26,
+   "e": 53.76
   },
   {
    "m": "Ödev sistemi sonucunda yaptığınız",
-   "s": 53.787,
-   "e": 56.027
+   "s": 54.12,
+   "e": 56.46
   },
   {
    "m": "ödevlerin zamanında verilmesi ve doğru",
-   "s": 56.027,
-   "e": 58.567
+   "s": 56.46,
+   "e": 59.0
   },
   {
    "m": "şekilde yapılmasıyla puanlar alacaksınız",
-   "s": 58.567,
-   "e": 61.267
+   "s": 59.0,
+   "e": 61.7
   },
   {
    "m": "Aldığınız puanlar sonucunda",
-   "s": 61.267,
-   "e": 62.967
+   "s": 61.7,
+   "e": 63.4
   },
   {
    "m": "ödüllendirileceksiniz de",
-   "s": 62.967,
-   "e": 64.306
+   "s": 63.4,
+   "e": 64.739
   },
   {
    "m": "Web sitemizde bunlarla ilgili",
-   "s": 64.707,
-   "e": 66.627
+   "s": 65.14,
+   "e": 67.06
   },
   {
    "m": "detaylar zaten mevcut",
-   "s": 66.627,
-   "e": 67.947
+   "s": 67.06,
+   "e": 68.38
   },
   {
    "m": "Mutlaka bunları da inceleyin",
-   "s": 67.947,
-   "e": 69.427
+   "s": 68.38,
+   "e": 69.86
   },
   {
    "m": "İlk Basamak'ın ardından Yükseliş eğitimimiz",
-   "s": 69.427,
-   "e": 71.587
+   "s": 69.86,
+   "e": 72.02
   },
   {
    "m": "Yükseliş eğitimimizin ardından",
-   "s": 71.98,
-   "e": 73.4
+   "s": 72.48,
+   "e": 73.9
   },
   {
    "m": "da Zirve eğitimimiz gelecek",
-   "s": 73.4,
-   "e": 75.04
+   "s": 73.9,
+   "e": 75.54
   },
   {
    "m": "Sizi ilk Basamak'tan Zirve'ye kadar",
-   "s": 75.42,
-   "e": 77.6
+   "s": 75.92,
+   "e": 78.1
   },
   {
    "m": "çıkaracak bir eğitim inşa ettik",
-   "s": 77.6,
-   "e": 79.7
+   "s": 78.1,
+   "e": 80.2
   },
   {
    "m": "İlk Basamak eğitimi aslında gerçekten",
-   "s": 79.7,
-   "e": 81.94
+   "s": 80.2,
+   "e": 82.44
   },
   {
    "m": "tamamen sıfırda olanlara uygun bir eğitim",
-   "s": 81.94,
-   "e": 84.72
+   "s": 82.44,
+   "e": 84.9
   },
   {
    "m": "Çünkü burada biz Instagram hesap kurulumuna",
-   "s": 84.72,
-   "e": 87.64
+   "s": 85.32,
+   "e": 88.24
   },
   {
    "m": "kadar eğitimler veriyor olacağız",
-   "s": 87.64,
-   "e": 89.5
+   "s": 88.24,
+   "e": 89.82
   },
   {
    "m": "Profesyonel hesaba nasıl geçiş yapılır?",
-   "s": 89.5,
-   "e": 91.873
+   "s": 90.2,
+   "e": 92.3
   },
   {
    "m": "Profesyonel hesaba geçiş yapıldıktan",
-   "s": 91.873,
-   "e": 93.733
+   "s": 92.74,
+   "e": 94.6
   },
   {
    "m": "sonra kategoriler nasıl seçilmelidir?",
-   "s": 93.733,
-   "e": 96.207
+   "s": 94.6,
+   "e": 96.8
   },
   {
    "m": "Hangi kategoride nasıl ilerlenmelidir?",
-   "s": 96.207,
-   "e": 98.787
+   "s": 97.24,
+   "e": 99.82
   },
   {
-   "m": "Biyografi yazılarınız",
-   "s": 98.787,
-   "e": 99.927
+   "m": "Biyografi yazılarınız nasıl oluşturulmalıdır?",
+   "s": 99.82,
+   "e": 102.653
   },
   {
-   "m": "nasıl oluşturulmalıdır?",
-   "s": 100.287,
-   "e": 101.62
+   "m": "Profil resminiz, kullanıcı adınız ve bunun yanı",
+   "s": 102.653,
+   "e": 105.533
   },
   {
-   "m": "Profil resminiz",
-   "s": 101.62,
-   "e": 102.787
-  },
-  {
-   "m": "kullanıcı adınız ve bunun yanı sıra",
-   "s": 102.787,
-   "e": 104.827
-  },
-  {
-   "m": "isminiz bile bizim için çok çok önemli",
-   "s": 104.827,
-   "e": 107.347
+   "m": "sıra isminiz bile bizim için çok çok önemli",
+   "s": 105.533,
+   "e": 108.093
   },
   {
    "m": "Dolayısıyla bunların nasıl yapılacağıyla",
-   "s": 107.347,
-   "e": 109.267
+   "s": 108.513,
+   "e": 110.433
   },
   {
-   "m": "ilgili size detaylı",
-   "s": 109.267,
-   "e": 110.327
+   "m": "ilgili size detaylı bilgiler veriyor olacağız",
+   "s": 110.433,
+   "e": 112.553
   },
   {
-   "m": "bilgiler veriyor olacağız",
-   "s": 110.327,
-   "e": 111.387
-  },
-  {
-   "m": "Story kullanımınız",
-   "s": 111.787,
-   "e": 112.967
-  },
-  {
-   "m": "paylaşımlarınızın düzeni",
-   "s": 112.967,
-   "e": 114.487
+   "m": "Story kullanımınız, paylaşımlarınızın düzeni",
+   "s": 112.953,
+   "e": 115.653
   },
   {
    "m": "paylaşım saatleriniz, açıklama yazılarınız",
-   "s": 114.84,
-   "e": 117.693
+   "s": 116.073,
+   "e": 118.893
   },
   {
    "m": "bunların tamamına bu eğitim",
-   "s": 117.693,
-   "e": 119.293
+   "s": 118.893,
+   "e": 120.493
   },
   {
    "m": "serisinde değiniyor olacağız",
-   "s": 119.293,
-   "e": 120.793
+   "s": 120.493,
+   "e": 121.993
   },
   {
    "m": "Aynı zamanda Merdiven eğitiminin",
-   "s": 120.793,
-   "e": 122.933
+   "s": 121.993,
+   "e": 124.133
   },
   {
    "m": "tamamını takip eden arkadaşlarımız için",
-   "s": 122.933,
-   "e": 124.953
+   "s": 124.133,
+   "e": 126.153
   },
   {
    "m": "özel avantajlar da sunuyor olacağız",
-   "s": 125.373,
-   "e": 127.513
+   "s": 126.573,
+   "e": 128.713
   },
   {
-   "m": "Çünkü ilk Basamak eğitimiyle",
-   "s": 127.513,
-   "e": 128.872
+   "m": "Çünkü ilk Basamak eğitimiyle başlayıp Zirve",
+   "s": 128.713,
+   "e": 130.933
   },
   {
-   "m": "başlayıp Zirve basamağına kadar",
-   "s": 128.872,
-   "e": 130.513
+   "m": "basamağına kadar ilerliyor",
+   "s": 130.933,
+   "e": 132.113
   },
   {
-   "m": "ilerliyor olmanız çok çok önemli",
-   "s": 130.513,
-   "e": 132.533
+   "m": "olmanız çok çok önemli",
+   "s": 132.113,
+   "e": 133.767
   },
   {
-   "m": "Dolayısıyla buradaki devamlılığınızı",
-   "s": 132.533,
-   "e": 134.173
+   "m": "Dolayısıyla buradaki devamlılığınızı sağlamak",
+   "s": 133.767,
+   "e": 135.867
   },
   {
-   "m": "sağlamak adına birçok noktada",
-   "s": 134.173,
-   "e": 136.273
-  },
-  {
-   "m": "size destek sağlayacağız",
-   "s": 136.273,
-   "e": 137.693
+   "m": "adına birçok noktada size destek sağlayacağız",
+   "s": 135.867,
+   "e": 138.927
   },
   {
    "m": "Bu video eğitimimizi kısaca tanıtmakla",
-   "s": 137.693,
-   "e": 139.873
+   "s": 138.927,
+   "e": 141.107
   },
   {
    "m": "ilgili olan ilk bölümümüzdü",
-   "s": 139.873,
-   "e": 141.527
+   "s": 141.107,
+   "e": 142.76
   },
   {
    "m": "Devam bölümlerinde artık detaylıca",
-   "s": 141.527,
-   "e": 143.407
+   "s": 142.76,
+   "e": 144.64
   },
   {
    "m": "neler yapacağımıza",
-   "s": 143.407,
-   "e": 144.607
+   "s": 144.64,
+   "e": 145.84
   },
   {
    "m": "nasıl ilerleyeceğimize değiniyor olacağız",
-   "s": 144.607,
-   "e": 146.327
+   "s": 145.84,
+   "e": 147.56
   },
   {
-   "m": "Bir sonraki videomuzda",
-   "s": 146.327,
-   "e": 147.507
-  },
-  {
-   "m": "sizlerle birlikte sosyal",
-   "s": 147.507,
-   "e": 148.747
+   "m": "Bir sonraki videomuzda sizlerle birlikte sosyal",
+   "s": 147.56,
+   "e": 149.98
   },
   {
    "m": "medyada satışa giden yolu inceleyeceğiz",
-   "s": 148.747,
-   "e": 151.187
+   "s": 149.98,
+   "e": 152.42
   },
   {
    "m": "Adım adım nasıl ilerlemelisiniz",
-   "s": 151.187,
-   "e": 152.927
+   "s": 152.42,
+   "e": 154.16
   },
   {
    "m": "neler yapmalısınız?",
-   "s": 152.927,
-   "e": 154.167
+   "s": 154.16,
+   "e": 155.4
   },
   {
    "m": "Bir yol haritası şeklinde size",
-   "s": 154.167,
-   "e": 156.107
+   "s": 155.4,
+   "e": 157.34
   },
   {
    "m": "bunları anlatıyor olacağız",
-   "s": 156.107,
-   "e": 157.487
+   "s": 157.34,
+   "e": 158.72
   },
   {
    "m": "Bir sonraki videomuzda görüşmek üzere",
-   "s": 157.487,
-   "e": 159.327
+   "s": 158.72,
+   "e": 160.56
   },
   {
    "m": "Ödevlerinizi tamamlamayı unutmayın",
-   "s": 159.327,
-   "e": 160.907
+   "s": 160.56,
+   "e": 162.14
   }
  ],
  "olaylar": [
@@ -532,19 +432,19 @@
    "ogeler": [
     {
      "metin": "Sosyal medyadan satış yapar",
-     "s": 13.5
+     "s": 13.6
     },
     {
      "metin": "Otomasyonlar kurar",
-     "s": 14.86
+     "s": 14.96
     },
     {
      "metin": "Kendi sistemini inşa eder",
-     "s": 16.54
+     "s": 16.64
     }
    ],
    "s": 8.83,
-   "son": 19.22
+   "son": 19.32
   },
   {
    "tip": "merdiven",
@@ -554,21 +454,21 @@
     {
      "metin": "İlk Basamak",
      "alt": "Başlangıç",
-     "s": 23.92
+     "s": 24.02
     },
     {
      "metin": "Yükseliş",
      "alt": "Orta seviye",
-     "s": 24.64
+     "s": 24.74
     },
     {
      "metin": "Zirve",
      "alt": "İleri seviye",
-     "s": 25.02
+     "s": 25.12
     }
    ],
-   "s": 22.89,
-   "son": 29.5
+   "s": 22.99,
+   "son": 29.6
   },
   {
    "tip": "panel",
@@ -577,19 +477,19 @@
    "ogeler": [
     {
      "metin": "Hesap kurulumu",
-     "s": 33.327
+     "s": 33.66
     },
     {
      "metin": "Adım adım inşa",
-     "s": 34.427
+     "s": 34.76
     },
     {
      "metin": "İlk sipariş",
-     "s": 37.367
+     "s": 37.7
     }
    ],
-   "s": 33.177,
-   "son": 40.907
+   "s": 33.51,
+   "son": 41.24
   },
   {
    "tip": "rakam",
@@ -599,16 +499,16 @@
     {
      "metin": "9",
      "alt": "modül",
-     "s": 43.947
+     "s": 44.28
     },
     {
      "metin": "28",
      "alt": "ders",
-     "s": 45.187
+     "s": 45.52
     }
    ],
-   "s": 43.897,
-   "son": 47.987
+   "s": 44.23,
+   "son": 48.32
   },
   {
    "tip": "akis",
@@ -618,21 +518,21 @@
     {
      "metin": "Ödev",
      "alt": "zamanında ve doğru",
-     "s": 53.687
+     "s": 54.02
     },
     {
      "metin": "Puan",
      "alt": "her ödev puan getirir",
-     "s": 59.847
+     "s": 60.28
     },
     {
      "metin": "Ödül",
      "alt": "en çok puan toplayana",
-     "s": 62.867
+     "s": 63.3
     }
    ],
-   "s": 53.637,
-   "son": 65.106
+   "s": 53.97,
+   "son": 65.539
   },
   {
    "tip": "merdiven",
@@ -643,21 +543,21 @@
     {
      "metin": "İlk Basamak",
      "alt": "Başlangıç",
-     "s": 69.327
+     "s": 69.76
     },
     {
      "metin": "Yükseliş",
      "alt": "Orta seviye",
-     "s": 70.567
+     "s": 71.0
     },
     {
      "metin": "Zirve",
      "alt": "İleri seviye",
-     "s": 73.54
+     "s": 74.04
     }
    ],
-   "s": 69.277,
-   "son": 80.0
+   "s": 69.71,
+   "son": 80.5
   },
   {
    "tip": "panel",
@@ -666,11 +566,11 @@
    "ogeler": [
     {
      "metin": "Profesyonel hesap",
-     "s": 86.96
+     "s": 87.56
     }
    ],
-   "s": 85.7,
-   "son": 89.42
+   "s": 86.3,
+   "son": 90.02
   },
   {
    "tip": "liste",
@@ -680,39 +580,39 @@
    "ogeler": [
     {
      "metin": "Profesyonel hesaba geçiş",
-     "s": 89.4
+     "s": 90.1
     },
     {
      "metin": "Kategori seçimi",
-     "s": 94.053
+     "s": 94.92
     },
     {
      "metin": "Biyografi",
-     "s": 98.687
+     "s": 99.72
     },
     {
      "metin": "Profil resmi ve kullanıcı adı",
-     "s": 101.52
+     "s": 102.553
     },
     {
      "metin": "İsim alanı",
-     "s": 104.727
+     "s": 105.793
     },
     {
      "metin": "Story kullanımı",
-     "s": 111.687
+     "s": 112.853
     },
     {
      "metin": "Paylaşım düzeni ve saatleri",
-     "s": 112.867
+     "s": 114.033
     },
     {
      "metin": "Açıklama yazıları",
-     "s": 116.353
+     "s": 117.553
     }
    ],
-   "s": 89.35,
-   "son": 121.133
+   "s": 90.05,
+   "son": 122.333
   },
   {
    "tip": "siradaki",
@@ -720,8 +620,8 @@
    "kod2": "İB-0.2",
    "baslik2": "Satışa giden yol",
    "not": "Ödevini tamamlamayı unutma",
-   "s": 146.177,
-   "son": 161.167
+   "s": 147.41,
+   "son": 162.4
   }
  ],
  "temel": [
@@ -730,60 +630,60 @@
    "mod": "genis"
   },
   {
-   "t": 18.71,
+   "t": 18.81,
    "mod": "yakin"
   },
   {
-   "t": 79.65,
+   "t": 80.15,
    "mod": "genis"
   },
   {
-   "t": 120.743,
+   "t": 121.943,
    "mod": "yakin"
   },
   {
-   "t": 137.643,
+   "t": 138.877,
    "mod": "genis"
   }
  ],
  "kamera": [
   {
    "s": 8.48,
-   "e": 19.22,
+   "e": 19.32,
    "mod": "kisi_sol"
   },
   {
-   "s": 22.54,
-   "e": 29.5,
+   "s": 22.64,
+   "e": 29.6,
    "mod": "kisi_sol"
   },
   {
-   "s": 43.547,
-   "e": 47.987,
+   "s": 43.88,
+   "e": 48.32,
    "mod": "kisi_sag"
   },
   {
-   "s": 53.287,
-   "e": 65.106,
+   "s": 53.62,
+   "e": 65.539,
    "mod": "kisi_sol"
   },
   {
-   "s": 68.927,
-   "e": 80.0,
+   "s": 69.36,
+   "e": 80.5,
    "mod": "kisi_sag"
   },
   {
-   "s": 89.0,
-   "e": 121.133,
+   "s": 89.7,
+   "e": 122.333,
    "mod": "kisi_sol"
   },
   {
-   "s": 145.827,
-   "e": 161.167,
+   "s": 147.06,
+   "e": 162.4,
    "mod": "kisi_sol"
   }
  ],
- "toplamKare": 4835,
+ "toplamKare": 4872,
  "muzik": null,
  "muzikSes": 0.05
 }

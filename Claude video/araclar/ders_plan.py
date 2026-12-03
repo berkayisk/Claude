@@ -70,6 +70,14 @@ for n, (a, b) in enumerate(birles):
     if araliklar and a2 <= araliklar[-1][1]: araliklar[-1][1] = b2
     else: araliklar.append([a2, b2])
 
+# çok kısa kesim (< MIN_KESIM) kazanç sağlamaz, sadece görüntü sıçratır: birleştir
+MIN_KESIM = AYAR.get("min_kesim", 0.18)
+tmp = []
+for a, b in araliklar:
+    if tmp and a - tmp[-1][1] < MIN_KESIM: tmp[-1][1] = b
+    else: tmp.append([a, b])
+araliklar = tmp
+
 # kare hizası: baş floor, son ceil
 parcalar = []; tl = 0
 for a, b in araliklar:
