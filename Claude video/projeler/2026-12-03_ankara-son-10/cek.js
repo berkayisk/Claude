@@ -1,7 +1,7 @@
 const { chromium } = require('playwright');
 const path = require('path');
-const boy = { gonderi: { h: 1350, fh: '760px', fp: '62% 45%', ut: '64px', at: '548px' },
-              hikaye:  { h: 1920, fh: '1000px', fp: '66% 45%', ut: '210px', at: '800px' } };
+const boy = { gonderi: { h: 1350, fh: '900px', fp: '62% 45%', ut: '0', at: '680px' },
+              hikaye:  { h: 1920, fh: '1180px', fp: '66% 45%', ut: '0', at: '960px' } };
 (async () => {
   const b = await chromium.launch();
   for (const [ad, v] of Object.entries(boy)) {
