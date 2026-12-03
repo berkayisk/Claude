@@ -365,7 +365,7 @@ export const Ders: React.FC<{ v: DersVeri }> = ({ v }) => {
           </AbsoluteFill>
         </AbsoluteFill>
         {/* vinyet */}
-        <AbsoluteFill style={{ background: "radial-gradient(ellipse 75% 70% at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.42) 100%)" }} />
+        <AbsoluteFill style={{ background: "radial-gradient(ellipse 75% 70% at 50% 45%, rgba(0,0,0,0) 60%, rgba(0,0,0,0.28) 100%)" }} />
         {/* panel karartma */}
         {pg > 0 && <AbsoluteFill style={{ background: `rgba(8,10,14,${0.72 * pg})` }} />}
 
