@@ -9,7 +9,7 @@
 - Kart gelince kamera yaklaşır ve kişiyi karşı tarafa alır (kisi_sol / kisi_sag, z 1.3); kart boş tarafta.
 - **STOK GÖRÜNTÜ YOK.** B-roll = tam ekran animasyon paneli (arka plan: kendi görüntüsü bulanık + koyu; üstte o anki sözle
   eşleşen yazı/kart/liste). Bu derste: "yol" (3 adım, söyledikçe yanar) ve "telefon" (profil iskeleti + Profesyonel hesap anahtarı).
-- Arka planda HAFİF derinlik: araclar/derinlik.py varsayılanı sigma 3.5, koyu 0.97 (v1 sigma 9 / koyu 0.90 kullanıcıya yapay geldi). Vinyet hafif (kenar 0.28).
+- Arka planda HAFİF derinlik: araclar/derinlik.py varsayılanı sigma 3.5, koyu 0.97 (v1 sigma 9 / koyu 0.90 kullanıcıya yapay geldi). Vinyet v1 gibi (kenar 0.42, kullanıcı onaylı).
 - Hafif vinyet. Doğal boşluk kesimi (boşluk >0.34 sn → 0.24 sn; kısa duraklar kalır).
 - Sadece giriş ve çıkışta sakin geçiş (siyahtan blur ile açılış, sonda kararma). Kısık SFX (earshot: whoosh/soft, thump/appear,
   tick/soft, slide/panel, rise/reverse). Müzik yok (istenirse eklenir).
