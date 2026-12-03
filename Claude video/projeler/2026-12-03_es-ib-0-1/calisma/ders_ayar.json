@@ -1,0 +1,262 @@
+{
+ "kod": "İB-0.1",
+ "baslik": "Hoş geldin",
+ "seri": "İlk Basamak",
+ "video": "derin_1440.mp4",
+ "yuz": [
+  940,
+  480
+ ],
+ "bosluk_max": 0.34,
+ "bosluk_hedef": 0.24,
+ "altyazi_karakter": 48,
+ "duzelt": {
+  "basamak": "Basamak",
+  "basamağın": "Basamak'ın",
+  "basamaktan": "Basamak'tan",
+  "yükseliş": "Yükseliş",
+  "zirve": "Zirve",
+  "zirveye": "Zirve'ye",
+  "merdiven": "Merdiven",
+  "28": "28"
+ },
+ "ilk_plan": "genis",
+ "kamera": [
+  {
+   "ifade": "Merdiven eğitim serisinin isminin",
+   "mod": "yakin"
+  },
+  {
+   "ifade": "İlk basamak eğitimi aslında gerçekten",
+   "mod": "genis"
+  },
+  {
+   "ifade": "Aynı zamanda merdiven eğitiminin",
+   "mod": "yakin"
+  },
+  {
+   "ifade": "Bu video eğitimimizi kısaca",
+   "mod": "genis"
+  }
+ ],
+ "olaylar": [
+  {
+   "tip": "altbant",
+   "ifade": "Merhabalar",
+   "bitis": "hoş geldin",
+   "once": 0,
+   "sonra": 1.2,
+   "ad": "Berkay Işık",
+   "unvan": "Etkileşim Sihirbazı"
+  },
+  {
+   "tip": "liste",
+   "ifade": "hedefimiz",
+   "bitis": "hâle getirmek",
+   "taraf": "sag",
+   "baslik": "Hedef",
+   "alt": "Hiç bilmeyen biri bile:",
+   "ogeler": [
+    {
+     "metin": "Sosyal medyadan satış yapar",
+     "ifade": "satış yapabileceği"
+    },
+    {
+     "metin": "Otomasyonlar kurar",
+     "ifade": "otomasyonlar"
+    },
+    {
+     "metin": "Kendi sistemini inşa eder",
+     "ifade": "sistem inşa"
+    }
+   ]
+  },
+  {
+   "tip": "merdiven",
+   "ifade": "Burada üç etapta",
+   "bitis": "eğitimler vereceğiz",
+   "taraf": "sag",
+   "sonra": 0.9,
+   "baslik": "3 basamak",
+   "ogeler": [
+    {
+     "metin": "İlk Basamak",
+     "alt": "Başlangıç",
+     "ifade": "başlangıç"
+    },
+    {
+     "metin": "Yükseliş",
+     "alt": "Orta seviye",
+     "ifade": "orta"
+    },
+    {
+     "metin": "Zirve",
+     "alt": "İleri seviye",
+     "ifade": "ileri"
+    }
+   ]
+  },
+  {
+   "tip": "panel",
+   "cesit": "yol",
+   "ifade": "hesap kurulumları",
+   "bitis": "ilerlemesiyle ilgili",
+   "once": 0.25,
+   "sonra": 0.3,
+   "baslik": "Sıfırdan ilk siparişe",
+   "ogeler": [
+    {
+     "metin": "Hesap kurulumu",
+     "ifade": "hesap kurulumları"
+    },
+    {
+     "metin": "Adım adım inşa",
+     "ifade": "adım adım"
+    },
+    {
+     "metin": "İlk sipariş",
+     "ifade": "ilk siparişini"
+    }
+   ]
+  },
+  {
+   "tip": "rakam",
+   "ifade": "dokuz modül",
+   "bitis": "dersten oluşuyor",
+   "taraf": "sol",
+   "sonra": 1.4,
+   "baslik": "İlk Basamak",
+   "ogeler": [
+    {
+     "metin": "9",
+     "alt": "modül",
+     "ifade": "dokuz"
+    },
+    {
+     "metin": "28",
+     "alt": "ders",
+     "ifade": "28"
+    }
+   ]
+  },
+  {
+   "tip": "akis",
+   "ifade": "Ödev sistemi sonucunda",
+   "bitis": "ödüllendirileceksiniz de",
+   "taraf": "sag",
+   "sonra": 0.8,
+   "baslik": "Merdiven Ligi",
+   "ogeler": [
+    {
+     "metin": "Ödev",
+     "alt": "zamanında ve doğru",
+     "ifade": "Ödev sistemi"
+    },
+    {
+     "metin": "Puan",
+     "alt": "her ödev puan getirir",
+     "ifade": "puanlar alacaksınız"
+    },
+    {
+     "metin": "Ödül",
+     "alt": "en çok puan toplayana",
+     "ifade": "ödüllendirileceksiniz"
+    }
+   ]
+  },
+  {
+   "tip": "merdiven",
+   "ifade": "İlk basamağın ardından",
+   "bitis": "inşa ettik",
+   "taraf": "sol",
+   "sonra": 0.6,
+   "baslik": "Merdiven",
+   "ilerle": true,
+   "ogeler": [
+    {
+     "metin": "İlk Basamak",
+     "alt": "Başlangıç",
+     "ifade": "İlk basamağın"
+    },
+    {
+     "metin": "Yükseliş",
+     "alt": "Orta seviye",
+     "ifade": "yükseliş eğitimimiz"
+    },
+    {
+     "metin": "Zirve",
+     "alt": "İleri seviye",
+     "ifade": "zirve eğitimimiz"
+    }
+   ]
+  },
+  {
+   "tip": "panel",
+   "cesit": "telefon",
+   "ifade": "Instagram hesap kurulumuna",
+   "bitis": "eğitimler veriyor olacağız",
+   "once": 0.3,
+   "sonra": 0.2,
+   "baslik": "Hesap kurulumundan başlıyoruz",
+   "ogeler": [
+    {
+     "metin": "Profesyonel hesap",
+     "ifade": "kurulumuna"
+    }
+   ]
+  },
+  {
+   "tip": "liste",
+   "ifade": "Profesyonel hesaba nasıl geçiş",
+   "bitis": "değiniyor olacağız",
+   "taraf": "sag",
+   "sonra": 0.6,
+   "baslik": "Bu eğitimde",
+   "tikli": true,
+   "ogeler": [
+    {
+     "metin": "Profesyonel hesaba geçiş",
+     "ifade": "Profesyonel hesaba nasıl"
+    },
+    {
+     "metin": "Kategori seçimi",
+     "ifade": "kategoriler nasıl"
+    },
+    {
+     "metin": "Biyografi",
+     "ifade": "Biyografi yazılarınız"
+    },
+    {
+     "metin": "Profil resmi ve kullanıcı adı",
+     "ifade": "Profil resminiz"
+    },
+    {
+     "metin": "İsim alanı",
+     "ifade": "isminiz bile"
+    },
+    {
+     "metin": "Story kullanımı",
+     "ifade": "Story kullanımınız"
+    },
+    {
+     "metin": "Paylaşım düzeni ve saatleri",
+     "ifade": "paylaşımlarınızın düzeni"
+    },
+    {
+     "metin": "Açıklama yazıları",
+     "ifade": "açıklama yazılarınız"
+    }
+   ]
+  },
+  {
+   "tip": "siradaki",
+   "ifade": "Bir sonraki videomuzda sizlerle",
+   "bitis": "tamamlamayı unutmayın",
+   "taraf": "sag",
+   "sonra": 0.5,
+   "kod2": "İB-0.2",
+   "baslik2": "Satışa giden yol",
+   "not": "Ödevini tamamlamayı unutma"
+  }
+ ]
+}
