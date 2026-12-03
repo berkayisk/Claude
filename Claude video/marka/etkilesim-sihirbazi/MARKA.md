@@ -2,7 +2,10 @@
 
 Instagram: **@etkilesimsihirbazi**, görünen ad "Etkileşim Sihirbazı | Berkay Işık | Onur Altunay", kategori "Dijital İçerik Üreticisi"
 Konu: **sosyal medya yönetimi** (Instagram, YouTube, sosyal medya; içerik → etkileşim → büyüme; eğitimler ve uygulanabilir taktikler)
-Videolarda: **Berkay Işık** ve **Onur Altunay** (ikisi de kamera önünde, genelde tek kişi + yaka/el mikrofonu)
+Videolarda: **Berkay Işık tek başına** (yaka/el mikrofonu). Kullanıcı kararı (2026-12-03): her plan, senaryo ve çekim listesi
+Berkay'ın tek başına çekeceği şekilde yazılır. Onur'la ikili video, skeç, parodi, müşteri-satıcı canlandırması YAZILMAZ;
+"Onur sorar / Onur cevaplar" gibi roller konmaz. Müşteri gerekiyorsa ekranda mesaj olarak (kurguda) gösterilir.
+Onur'u bir videoya Berkay kendisi eklemek isterse ekler; bunu planlarda varsayma.
 Durum (2026-11-25): 8 gönderi, 90 takipçi, son 30 günde 805 görüntüleme. Yeni hesap; büyütme aşamasında.
 
 Sıfırdan Satışa kanalından ve müşteri işlerinden AYRI bir iş kolu. Kanalın turuncu/lacivert stili, "İlk Ağızdan" kartı,
