@@ -1,0 +1,19 @@
+{
+ "reels_caption": "Sepete ekleyen her 10 kişiden 7'si ödeme yapmadan çıkıyor. Neden? 👇\n\n🧾 En büyük sebep: ödemede çıkan sürpriz ücretler (kargo, vergi, hizmet bedeli). Terk edenlerin yarıya yakını bu yüzden gidiyor.\n🔒 Yaklaşık beşte biri zorunlu üyelikten vazgeçiyor.\n🚚 Yaklaşık beşte biri teslimat çok uzun diye vazgeçiyor.\n\nÇözüm:\n✓ Kargo ücretini ürün sayfasında göster\n✓ Misafir alışverişe izin ver\n✓ Teslim tarihini gün olarak yaz: \"Perşembe kapında\"\n\nKaynak: Baymard Institute (50 araştırmanın ortalaması sepet terki %70,22; terk nedenleri anketi, \"sadece bakıyordum\" diyenler hariç)\n\nSenin müşterin en çok nerede vazgeçiyor? Yorumlara yaz 💬\n📤 Sepet terkiyle uğraşan satıcı arkadaşına gönder.\n\n#eticaret #sepetterki #dönüşümoranı",
+ "reels_yorum": "Sepet terkini ölçüyor musun? Panelinde 'sepete ekleme' ve 'satın alma' sayısını karşılaştır, oran sana nerede kaybettiğini söyler 👇",
+ "karusel_caption": "İndirim yapmadan önce bu tabloya bak 📌\n\nAynı kârı korumak için kaç kat satman gerektiğini gösteriyor:\ngereken satış katı = marj ÷ (marj − indirim)\n\nÖrnek: marjın %30, indirimin %20 → 30 ÷ 10 = 3 kat satış.\nİndirim marjına eşitse kârın sıfır; daha büyükse her siparişte zarar.\n\nKargo ve komisyonu düştükten sonraki gerçek marjınla hesapla. (Ürün maliyetinin değişmediği varsayılır.)\n\nSenin marjın kaç, en son yüzde kaç indirim yaptın? Yaz, birlikte bakalım 💬\n📤 Kampanya planlayan satıcı arkadaşına gönder.\n\n#eticaret #indirim #kârmarjı",
+ "karusel_alt_text": [
+  "İndirim yapmadan önce bu tabloya bak kapak",
+  "İndirim kârdan yer: 100 TL ürün örneği",
+  "Formül: marj bölü marj eksi indirim",
+  "Marj ve indirim oranına göre gereken satış katı tablosu",
+  "Tablo nasıl okunur",
+  "İndirim marja eşit veya büyükse kâr biter",
+  "İndirim yerine dört alternatif"
+ ],
+ "kaynaklar": [
+  "Baymard Institute, Cart Abandonment Rate: ortalama %70,22 (50 araştırma); terk nedenleri: ek maliyetler %40–48 (sürüme göre), zorunlu üyelik ~%19–24, yavaş teslimat ~%20–22 — https://baymard.com/blog/cart-abandonment-rate , https://baymard.com/learn/ux-statistics",
+  "Karusel formülü: aynı brüt kâr için gereken satış = m/(m−d) (maliyet sabit) — kendi hesabımız"
+ ],
+ "not": "Rakamlar Baymard sürümleri arasında değiştiği için videoda 'yarıya yakını' ve 'yaklaşık beşte biri' dendi."
+}
