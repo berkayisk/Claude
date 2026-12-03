@@ -9,3 +9,4 @@
 - v4: kırmızılık kartın en altına kadar (dalgalar + isim panelinin arkasından başlayan tam genişlik magenta taban, koyu magentaya iner).
 - v5: magenta tek parça saydam katman (opaklık 0.42→0.62, lacivert ve M filigranı altından görünür), parlak kenar çizgileri hafifletildi.
 - v6: daha saydam ve doğal: iki katman dalga (arkada daha geniş ve soluk, önde asıl), kenarlardan içeri sönen radyal magenta, screen karışımı, hafif yumuşak kenar; lacivert ve M içinden görünür.
+- v7: magenta yukarıdan aşağı sönerek laciverte döner (dikey maske 1 → 0, y 880–1724); en alt neredeyse lacivert, kesik yok.

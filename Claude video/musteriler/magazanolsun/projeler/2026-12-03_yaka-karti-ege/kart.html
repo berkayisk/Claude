@@ -48,17 +48,18 @@ body { width: 1252px; height: 1724px; }
     </defs>
     <rect x="790" y="560" width="560" height="564" fill="#1B3A7A" opacity="0.55" mask="url(#mM)" />
     <defs>
-      <radialGradient id="gSol" gradientUnits="userSpaceOnUse" cx="-60" cy="1250" r="900"><stop offset="0" stop-color="#FF2A6D" stop-opacity="0.55" /><stop offset="0.55" stop-color="#E3125B" stop-opacity="0.22" /><stop offset="1" stop-color="#E3125B" stop-opacity="0" /></radialGradient>
-      <radialGradient id="gSag" gradientUnits="userSpaceOnUse" cx="1312" cy="1380" r="820"><stop offset="0" stop-color="#FF2A6D" stop-opacity="0.55" /><stop offset="0.55" stop-color="#E3125B" stop-opacity="0.22" /><stop offset="1" stop-color="#E3125B" stop-opacity="0" /></radialGradient>
+      <radialGradient id="gSol" gradientUnits="userSpaceOnUse" cx="-60" cy="1250" r="900"><stop offset="0" stop-color="#FF2A6D" stop-opacity="0.7" /><stop offset="0.55" stop-color="#E3125B" stop-opacity="0.22" /><stop offset="1" stop-color="#E3125B" stop-opacity="0" /></radialGradient>
+      <radialGradient id="gSag" gradientUnits="userSpaceOnUse" cx="1312" cy="1380" r="820"><stop offset="0" stop-color="#FF2A6D" stop-opacity="0.7" /><stop offset="0.55" stop-color="#E3125B" stop-opacity="0.22" /><stop offset="1" stop-color="#E3125B" stop-opacity="0" /></radialGradient>
       <linearGradient id="gAlt" gradientUnits="userSpaceOnUse" x1="0" y1="1350" x2="0" y2="1724"><stop offset="0" stop-color="#E3125B" stop-opacity="0" /><stop offset="1" stop-color="#E3125B" stop-opacity="0.28" /></linearGradient>
+      <linearGradient id="soluk" gradientUnits="userSpaceOnUse" x1="0" y1="880" x2="0" y2="1724"><stop offset="0" stop-color="white" stop-opacity="1" /><stop offset="0.3" stop-color="white" stop-opacity="0.7" /><stop offset="0.55" stop-color="white" stop-opacity="0.32" /><stop offset="0.8" stop-color="white" stop-opacity="0.08" /><stop offset="1" stop-color="white" stop-opacity="0" /></linearGradient>
+      <mask id="mSoluk" maskUnits="userSpaceOnUse" x="0" y="0" width="1252" height="1724"><rect x="0" y="0" width="1252" height="1724" fill="url(#soluk)" /></mask>
       <filter id="kenar" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="2.5" /></filter>
     </defs>
-    <g style="mix-blend-mode: screen">
+    <g style="mix-blend-mode: screen" mask="url(#mSoluk)">
       <path d="M0,800 C210,815 380,920 500,1090 L500,1300 L800,1300 C940,1170 1090,1110 1252,1095 L1252,1724 L0,1724 Z" fill="url(#gSol)" opacity="0.45" filter="url(#kenar)" />
       <path d="M0,800 C210,815 380,920 500,1090 L500,1300 L800,1300 C940,1170 1090,1110 1252,1095 L1252,1724 L0,1724 Z" fill="url(#gSag)" opacity="0.45" filter="url(#kenar)" />
       <path d="M0,865 C160,878 300,950 420,1070 L420,1300 L870,1300 C990,1210 1110,1165 1252,1150 L1252,1724 L0,1724 Z" fill="url(#gSol)" filter="url(#kenar)" />
       <path d="M0,865 C160,878 300,950 420,1070 L420,1300 L870,1300 C990,1210 1110,1165 1252,1150 L1252,1724 L0,1724 Z" fill="url(#gSag)" filter="url(#kenar)" />
-      <path d="M0,865 C160,878 300,950 420,1070 L420,1300 L870,1300 C990,1210 1110,1165 1252,1150 L1252,1724 L0,1724 Z" fill="url(#gAlt)" />
     </g>
     <path d="M0,865 C160,878 300,950 420,1070" fill="none" stroke="url(#cSol)" stroke-width="2.5" opacity="0.7" />
     <path d="M1252,1150 C1110,1165 990,1210 870,1300" fill="none" stroke="url(#cSag)" stroke-width="2.5" opacity="0.7" />
