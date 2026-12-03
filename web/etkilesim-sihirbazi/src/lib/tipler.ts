@@ -13,6 +13,7 @@ export type Urun = {
   old_price: number | null;
   price_note: string | null;
   payment_url: string | null;
+  shopier_id?: string | null;
   level: number | null;
   has_league: boolean;
   bonus_cap: number;

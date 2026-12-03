@@ -461,3 +461,26 @@ create policy odevler_insert on storage.objects for insert to authenticated
 drop policy if exists odevler_read on storage.objects;
 create policy odevler_read on storage.objects for select
   using (bucket_id = 'odevler' and ((storage.foldername(name))[1] = auth.uid()::text or public.is_admin()));
+
+-- ───────────── Shopier otomatik sipariş bildirimi ─────────────
+-- Ürünün Shopier ürün numarası; boşsa "Shopier ürün linki"ndeki numaradan okunur
+alter table public.products add column if not exists shopier_id text;
+
+create table if not exists public.shopier_orders (
+  order_id text primary key,
+  email text,
+  buyer_name text,
+  product_ids text[] not null default '{}',
+  product_names text,
+  price numeric,
+  is_test boolean not null default false,
+  status text not null default 'yeni',   -- yeni, acildi, erisim_eklendi, manuel, test, hata
+  message text,
+  user_id uuid references public.profiles(id) on delete set null,
+  raw jsonb,
+  created_at timestamptz not null default now(),
+  updated_at timestamptz not null default now()
+);
+alter table public.shopier_orders enable row level security;
+drop policy if exists shopier_orders_admin on public.shopier_orders;
+create policy shopier_orders_admin on public.shopier_orders for all using (public.is_admin()) with check (public.is_admin());

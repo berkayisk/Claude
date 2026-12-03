@@ -49,7 +49,7 @@ export const HUKUKI_SAYFALAR: HukukiSayfa[] = [
       {
         metin: [
           "Eğitimlerin satışı Shopier üzerinden yapılır. Satış, ödeme, teslim, cayma ve iade koşulları Shopier'daki ürün sayfasında ve ödeme adımında sunulan Ön Bilgilendirme Formu ile Mesafeli Satış Sözleşmesi'ne tabidir. Bu site yalnızca satın alınan eğitimlerin izlendiği üye alanıdır.",
-          "Üyelik, Shopier siparişi onaylandıktan sonra tarafımızca oluşturulur ve giriş bilgileri üyeye iletilir. Üye, ilk girişte şifresini değiştirmekle ve giriş bilgilerini gizli tutmakla yükümlüdür.",
+          "Üyelik, Shopier siparişi onaylandığında Shopier'a bildirilen e-posta adresiyle otomatik oluşturulur ve bu adrese şifre belirleme linki gönderilir. Üye, şifresini kendisi belirlemekle ve giriş bilgilerini gizli tutmakla yükümlüdür.",
           "Hesap tek kişiliktir. Aynı hesabın birden fazla kişi tarafından kullanılması, içeriklerin kaydedilmesi, indirilmesi veya üçüncü kişilerle paylaşılması yasaktır ve erişimin kapatılma sebebidir.",
           "Üyenin yüklediği ödev dosyalarında müşteri adı, telefon numarası, adres gibi üçüncü kişilere ait kişisel veriler kapatılmış olmalıdır; aksi halde teslim kabul edilmez.",
           "Üye, teslim ettiği içeriklerin kendisine ait olduğunu beyan eder. Üye ayrıca itiraz etmedikçe teslim edilen içerikler eğitimde örnek olarak gösterilebilir.",

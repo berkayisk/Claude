@@ -24,6 +24,7 @@ function UrunFormu({ u }: { u?: Urun }) {
       {alan("price_note", "Fiyat notu", u?.price_note, { placeholder: "tek seferlik, aylık…" })}
       {alan("sort", "Sıra", u?.sort ?? 0, { type: "number" })}
       <div className="sm:col-span-2">{alan("payment_url", "Shopier ürün linki", u?.payment_url, { type: "url", placeholder: "https://www.shopier.com/…" })}</div>
+      {alan("shopier_id", "Shopier ürün no (boşsa linkten)", u?.shopier_id)}
       {alan("level", "Basamak (1-3)", u?.level, { type: "number", min: 1, max: 3 })}
       {alan("bonus_cap", "Bonus tavanı", u?.bonus_cap ?? 70, { type: "number", min: 0 })}
       <div className="sm:col-span-2 lg:col-span-4">{alan("tagline", "Kısa açıklama", u?.tagline)}</div>

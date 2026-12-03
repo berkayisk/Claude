@@ -2,7 +2,7 @@ import Link from "next/link";
 import { yoneticiGerekli } from "@/lib/oturum";
 
 const MENU = [
-  ["/yonetim", "Özet"], ["/yonetim/uyeler", "Üyeler"], ["/yonetim/odevler", "Ödevler"], ["/yonetim/puanlar", "Puanlar"],
+  ["/yonetim", "Özet"], ["/yonetim/siparisler", "Shopier siparişleri"], ["/yonetim/uyeler", "Üyeler"], ["/yonetim/odevler", "Ödevler"], ["/yonetim/puanlar", "Puanlar"],
   ["/yonetim/donemler", "Dönemler"], ["/yonetim/icerik", "Dersler ve ödevler"], ["/yonetim/urunler", "Ürünler ve fiyatlar"], ["/yonetim/talepler", "Talepler"],
 ];
 

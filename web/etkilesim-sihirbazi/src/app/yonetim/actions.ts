@@ -2,6 +2,8 @@
 import { revalidatePath } from "next/cache";
 import { yoneticiGerekli } from "@/lib/oturum";
 import { yoneticiIstemci } from "@/lib/supabase/admin";
+import { erisimAc } from "@/lib/erisim";
+import { siparisIsle } from "@/lib/siparis";
 import { SITE, whatsappLink } from "@/lib/site";
 
 const s = (f: FormData, k: string) => String(f.get(k) ?? "").trim();
@@ -13,21 +15,6 @@ function sifreUret() {
   const r = crypto.getRandomValues(new Uint32Array(8));
   const p = Array.from(r.slice(0, 6), (x) => harf[x % harf.length]).join("");
   return `${p[0].toUpperCase()}${p.slice(1)}-${1000 + (r[6] % 9000)}`;
-}
-
-// Paket alana merdivenin üç basamağı açılır; her ürün en son aktif dönemine eklenir.
-async function erisimAc(uid: string, urunIdleri: string[]) {
-  const a = yoneticiIstemci();
-  const { data: urunler } = await a.from("products").select("id, kind").in("id", urunIdleri);
-  let hedef = (urunler ?? []).filter((u) => u.kind !== "paket").map((u) => u.id as string);
-  if ((urunler ?? []).some((u) => u.kind === "paket")) {
-    const { data: m } = await a.from("products").select("id").eq("kind", "merdiven");
-    hedef = [...new Set([...hedef, ...(m ?? []).map((x) => x.id as string)])];
-  }
-  for (const pid of hedef) {
-    const { data: donem } = await a.from("cohorts").select("id").eq("product_id", pid).eq("is_active", true).order("starts_on", { ascending: false }).limit(1).maybeSingle();
-    await a.from("enrollments").upsert({ user_id: uid, product_id: pid, cohort_id: donem?.id ?? null }, { onConflict: "user_id,product_id", ignoreDuplicates: true });
-  }
 }
 
 export type UyeSonucu = { hata?: string; eposta?: string; sifre?: string; whatsapp?: string; ad?: string };
@@ -82,7 +69,7 @@ export async function urunKaydet(f: FormData) {
     tagline: s(f, "tagline"), description: s(f, "description"),
     bullets: s(f, "bullets").split("\n").map((x) => x.trim()).filter(Boolean),
     price: n(f, "price"), old_price: n(f, "old_price"), price_note: s(f, "price_note") || null,
-    payment_url: s(f, "payment_url") || null, level: n(f, "level"), sort: n(f, "sort") ?? 0,
+    payment_url: s(f, "payment_url") || null, shopier_id: s(f, "shopier_id") || null, level: n(f, "level"), sort: n(f, "sort") ?? 0,
     has_league: f.get("has_league") === "on", is_published: f.get("is_published") === "on",
     bonus_cap: n(f, "bonus_cap") ?? 70,
   };
@@ -188,4 +175,13 @@ export async function talepIsaretle(f: FormData) {
   await yoneticiGerekli();
   await yoneticiIstemci().from("leads").update({ handled: f.get("handled") === "1" }).eq("id", s(f, "id"));
   yenile("/yonetim/talepler", "/yonetim");
+}
+
+// Eşleşmeyen ya da hata alan Shopier siparişini (ör. ürüne Shopier no girdikten sonra) yeniden işle
+export async function siparisTekrar(f: FormData) {
+  await yoneticiGerekli();
+  const a = yoneticiIstemci();
+  const { data } = await a.from("shopier_orders").select("raw").eq("order_id", s(f, "order_id")).maybeSingle();
+  if (data?.raw) await siparisIsle(data.raw as Record<string, unknown>, { testiDeIsle: true });
+  yenile("/yonetim/siparisler", "/yonetim/uyeler");
 }

@@ -10,7 +10,7 @@ export function SatinAl({ urun, sinif = "btn-ana", metin }: { urun: Urun; sinif?
     ? whatsappLink(`Merhaba, "${urun.title}" için teklif almak istiyorum.`)
     : urun.payment_url || SITE.shopier || whatsappLink(`Merhaba, "${urun.title}" almak istiyorum.`);
   const yazi = metin ?? (teklif ? "Teklif iste" : `${urun.title} satın al`);
-  const not = urun.kind === "icerik" ? "Ödeme Shopier üzerinden alınır; paket WhatsApp'tan teslim edilir." : "Ödeme Shopier üzerinden alınır; giriş bilgilerin WhatsApp'tan gelir.";
+  const not = urun.kind === "icerik" ? "Ödeme Shopier üzerinden alınır; paket WhatsApp'tan teslim edilir." : "Ödeme Shopier üzerinden alınır; giriş linkin hemen e-postana gelir.";
   return (
     <div>
       <a href={href} className={sinif} target="_blank" rel="noreferrer">{yazi}</a>

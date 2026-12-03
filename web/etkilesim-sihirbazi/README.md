@@ -56,7 +56,8 @@ Bu klasör `berkayisk/Claude` deposunun `web/etkilesim-sihirbazi` klasöründe. 
 2. **Root Directory: `web/etkilesim-sihirbazi`**. Framework: Next.js (otomatik).
 3. Environment Variables (`.env.example` ile aynı adlar):
    `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY`,
-   `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_SHOPIER` (mağaza adresi), `NEXT_PUBLIC_WHATSAPP` (905xxxxxxxxx biçiminde).
+   `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_SHOPIER` (mağaza adresi), `NEXT_PUBLIC_WHATSAPP` (905xxxxxxxxx biçiminde),
+   `SHOPIER_OSB_KULLANICI`, `SHOPIER_OSB_ANAHTAR` (6. adım).
 4. Deploy. Birkaç dakikada `xxx.vercel.app` adresinde açılır.
 5. Vercel'in ücretsiz (Hobby) planı ticari kullanıma izin vermez; satış yapan site için **Pro (20 $/ay)**. Netlify de aynı kodu çalıştırır.
 6. Sonraki her `git push` siteyi otomatik günceller.
@@ -74,18 +75,61 @@ Satış sitede değil Shopier'da yapılır. Site; vitrin, üye girişi, video iz
 2. Shopier'ın satıcı bilgileri ve sözleşme ayarlarını doldur: **Ön Bilgilendirme Formu ve Mesafeli Satış Sözleşmesi orada
    gösterilir**, bu yüzden siteden kaldırıldı.
 3. Her ürünün açıklamasına şu cümleyi ekle (cayma hakkı istisnası için önemli):
-   > Bu ürün dijital içeriktir. Ödemeden sonra giriş bilgileriniz WhatsApp'tan gönderilir ve eğitime erişim hemen açılır.
+   > Bu ürün dijital içeriktir. Ödemeden sonra e-posta adresinize giriş linki gönderilir ve eğitime erişim hemen açılır.
    > Mesafeli Sözleşmeler Yönetmeliği md. 15/1-(ğ) uyarınca, erişim açıldıktan sonra cayma hakkı kullanılamaz.
    > Satın alarak bunu kabul etmiş olursunuz.
 4. Ürün linklerini Yönetim → Ürünler ve fiyatlar → "Shopier ürün linki" alanına yapıştır.
    Link boşsa buton, `NEXT_PUBLIC_SHOPIER` ortam değişkenindeki mağaza adresine gider.
 5. Shopier faturayı senin adına kesmez; e-arşiv faturayı kendin (ya da mali müşavirin) kesersin.
 
-### 6. Satış geldiğinde
-1. Shopier'dan sipariş bildirimi gelir (e-posta / Shopier paneli). Alıcının adı, e-postası ve telefonu siparişte yazar.
-2. Yönetim → Üyeler → ad, e-posta, telefon, ürün(ler) → **Üyeyi oluştur**.
-3. Çıkan şifreyi **WhatsApp'tan gönder** butonuyla yolla. Üye en son aktif döneme otomatik eklenir; Merdiven Paketi alana üç basamak birden açılır.
-4. Faturayı e-arşivden kes.
+### 6. Otomatik üye açma (Shopier → site)
+Ödeme gelince Shopier siteye haber verir; site üyeyi açar, ürünü hesabına ekler ve üyeye **kendi şifresini belirleyeceği bir e-posta** gönderir.
+
+**a) E-posta gönderimi (bir kere):** Supabase'in hazır e-postası sadece proje ekibine gider, müşterilere gitmez. Ücretsiz bir
+e-posta servisi bağla: **Resend** (ayda 3.000 ücretsiz) ya da **Brevo** (günde 300 ücretsiz).
+1. Servise üye ol, alan adını doğrula (servisin verdiği DNS kayıtlarını alan adı paneline gir).
+2. Servisin SMTP bilgilerini al → Supabase → Authentication → Emails → SMTP Settings → Enable custom SMTP.
+   Gönderen: `iletisim@alanadin.com`, gönderen adı: `Etkileşim Sihirbazı`.
+
+**b) E-posta şablonları (bir kere):** Supabase → Authentication → Emails → Templates.
+- **Invite user** — Konu: `Etkileşim Sihirbazı eğitimine hoş geldin` — İçerik:
+  ```html
+  <p>Merhaba,</p>
+  <p>Shopier siparişin onaylandı, eğitimin hazır. Şifreni belirleyip hemen başlayabilirsin:</p>
+  <p><a href="{{ .SiteURL }}/auth/confirm?token_hash={{ .TokenHash }}&type=invite&next=/sifre-belirle">Şifremi belirle ve eğitime geç</a></p>
+  <p>Link 24 saat geçerli. Süresi dolarsa sitede "Şifremi unuttum" ile yenisini iste.</p>
+  ```
+- **Reset password** — Konu: `Şifre belirleme linkin` — İçerik:
+  ```html
+  <p><a href="{{ .SiteURL }}/auth/confirm?token_hash={{ .TokenHash }}&type=recovery&next=/sifre-belirle">Yeni şifremi belirle</a></p>
+  ```
+- Authentication → URL Configuration → Site URL alanının sitenin gerçek adresi olduğundan emin ol.
+
+**c) Shopier bağlantısı (bir kere):**
+1. Shopier paneli → Entegrasyonlar → **Otomatik Sipariş Bildirimi** (shopier.com/m/notificationaccess.php).
+2. Bildirim adresi: `https://www.alanadin.com/api/shopier`. Sayfadaki **kullanıcı adı** ve **anahtarı** Vercel'e
+   `SHOPIER_OSB_KULLANICI` ve `SHOPIER_OSB_ANAHTAR` olarak gir → Redeploy.
+3. Shopier'ın test butonuna bas → Yönetim → **Shopier siparişleri**'nde "Test" satırı görünürse bağlantı çalışıyor.
+   (Test bildirimi üye açmaz.)
+
+**d) Ürün eşleştirme:** Site, Shopier'dan gelen ürün numarasını ürünün "Shopier ürün linki"ndeki numarayla eşleştirir.
+Link girdiysen ek bir şey yapma. Eşleşmezse sipariş "Elle bakılacak" olarak düşer ve gelen numara yazar:
+o numarayı Ürünler sayfasındaki "Shopier ürün no" alanına gir, siparişte **Tekrar işle**'ye bas.
+
+**Nasıl davranır:**
+| Durum | Ne olur |
+|---|---|
+| Yeni müşteri | Üye açılır, ürün eklenir, en son aktif döneme yazılır, şifre belirleme e-postası gider |
+| Zaten üye | Ürün mevcut hesabına eklenir (yeni e-posta gitmez; şifresi aynı) |
+| Merdiven Paketi | Üç basamak birden açılır |
+| Hazır içerik paketi / hizmet | "Elle bakılacak": paketi WhatsApp'tan teslim et |
+| Aynı bildirim tekrar gelirse | İkinci kez işlenmez |
+| E-posta gönderilemezse | "Hata" olarak düşer; Üyeler sayfasından elle aç (eski yöntem, şifre WhatsApp'tan) |
+
+Shopier siparişinde müşteri e-postasını yanlış yazarsa davet yanlış adrese gider: müşteri "giriş linki gelmedi" derse
+Shopier siparişlerinde e-postayı kontrol et, Üyeler sayfasından doğru e-postayla elle aç.
+
+Faturayı yine e-arşivden kendin kesersin.
 
 ### 7. Videoları yükleme
 Yönetim → Dersler ve ödevler → ürünü seç → her dersin yanındaki **Video yükle**.
@@ -104,5 +148,6 @@ Yönetim → Dersler ve ödevler → ürünü seç → her dersin yanındaki **V
 | Vercel Pro | 20 $ |
 | Supabase Pro (video için) | 25 $ |
 | Alan adı | yılda 300–600 TL |
+| E-posta servisi (Resend / Brevo) | ücretsiz plan yeter |
 | Shopier | satış başına komisyon (güncel oranı Shopier'dan kontrol et) |
 | E-arşiv fatura / mali müşavir | duruma göre |

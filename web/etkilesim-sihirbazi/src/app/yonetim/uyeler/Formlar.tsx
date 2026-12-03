@@ -7,7 +7,7 @@ export function YeniUye({ urunler }: { urunler: { id: string; title: string; kin
   return (
     <div className="kart p-6">
       <h2 className="text-lg font-semibold">Yeni üye ve erişim</h2>
-      <p className="mt-1 text-sm text-soluk">Shopier&apos;dan siparişi gelen kişiyi ekle; şifre otomatik üretilir, giriş bilgilerini WhatsApp&apos;tan gönderirsin.</p>
+      <p className="mt-1 text-sm text-soluk">Shopier siparişleri üyeyi kendiliğinden açar. Burası elle eklemek için (otomatik açılamayan sipariş, hediye erişim); şifre otomatik üretilir, giriş bilgilerini WhatsApp&apos;tan gönderirsin.</p>
       <form action={gonder} className="mt-5 grid gap-4 sm:grid-cols-3">
         <div><label className="etiket" htmlFor="u-ad">Ad soyad</label><input id="u-ad" name="full_name" className="girdi" required /></div>
         <div><label className="etiket" htmlFor="u-ep">E-posta</label><input id="u-ep" name="email" type="email" className="girdi" required /></div>

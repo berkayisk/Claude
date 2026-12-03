@@ -10,7 +10,7 @@ const SSS = [
   ["Eğitim canlı mı, kayıtlı mı?", "Kayıtlı video. Dersler 4-10 dakika; istediğin saatte izlersin. Merdiven Ligi dönemleri 4 hafta sürer ve aynı dönemde başlayanlarla birlikte ilerlersin."],
   ["Hiç deneyimim yok, İlk Basamak bana uyar mı?", "Uyar. İlk Basamak hesap açmaktan başlar; Instagram, Facebook ve WhatsApp Business'ı ekranda adım adım birlikte kurarsın."],
   ["Reklama para vermem gerekiyor mu?", "İlk Basamak'ta hayır. Reklam Yükseliş'in konusu; orada küçük bir günlük bütçeyle test etmeyi öğrenirsin."],
-  ["Satın aldıktan sonra ne oluyor?", "Ödemeyi Shopier üzerinden yaparsın, ardından giriş bilgilerin WhatsApp'tan gelir. Panelinde dersleri izler, ödevlerini yükler, puanını ve sıranı görürsün."],
+  ["Satın aldıktan sonra ne oluyor?", "Ödemeyi Shopier üzerinden yaparsın, ardından giriş linkin e-postana gelir; şifreni belirleyip hemen başlarsın. Panelinde dersleri izler, ödevlerini yükler, puanını ve sıranı görürsün."],
   ["Merdiven Ligi'ni nasıl kazanırım?", "Ödevlerini zamanında teslim et ve dersleri izle. Zorunlu ödevleri tamamlayan ve en çok puanı toplayan, bir sonraki basamağı ücretsiz alır."],
 ];
 
