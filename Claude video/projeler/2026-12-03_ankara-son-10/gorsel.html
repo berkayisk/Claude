@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<style>
+@font-face { font-family: P; font-weight: 600; src: url(girdiler/fonts/Poppins-SemiBold.ttf); }
+@font-face { font-family: P; font-weight: 700; src: url(girdiler/fonts/Poppins-Bold.ttf); }
+@font-face { font-family: P; font-weight: 800; src: url(girdiler/fonts/Poppins-ExtraBold.ttf); }
+@font-face { font-family: P; font-weight: 900; src: url(girdiler/fonts/Poppins-Black.ttf); }
+:root { --tur: #F67102; --tur2: #E3591C; --krem: #F4F1E2; --lac: #021A3B; --pem: #E6245E; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { width: 1080px; height: var(--h); background: var(--lac); font-family: P, sans-serif; color: var(--krem); overflow: hidden; }
+.kart { position: relative; width: 1080px; height: var(--h); overflow: hidden; background: linear-gradient(180deg, #03163a 0%, #020c22 100%); }
+.foto { position: absolute; left: 0; top: 0; width: 1080px; height: var(--fh); background: url(girdiler/salon.jpg) var(--fp) / cover no-repeat; }
+.foto::after { content: ""; position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(2,12,34,.55) 0%, rgba(2,12,34,0) 22%, rgba(2,12,34,0) 50%, rgba(2,12,34,.85) 82%, #020c22 100%); }
+.ust { position: absolute; top: var(--ut); left: 0; width: 1080px; display: flex; justify-content: center; }
+.rozet { display: flex; align-items: center; gap: 14px; background: rgba(2,12,34,.72); border: 2px solid rgba(244,241,226,.35); border-radius: 60px; padding: 12px 30px 12px 22px; font-weight: 700; font-size: 30px; letter-spacing: 2px; }
+.nokta { width: 18px; height: 18px; border-radius: 50%; background: var(--pem); box-shadow: 0 0 0 6px rgba(230,36,94,.3); }
+.alt { position: absolute; left: 0; width: 1080px; top: var(--at); display: flex; flex-direction: column; align-items: center; text-align: center; }
+.kucuk { font-weight: 800; font-size: 40px; letter-spacing: 8px; color: var(--krem); opacity: .92; }
+.buyuk { font-weight: 900; font-size: 168px; line-height: .95; letter-spacing: -2px; margin-top: 6px;
+  background: linear-gradient(180deg, #FFB347 0%, var(--tur) 55%, var(--tur2) 100%); -webkit-background-clip: text; background-clip: text; color: transparent;
+  filter: drop-shadow(0 10px 30px rgba(246,113,2,.35)); }
+.koltuk { display: flex; gap: 14px; margin-top: 26px; }
+.koltuk div { width: 62px; height: 62px; border-radius: 16px 16px 10px 10px; border: 4px solid var(--tur); position: relative; }
+.koltuk div::after { content: ""; position: absolute; left: 8px; right: 8px; bottom: -14px; height: 6px; border-radius: 3px; background: var(--tur); }
+.not { margin-top: 34px; font-weight: 600; font-size: 34px; color: rgba(244,241,226,.85); }
+.not b { color: var(--krem); font-weight: 800; }
+.bilgi { margin-top: 28px; display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; width: 960px; }
+.bilgi div { display: flex; align-items: center; gap: 12px; background: rgba(244,241,226,.08); border: 2px solid rgba(244,241,226,.18); border-radius: 22px; padding: 14px 24px; font-weight: 700; font-size: 32px; }
+.bilgi svg { flex: none; }
+.cta { margin-top: 32px; background: linear-gradient(180deg, #FF8A1F, var(--tur2)); color: white; font-weight: 900; font-size: 44px; letter-spacing: 1px; padding: 22px 56px; border-radius: 70px; box-shadow: 0 16px 40px rgba(227,89,28,.45); }
+.cizgi { position: absolute; left: 0; right: 0; bottom: 0; height: 10px; background: linear-gradient(90deg, var(--pem), var(--tur)); }
+</style></head><body>
+<div class="kart">
+  <div class="foto"></div>
+  <div class="ust"><div class="rozet"><div class="nokta"></div>ANKARA · KONTENJAN DOLMAK ÜZERE</div></div>
+  <div class="alt">
+    <div class="kucuk">KAYIT İÇİN</div>
+    <div class="buyuk">SON 10 KİŞİ</div>
+    <div class="koltuk"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
+    <div class="not">100 kişilik salonda <b>yalnızca 10 yer kaldı</b></div>
+    <div class="bilgi">
+      <div><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#F67102" stroke-width="2.4"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>6 Aralık Pazar</div>
+      <div><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#F67102" stroke-width="2.4"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>14.00 – 17.00</div>
+      <div><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#F67102" stroke-width="2.4"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg>COZONE ODTÜ Teknokent</div>
+      <div><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#F67102" stroke-width="2.4"><path d="M3 12V5a2 2 0 0 1 2-2h7l9 9-9 9-9-9z"/><circle cx="8" cy="8" r="1.6" fill="#F67102"/></svg>Katılım 250 TL</div>
+    </div>
+    <div class="cta">YERİNİ HEMEN AYIRT</div>
+  </div>
+  <div class="cizgi"></div>
+</div>
+</body></html>
