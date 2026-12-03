@@ -4,3 +4,4 @@
 - Fotoğraf: referanstan BiRefNet dekupe (girdiler/ege_dekupe.png, 2x büyütülmüş _2x). Kaynak düşük çözünürlüklü; baskıda net olsun diye orijinal fotoğraf istenebilir.
 - Logo: m_harf → magenta M (girdiler/m_magenta.png) + logo_beyaz'ın yazı kısmı (girdiler/logo_yazi.png). Font Poppins.
 - Askı deliği yeri üst ortada koyu yuva olarak bırakıldı.
+- v2: yan dalgalar 'kanat' gibi bulundu → radyal degrade (kenarda magenta, içe doğru şeffaf) + 14 px bulanıklık; üstte solan ince parlak çizgi.
