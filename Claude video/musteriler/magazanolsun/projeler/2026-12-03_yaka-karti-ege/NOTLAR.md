@@ -8,3 +8,4 @@
 - v3 (kullanıcı: 'o kısmı buradaki gibi yap'): dalgalar ilk referanstaki gibi dolgun magenta yüzeyler (sol üst 865'ten, sağ 1150'den), üst kenarda parlak çizgi, aşağı doğru dikey degrade ile isim panelinin altında şeffaflaşır.
 - v4: kırmızılık kartın en altına kadar (dalgalar + isim panelinin arkasından başlayan tam genişlik magenta taban, koyu magentaya iner).
 - v5: magenta tek parça saydam katman (opaklık 0.42→0.62, lacivert ve M filigranı altından görünür), parlak kenar çizgileri hafifletildi.
+- v6: daha saydam ve doğal: iki katman dalga (arkada daha geniş ve soluk, önde asıl), kenarlardan içeri sönen radyal magenta, screen karışımı, hafif yumuşak kenar; lacivert ve M içinden görünür.
