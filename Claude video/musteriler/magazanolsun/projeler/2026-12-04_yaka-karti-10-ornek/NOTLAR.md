@@ -14,3 +14,4 @@
 - B2 v6: alt şerit 95 px (kesimden sonra ≈5 mm, sadece numara sığar), telefon 32 px ortalı.
 - B2 v7: şerit yarıya indi (görünür ≈34 px ≈2,9 mm), numara 31 px şeridin içinde 7/5 px payla; şeride binen 3 M yukarı alındı. Numaranın altı kesim çizgisine ≈0,4 mm: baskıda kayma riski.
 - B2 v8: numara 36 px, şeridin görünen kısmında (1537–1571) tam ortada (rakamlar 1541–1567, 4/4 px). Kesim önizlemesi: ciktilar/alt_secenek/Yaka_Karti_9x13_B2_kesim_onizleme.png (taşma payı kırpılmış, 90x130 mm).
+- B2 v9: numara (simge dahil) şeritte yatay olarak da ortalandı.
