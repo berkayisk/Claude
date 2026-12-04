@@ -1,50 +1,13 @@
 [
- {
-  "k": "b01",
-  "metin": "Mürrisafi şurubunun içinde ne var, hiç merak ettin mi?"
- },
- {
-  "k": "b02",
-  "metin": "Bu şurubun yıldızı, binlerce yıldır kullanılan bir reçine: mürrisafi."
- },
- {
-  "k": "b03",
-  "metin": "Antik Mısır'da mumyalamada ve tütsüde kullanılan bu reçine, bugün de bilim insanlarının ilgisini çekiyor."
- },
- {
-  "k": "b04",
-  "metin": "Nature dergisinde yayımlanan bir çalışmada, mürün ana bileşeninin farelerde ağrı kesici etki gösterdiği bulundu."
- },
- {
-  "k": "b05",
-  "metin": "Laboratuvar çalışmalarında iltihap ve mikroplara karşı etkileri de inceleniyor."
- },
- {
-  "k": "b06",
-  "metin": "Şurupta mürrisafiye yedi bitki daha eşlik ediyor."
- },
- {
-  "k": "b07",
-  "metin": "Zeytin yaprağı, Seylan tarçını, safran, muskat, kakule, boğa dikeni ve cedvar."
- },
- {
-  "k": "b08",
-  "metin": "Örneğin zeytin yaprağındaki oleuropein, antioksidan özellikleriyle araştırılan bir bileşen."
- },
- {
-  "k": "b09",
-  "metin": "Safran ise stres ve ruh hali üzerine yapılan çalışmalarda sıkça incelenen bir bitki."
- },
- {
-  "k": "b11",
-  "metin": "Önemli: Hamileysen, emziriyorsan ya da kan sulandırıcı veya düzenli bir ilaç kullanıyorsan, başlamadan önce hekimine danış."
- },
- {
-  "k": "b12",
-  "metin": "Bu bir ilaç değil ve tedavinin yerine geçmez. Kullanım için etiketteki öneriyi takip et."
- },
- {
-  "k": "b13",
-  "metin": "Aklına takılan bir şey olursa, bize buradan yazabilirsin."
- }
+ {"k":"b01","metin":"Mürrisafi şurubunu bu kadar özel yapan ne, biliyor musun?"},
+ {"k":"b02","metin":"İçinde, binlerce yıllık geleneği bilimle buluşturan sekiz bitki var."},
+ {"k":"b03","metin":"Başrolde mürrisafi: Antik Mısır'dan bu yana değer verilen bir reçine."},
+ {"k":"b04","metin":"Laboratuvar ve hayvan çalışmalarında iltihap, mikrop ve ağrıya karşı etkileri dikkat çekiyor."},
+ {"k":"b05","metin":"Zeytin yaprağı, güçlü bir antioksidan olan oleuropein içeriyor."},
+ {"k":"b06","metin":"Seylan tarçını ve cedvar, iltihap dengesi üzerine araştırılan bileşenler taşıyor."},
+ {"k":"b07","metin":"Safran, ruh hali üzerine yapılan klinik çalışmalarda dikkat çeken bir bitki."},
+ {"k":"b08","metin":"Kakule ve muskat ise yüzyıllardır sindirim için kullanılan baharatlar."},
+ {"k":"b09","metin":"Boğa dikeni de Anadolu'nun halk geleneğinde yer alan bir bitki."},
+ {"k":"b10","metin":"Yani tek şişede: antioksidan, iltihap dengesi ve sindirim üzerine araştırılan sekiz bitki."},
+ {"k":"b11","metin":"Merak ettiğin her şeyi bize buradan sorabilirsin."}
 ]
