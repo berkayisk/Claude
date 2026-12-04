@@ -12,3 +12,4 @@
 - B2 v4 (kullanıcı): telefon alttaki şeridin içinde sol köşede (beyaz), şerit 30→150 px (≈9,7 mm görünür); isim/hap ortalandı, şeridin altında kalan M'ler beyaz alana taşındı.
 - B2 v5: alt şerit 150→118 px (kesimden sonra ≈7 mm), telefon 38 px.
 - B2 v6: alt şerit 95 px (kesimden sonra ≈5 mm, sadece numara sığar), telefon 32 px ortalı.
+- B2 v7: şerit yarıya indi (görünür ≈34 px ≈2,9 mm), numara 31 px şeridin içinde 7/5 px payla; şeride binen 3 M yukarı alındı. Numaranın altı kesim çizgisine ≈0,4 mm: baskıda kayma riski.
