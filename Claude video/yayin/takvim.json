@@ -58,10 +58,13 @@
       "tarih": "2026-12-04",
       "reels": "Warby Parker: \"evde dene\" ile korkuyu yenmek",
       "karusel": null,
-      "durum": "onaylandi",
+      "durum": "paylasildi",
       "proje": "projeler/2026-12-04_g04-warby-parker",
       "klasor": "yayin/2026-12-04",
-      "onay": "2026-12-04 kullanıcı: onay verdim (18.00 paylaşım)"
+      "onay": "2026-12-04 kullanıcı: onay verdim (18.00 paylaşım)",
+      "reels_media_id": "18201777688399600",
+      "reels_yorum_id": "18017551833005108",
+      "reels_paylasim": "2026-12-04 18:0x (zamanlanmış görev)"
     },
     {
       "gun": 5,
