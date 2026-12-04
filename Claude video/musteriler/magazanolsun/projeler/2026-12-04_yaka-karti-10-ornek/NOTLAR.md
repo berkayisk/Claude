@@ -16,3 +16,4 @@
 - B2 v8: numara 36 px, şeridin görünen kısmında (1537–1571) tam ortada (rakamlar 1541–1567, 4/4 px). Kesim önizlemesi: ciktilar/alt_secenek/Yaka_Karti_9x13_B2_kesim_onizleme.png (taşma payı kırpılmış, 90x130 mm).
 - B2 v9: numara (simge dahil) şeritte yatay olarak da ortalandı.
 - B2 v10 (revize): isim 108→124 px, hap 40→46 px (aynı oran ≈%15); şerit görünür 34→77 px (≈6,5 mm), numara 40 px şeridin tam ortasında, kesime 24 px (≈2 mm). Baskı: 90x130 mm + 3 mm taşma, 300 dpi; logo/QR/isim 3 mm güvenli alan içinde. PDF RGB (matbaa CMYK'ya çevirir, ahududu bir tık matlaşabilir).
+- B2 v11: isim 124→118 px, hap 46→44 px (≈%5 küçültme).
