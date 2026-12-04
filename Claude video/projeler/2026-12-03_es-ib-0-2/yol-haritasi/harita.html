@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>İlk Basamak Haritası</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--deniz:#080a0f;--sari:#FFE600;--turuncu:#ff9d00;--soluk:#9aa1ae;--cizgi:#2a303b}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--deniz);font-family:Inter,sans-serif;color:#fff;-webkit-font-smoothing:antialiased}
+#harita{position:relative;width:1920px;height:1080px;overflow:hidden;background:var(--deniz)}
+svg{position:absolute;inset:0}
+.et{position:absolute;padding:5px 9px 6px;border-radius:7px;background:rgba(9,11,16,.86);border:1px solid #2c323d;max-width:232px;line-height:1.2}
+.et .k{display:flex;align-items:center;gap:6px;font-size:11.5px;font-weight:900;color:var(--sari);letter-spacing:.4px}
+.et .t{font-size:13.5px;font-weight:600;color:#eef0f3;margin-top:2px}
+.ch{font-size:10.5px;font-weight:900;color:#111;background:var(--sari);border-radius:4px;padding:1px 5px;letter-spacing:.2px;white-space:nowrap}
+.ch.z{background:var(--turuncu)}
+.mod{position:absolute;line-height:1;white-space:nowrap}
+.mod small{display:block;font-size:10.5px;font-weight:900;letter-spacing:2.5px;color:var(--sari);margin-bottom:3px}
+.mod b{font-family:Anton;font-weight:400;font-size:23px;text-transform:uppercase;letter-spacing:.4px;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.9)}
+.hf{position:absolute;white-space:nowrap;padding:7px 12px 8px;border-radius:8px;background:var(--sari);color:#111;line-height:1;box-shadow:0 6px 24px rgba(0,0,0,.5)}
+.hf b{font-family:Anton;font-weight:400;font-size:24px;text-transform:uppercase}
+.hf small{display:block;font-size:10.5px;font-weight:900;letter-spacing:2px;margin-top:4px}
+.bolge{position:absolute;font-family:Anton;text-transform:uppercase;letter-spacing:12px;font-size:46px;color:rgba(255,255,255,.07);white-space:nowrap;pointer-events:none}
+.kart{position:absolute;right:40px;top:28px;width:560px;padding:16px 22px 15px;border-radius:14px;background:rgba(11,13,18,.92);border:1px solid #2c323d;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.kart .u{font-size:12px;font-weight:800;letter-spacing:4px;color:var(--sari)}
+.kart h1{font-family:Anton;font-weight:400;font-size:44px;line-height:1;text-transform:uppercase;margin-top:8px}
+.kart h1 em{font-style:normal;color:var(--sari)}
+.kart p{margin-top:8px;font-size:13.5px;font-weight:600;color:var(--soluk)}
+.zirve{position:absolute;text-align:center;line-height:1;white-space:nowrap}
+.zirve b{display:inline-block;font-family:Anton;font-weight:400;font-size:30px;background:var(--sari);color:#111;padding:9px 16px 7px;border-radius:9px;text-transform:uppercase;box-shadow:0 0 40px rgba(255,230,0,.35)}
+.zirve small{display:block;margin-top:6px;font-size:11px;font-weight:900;letter-spacing:2.5px;color:var(--sari)}
+.bas{position:absolute;font-family:Anton;font-size:20px;letter-spacing:1px;color:#fff;text-transform:uppercase}
+.alt{position:absolute;left:0;right:0;bottom:0;height:46px;display:flex;align-items:center;gap:30px;padding:0 46px;background:rgba(8,10,15,.94);border-top:1px solid #222731;font-size:14px;font-weight:600;color:var(--soluk);white-space:nowrap}
+.alt b{color:#fff}
+.alt .im{margin-left:auto;font-weight:800;letter-spacing:3px;font-size:12.5px;color:var(--sari)}
+.alt svg{position:static;vertical-align:middle;margin-right:7px}
+.alt .l{display:inline-flex;align-items:center}
+</style>
+</head>
+<body>
+<div id="harita"><svg id="s" width="1920" height="1080" viewBox="0 0 1920 1080"></svg></div>
+<script>
+(async () => {
+await Promise.all(['23px Anton','600 13.5px Inter','900 11.5px Inter','800 12px Inter'].map(f => document.fonts.load(f, 'İŞĞÜ')));
+const H = [
+ {no:1, ad:"Kurulum Ovası", moduller:[
+   {no:0, ad:"Giriş", dersler:[["İB-0.1","Hoş geldin"],["İB-0.2","Satışa giden yol",["Ö0",5]]]},
+   {no:1, ad:"Ürün ve müşteri", dersler:[["İB-1.1","Hangi ürünle başlamalısın"],["İB-1.2","Müşterini tanı",["Ö1",10]]]},
+   {no:2, ad:"Hesap kurulumu", dersler:[["İB-2.1","Instagram profesyonel hesap"],["İB-2.2","Satış yaptıran profil",["Ö2a",10,1]],["İB-2.3","Facebook sayfası ve Business Suite"],["İB-2.4","WhatsApp Business",["Ö2b",10,1]]]}]},
+ {no:2, ad:"İçerik Ormanı", moduller:[
+   {no:3, ad:"Ne üreteceğim", dersler:[["İB-3.1","Satış getiren 5 içerik türü"],["İB-3.2","Yorum getiren taktik: iki seçenek"],["İB-3.3","Haftalık ritim",["Ö3",10]]]},
+   {no:4, ad:"Nasıl üreteceğim", dersler:[["İB-4.1","ChatGPT ile senaryo, kanca, açıklama"],["İB-4.2","Canva ile post ve story"],["İB-4.3","Ürün fotoğrafından Reels"],["İB-4.4","Yüz göstermeden: seslendirme"],["İB-4.5","10 dakikada sıfırdan Reels",["Ö4a",15,1]]]}]},
+ {no:3, ad:"Mesaj Tepeleri", moduller:[
+   {no:5, ad:"Story ve Instagram kanalı", dersler:[["İB-5.1","Story ile satış",["Ö5",10]],["İB-5.2","Öne çıkanlar ve yayın kanalı"]]},
+   {no:6, ad:"Mesajdan siparişe", dersler:[["İB-6.1","İlk cevap: 5 dakika kuralı"],["İB-6.2","WhatsApp karşılama ve hızlı yanıt",["Ö6a",10]],["İB-6.3","4 adımlı satış görüşmesi"],["İB-6.4","İtirazlar"],["İB-6.5","Almayana takip ve etiketler",["Ö6b",15,1]]]}]},
+ {no:4, ad:"Havuz Gölü", moduller:[
+   {no:7, ad:"Havuz", dersler:[["İB-7.1","Havuz: en değerli varlığın"],["İB-7.2","WhatsApp kanalı",["Ö7",10]],["İB-7.3","Tekrar satış mesajları"]]},
+   {no:8, ad:"Kapanış", dersler:[["İB-8.1","30 günlük aksiyon planı",["Ö8",5]],["İB-8.2","Sırada ne var: Yükseliş"]]}]},
+];
+const NS = "http://www.w3.org/2000/svg", svg = document.getElementById("s"), kap = document.getElementById("harita");
+const el = (t, a, p = svg) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; };
+const div = (cls, html, x, y) => { const d = document.createElement("div"); d.className = cls; d.innerHTML = html; d.style.left = x + "px"; d.style.top = y + "px"; kap.appendChild(d); return d; };
+let tohum = 7; const rnd = () => (tohum = (tohum * 16807) % 2147483647) / 2147483647;
+
+// ---------- satırlar ----------
+const Y = [922, 727, 532, 352];               // hafta yolları
+const SAG = 1655, SOL = 265;
+const SINIR = [824, 630, 442];                // bölge sınırları
+// ara noktalar (Catmull-Rom)
+const nk = [[95, 932]];
+const sira = (y, x0, x1, n) => { for (let i = 0; i <= n; i++) nk.push([x0 + (x1 - x0) * i / n, y + (i % 2 ? -14 : 14)]); };
+sira(Y[0], 175, SAG, 6); nk.push([1800, 825]);
+sira(Y[1], SAG, SOL, 6); nk.push([118, 630]);
+sira(Y[2], SOL, SAG, 6); nk.push([1800, 442]);
+sira(Y[3], SAG, 860, 4); nk.push([700, 300], [590, 252]);
+function cr(p) {
+  let d = `M${p[0][0]},${p[0][1]}`;
+  for (let i = 0; i < p.length - 1; i++) {
+    const a = p[i - 1] || p[i], b = p[i], c = p[i + 1], e = p[i + 2] || c;
+    d += ` C${b[0] + (c[0] - a[0]) / 6},${b[1] + (c[1] - a[1]) / 6} ${c[0] - (e[0] - b[0]) / 6},${c[1] - (e[1] - b[1]) / 6} ${c[0]},${c[1]}`;
+  }
+  return d;
+}
+const YOL = cr(nk);
+
+// ---------- arazi ----------
+const dalga = (y0, amp, f) => { const p = []; for (let x = -20; x <= 1940; x += 40) p.push([x, y0 + amp * Math.sin(x / 140 * f + y0) + amp * .5 * Math.sin(x / 61 + y0 * 1.7)]); return p; };
+const ciz = p => p.map((q, i) => (i ? "L" : "M") + q[0].toFixed(1) + "," + q[1].toFixed(1)).join("");
+const defs = el("defs", {});
+defs.innerHTML = `
+ <radialGradient id="isik" cx="70%" cy="20%" r="80%"><stop offset="0" stop-color="#FFE600" stop-opacity=".09"/><stop offset=".6" stop-color="#FFE600" stop-opacity="0"/></radialGradient>
+ <radialGradient id="vin" cx="50%" cy="50%" r="75%"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></radialGradient>
+ <pattern id="tarla" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><line x1="0" y1="0" x2="0" y2="10" stroke="#2b3427" stroke-width="2"/></pattern>
+ <filter id="golge" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000" flood-opacity=".7"/></filter>`;
+// kara kütlesi (sağ üst köşe deniz, sol alt kıyı)
+const kiyi = [];
+for (let t = 0; t <= 1; t += .02) { const x = 1080 + t * 900, y = -10 + Math.pow(t, 1.6) * 250 + 16 * Math.sin(t * 19); kiyi.push([x, y]); }
+const kara = el("path", { d: `M-20,-20 L1080,-20 ${ciz(kiyi).replace("M", "L")} L1940,250 L1940,1100 L-20,1100 Z`, fill: "#141813" });
+const RENK = ["#151a13", "#111a14", "#16171c", "#121823"];   // ova, orman, tepe, göl
+const sinirlar = [dalga(SINIR[0], 14, 1.3), dalga(SINIR[1], 16, 1.1), dalga(SINIR[2], 14, 1.5)];
+const bolgeYol = (ust, alt) => `${ust ? ciz(ust) : "M-20,-20 L1940,-20"} ${alt ? ciz([...alt].reverse()).replace("M", "L") : "L1940,1100 L-20,1100"} Z`;
+const kirp = el("clipPath", { id: "kara" }, defs); el("path", { d: kara.getAttribute("d") }, kirp);
+const g0 = el("g", { "clip-path": "url(#kara)" });
+[[sinirlar[0], null], [sinirlar[1], sinirlar[0]], [sinirlar[2], sinirlar[1]], [null, sinirlar[2]]].forEach(([ust, alt], i) =>
+  el("path", { d: bolgeYol(ust, alt), fill: RENK[i] }, g0));
+el("path", { d: bolgeYol(sinirlar[0], null), fill: "url(#tarla)", opacity: .35 }, g0);
+// eş yükselti çizgileri
+for (let k = 0; k < 26; k++) { const y0 = 40 + k * 41; el("path", { d: ciz(dalga(y0, 9 + (k % 3) * 4, .8 + (k % 5) * .15)), fill: "none", stroke: "#fff", "stroke-opacity": .028, "stroke-width": 1.2 }, g0); }
+sinirlar.forEach(s => el("path", { d: ciz(s), fill: "none", stroke: "#3a4150", "stroke-width": 1.5, "stroke-dasharray": "2 7", "stroke-linecap": "round" }, g0));
+el("path", { d: kara.getAttribute("d"), fill: "none", stroke: "#2d3542", "stroke-width": 3 });
+el("path", { d: kara.getAttribute("d"), fill: "none", stroke: "#2d3542", "stroke-width": 1, transform: "translate(8,7)", opacity: .5 });
+// deniz dalgaları
+for (let i = 0; i < 26; i++) { const x = 1150 + rnd() * 740, y = 15 + rnd() * 150; if (y > -10 + Math.pow((x - 1080) / 900, 1.6) * 250 - 25) continue;
+  el("path", { d: `M${x},${y} q6,-5 12,0 t12,0`, fill: "none", stroke: "#2a3140", "stroke-width": 1.6, "stroke-linecap": "round" }); }
+el("rect", { width: 1920, height: 1080, fill: "url(#isik)" });
+
+// ---------- yol ----------
+const yolG = el("g", {});
+el("path", { d: YOL, fill: "none", stroke: "#000", "stroke-opacity": .55, "stroke-width": 22, "stroke-linecap": "round", transform: "translate(0,5)" }, yolG);
+el("path", { d: YOL, fill: "none", stroke: "#3b3a1c", "stroke-width": 17, "stroke-linecap": "round" }, yolG);
+const yolAna = el("path", { d: YOL, fill: "none", stroke: "#FFE600", "stroke-width": 10, "stroke-linecap": "round" }, yolG);
+const UZ = yolAna.getTotalLength();
+// yol örnekleri
+const ORN = []; for (let l = 0; l <= UZ; l += 3) { const p = yolAna.getPointAtLength(l); ORN.push([l, p.x, p.y]); }
+const satir = y => Y.reduce((b, v, i) => Math.abs(v - y) < Math.abs(Y[b] - y) ? i : b, 0);
+function aralik(r) { // satırın düz kısmının uzunluk aralığı
+  const xs = r % 2 === 0 ? [r === 0 ? 175 : SOL, SAG] : [SAG, r === 3 ? 860 : SOL];
+  const ic = ORN.filter(o => Math.abs(o[2] - Y[r]) < 40 && o[1] >= Math.min(...xs) - 2 && o[1] <= Math.max(...xs) + 2);
+  return [ic[0][0], ic[ic.length - 1][0]];
+}
+// günlük görev şeridi (2.–4. hafta): yolun ortasında turuncu kesik çizgi
+const gun0 = aralik(1)[0] - 120;
+const parca = el("path", { d: YOL, fill: "none", stroke: "#ff9d00", "stroke-width": 3.2, "stroke-dasharray": `9 9`, "stroke-linecap": "round" }, yolG);
+parca.style.strokeDasharray = `0 ${gun0} ` + Array(400).fill("9 9").join(" ");
+
+// ---------- duraklar ----------
+const dolu = [];   // etiket kutuları (çakışma ve süs yerleşimi için)
+const kutu = d => { const r = d.getBoundingClientRect(); const k = kap.getBoundingClientRect(); return { x: r.left - k.left, y: r.top - k.top, w: r.width, h: r.height }; };
+const nokG = el("g", {});
+H.forEach((h, r) => {
+  const slot = [{ tip: "h", h }];
+  h.moduller.forEach(m => { slot.push({ tip: "m", m }); m.dersler.forEach(d => slot.push({ tip: "d", d })); });
+  const [l0, l1] = aralik(r);
+  const n = slot.length, adim = (l1 - l0) / (n - .4);
+  slot.forEach((s, i) => {
+    const L = l0 + adim * (i + .2), p = yolAna.getPointAtLength(L);
+    const ust = (i % 2 === 0);  // etiket yukarı mı
+    if (s.tip === "h") {
+      el("circle", { cx: p.x, cy: p.y, r: 9, fill: "#111", stroke: "#FFE600", "stroke-width": 3 }, nokG);
+      const d = div("hf", `<b>${h.no}. Hafta</b><small>${h.ad.toLocaleUpperCase("tr")}</small>`, 0, 0);
+      const k = kutu(d); d.style.left = (p.x - k.w / 2) + "px"; d.style.top = (ust ? p.y - k.h - 26 : p.y + 24) + "px";
+      el("line", { x1: p.x, y1: p.y, x2: p.x, y2: ust ? p.y - 26 : p.y + 24, stroke: "#FFE600", "stroke-width": 2 }, nokG);
+      dolu.push(kutu(d));
+    } else if (s.tip === "m") {
+      el("circle", { cx: p.x, cy: p.y, r: 17, fill: "#FFE600", stroke: "#111", "stroke-width": 3, filter: "url(#golge)" }, nokG);
+      const t = el("text", { x: p.x, y: p.y + 7.5, "text-anchor": "middle", "font-family": "Anton", "font-size": 21, fill: "#111" }, nokG); t.textContent = s.m.no;
+      const d = div("mod", `<small>MODÜL ${s.m.no}</small><b>${s.m.ad}</b>`, 0, 0);
+      const k = kutu(d); d.style.left = (p.x - k.w / 2) + "px"; d.style.top = (ust ? p.y - k.h - 26 : p.y + 27) + "px";
+      dolu.push(kutu(d));
+    } else {
+      const [kod, ad, od] = s.d;
+      el("circle", { cx: p.x, cy: p.y, r: 7.5, fill: "#0b0d12", stroke: "#FFE600", "stroke-width": 3 }, nokG);
+      const chip = od ? `<span class="ch${od[2] ? " z" : ""}">${od[0]} · ${od[1]} p${od[2] ? " · ZORUNLU" : ""}</span>` : "";
+      const d = div("et", `<div class="k">${kod}${chip}</div><div class="t">${ad}</div>`, 0, 0);
+      const k = kutu(d); const ara = od ? 30 : 16;
+      d.style.left = (p.x - k.w / 2) + "px"; d.style.top = (ust ? p.y - k.h - ara : p.y + ara) + "px";
+      el("line", { x1: p.x, y1: p.y + (ust ? -8 : 8), x2: p.x, y2: ust ? p.y - ara : p.y + ara, stroke: "#4a5262", "stroke-width": 1.5 }, nokG);
+      if (od) { // bayrak
+        const yon = ust ? -1 : 1, fx = p.x + 6, fy = p.y + yon * 4;
+        el("line", { x1: fx, y1: p.y, x2: fx, y2: p.y + yon * 30, stroke: "#ddd", "stroke-width": 2 }, nokG);
+        const ty = ust ? p.y - 30 : p.y + 16;
+        el("path", { d: `M${fx},${ty} l17,6 l-17,6 z`, fill: od[2] ? "#ff9d00" : "#FFE600", stroke: "#111", "stroke-width": 1 }, nokG);
+      }
+      dolu.push(kutu(d));
+    }
+  });
+});
+// başlangıç ve zirve
+const bp = yolAna.getPointAtLength(0);
+el("circle", { cx: bp.x, cy: bp.y, r: 13, fill: "#111", stroke: "#fff", "stroke-width": 3 }, nokG);
+const bd = div("bas", "Başlangıç", bp.x - 30, bp.y + 22); dolu.push(kutu(bd));
+const zp = yolAna.getPointAtLength(UZ);
+// zirve dağı
+const dag = (x, y, s, ana) => {
+  const g = el("g", { transform: `translate(${x},${y}) scale(${s})` });
+  el("path", { d: "M-60,0 L-8,-78 L8,-62 L22,-82 L70,0 Z", fill: ana ? "#2a2f3a" : "#232833", stroke: "#000", "stroke-opacity": .3 }, g);
+  el("path", { d: "M-8,-78 L8,-62 L22,-82 L70,0 L18,0 L12,-40 Z", fill: "#000", opacity: .28 }, g);
+  el("path", { d: "M-8,-78 L-22,-57 L-12,-60 L-4,-52 L4,-64 Z M22,-82 L11,-66 L19,-68 L26,-61 L32,-70 Z", fill: ana ? "#FFE600" : "#c9ccd3", opacity: ana ? 1 : .55 }, g);
+  return g;
+};
+dag(zp.x - 20, zp.y + 34, 1.35, true);
+el("line", { x1: zp.x + 10, y1: zp.y - 77, x2: zp.x + 10, y2: zp.y - 117, stroke: "#fff", "stroke-width": 2.5 });
+el("path", { d: `M${zp.x + 10},${zp.y - 117} l30,9 l-30,9 z`, fill: "#FFE600" });
+const zd = div("zirve", `<b>İlk sipariş</b><small>ZİRVE · SIRADAKİ BASAMAK: YÜKSELİŞ</small>`, 0, 0);
+{ const k = kutu(zd); zd.style.left = (zp.x + 60) + "px"; zd.style.top = (zp.y - 170) + "px"; dolu.push(kutu(zd)); }
+
+// başlık kartı
+const kart = div("kart", `<div class="u">ETKİLEŞİM SİHİRBAZI · İLK BASAMAK HARİTASI</div><h1>Sıfırdan <em>ilk siparişe</em><br>4 hafta</h1><p>Yolu takip et: her durak bir ders, her bayrak bir ödev. 2. haftadan itibaren her gün 1 içerik ve 3 story.</p>`, 0, 0);
+kart.removeAttribute("style");
+dolu.push(kutu(kart));
+// pusula
+const pus = el("g", { transform: "translate(140,170)" });
+el("circle", { r: 58, fill: "none", stroke: "#3a4150", "stroke-width": 1.5 }, pus);
+el("circle", { r: 46, fill: "none", stroke: "#3a4150", "stroke-width": 1, "stroke-dasharray": "2 5" }, pus);
+el("path", { d: "M0,-54 L9,0 L0,54 L-9,0 Z", fill: "#3a4150" }, pus);
+el("path", { d: "M-54,0 L0,-9 L54,0 L0,9 Z", fill: "#2a303b" }, pus);
+el("path", { d: "M0,-54 L9,0 L-9,0 Z", fill: "#FFE600" }, pus);
+const kt = el("text", { y: -64, "text-anchor": "middle", "font-family": "Anton", "font-size": 20, fill: "#FFE600" }, pus); kt.textContent = "K";
+dolu.push({ x: 70, y: 80, w: 140, h: 160 });
+
+// bölge adları (soluk, büyük)
+[].forEach(([t, x, y]) => {
+  const d = div("bolge", t, 0, 0); const k = kutu(d); d.style.left = (x - k.w / 2) + "px"; d.style.top = (y - k.h / 2) + "px"; });
+
+// ---------- süsler (boş yerlere) ----------
+const yolUzak = (x, y, m) => ORN.every(o => (o[1] - x) ** 2 + (o[2] - y) ** 2 > m * m);
+const bos = (x, y, w, h) => dolu.every(b => x + w < b.x - 6 || x > b.x + b.w + 6 || y + h < b.y - 6 || y > b.y + b.h + 6) && y + h < 1030;
+const susG = el("g", {}); svg.insertBefore(susG, yolG);
+const agac = (x, y, s) => { const g = el("g", { transform: `translate(${x},${y}) scale(${s})` }, susG);
+  el("path", { d: "M0,-26 L11,-6 L5,-6 L13,8 L-13,8 L-5,-6 L-11,-6 Z", fill: "#1f3324" }, g); el("path", { d: "M0,-26 L11,-6 L5,-6 L13,8 L0,8 Z", fill: "#000", opacity: .25 }, g);
+  el("rect", { x: -1.5, y: 8, width: 3, height: 5, fill: "#3a3226" }, g); };
+const tepe = (x, y, s) => { const g = el("g", { transform: `translate(${x},${y}) scale(${s})` }, susG);
+  el("path", { d: "M-34,0 Q-12,-34 8,-30 Q24,-26 36,0 Z", fill: "#23252d" }, g); el("path", { d: "M8,-30 Q24,-26 36,0 L12,0 Q16,-16 8,-30 Z", fill: "#000", opacity: .25 }, g); };
+const tarla = (x, y, s) => { const g = el("g", { transform: `translate(${x},${y}) scale(${s}) skewX(-12)` }, susG);
+  el("rect", { x: -18, y: -10, width: 36, height: 20, rx: 2, fill: "#1d2419", stroke: "#2c3626" }, g);
+  for (let i = -12; i <= 12; i += 6) el("line", { x1: i, y1: -8, x2: i, y2: 8, stroke: "#334029", "stroke-width": 1.5 }, g); };
+const sazlik = (x, y, s) => { const g = el("g", { transform: `translate(${x},${y}) scale(${s})` }, susG);
+  for (let i = -2; i <= 2; i++) el("line", { x1: i * 4, y1: 0, x2: i * 5, y2: -14 + Math.abs(i) * 3, stroke: "#2c3b3a", "stroke-width": 2, "stroke-linecap": "round" }, g); };
+function serp(bolge, n, f, w, h, m) {
+  const yu = [1080, SINIR[0], SINIR[1], SINIR[2], 0];
+  let k = 0, deneme = 0;
+  while (k < n && deneme++ < 6000) {
+    const x = 20 + rnd() * 1880, y = yu[bolge + 1] + 20 + rnd() * (yu[bolge] - yu[bolge + 1] - 30);
+    if (!yolUzak(x, y, m) || !bos(x - w / 2, y - h, w, h)) continue;
+    if (y < -10 + Math.pow(Math.max(0, x - 1080) / 900, 1.6) * 250 + 30 && x > 1080) continue;
+    const s = .8 + rnd() * .5; f(x, y, s); dolu.push({ x: x - w / 2 * s, y: y - h * s, w: w * s, h: h * s }); k++;
+  }
+}
+// göl (4. hafta): en boş yeri ara
+{ let en = null;
+  for (let i = 0; i < 4000; i++) { const x = 300 + rnd() * 1450, y = 250 + rnd() * 150, rx = 95, ry = 34;
+    if (yolUzak(x, y, 70) && bos(x - rx, y - ry, rx * 2, ry * 2)) { en = [x, y]; break; } }
+  if (en) { const [x, y] = en; let d = ""; for (let a = 0; a <= 6.3; a += .3) { const r = 1 + .12 * Math.sin(a * 3) + .08 * Math.cos(a * 5); d += (a ? "L" : "M") + (x + 95 * r * Math.cos(a)).toFixed(1) + "," + (y + 34 * r * Math.sin(a)).toFixed(1); }
+    el("path", { d: d + "Z", fill: "#14213a", stroke: "#2b4466", "stroke-width": 2 }, susG);
+    for (let i = 0; i < 4; i++) el("path", { d: `M${x - 40 + i * 22},${y - 6 + (i % 2) * 10} q5,-4 10,0 t10,0`, fill: "none", stroke: "#36557c", "stroke-width": 1.5 }, susG);
+    const gt = el("text", { x, y: y + 62, "text-anchor": "middle", "font-family": "Inter", "font-weight": 800, "font-size": 12, "letter-spacing": 4, fill: "#5f86b8" }, susG); gt.textContent = "HAVUZ GÖLÜ";
+    dolu.push({ x: x - 100, y: y - 40, w: 200, h: 110 }); } }
+serp(0, 34, tarla, 40, 22, 30);
+serp(1, 90, agac, 26, 34, 26);
+serp(2, 34, tepe, 70, 32, 30);
+serp(3, 30, sazlik, 22, 16, 28);
+serp(2, 10, (x, y, s) => dag(x, y, s * .55, false), 70, 46, 34);
+
+// alt bilgi
+div("alt", `<span class="l"><svg width="34" height="12"><line x1="2" y1="6" x2="32" y2="6" stroke="#FFE600" stroke-width="8" stroke-linecap="round"/></svg>Yol</span>
+ <span class="l"><svg width="34" height="12"><line x1="2" y1="6" x2="32" y2="6" stroke="#FFE600" stroke-width="8" stroke-linecap="round"/><line x1="4" y1="6" x2="30" y2="6" stroke="#ff9d00" stroke-width="2.6" stroke-dasharray="5 4"/></svg>Her gün: 1 içerik <b>+3</b>, 3 story <b>+1</b>, 7 gün seri <b>+5</b></span>
+ <span class="l"><svg width="16" height="16"><path d="M3,2 L15,6 L3,10 Z" fill="#FFE600"/><line x1="3" y1="1" x2="3" y2="16" stroke="#ddd" stroke-width="2"/></svg>Ödev</span>
+ <span class="l"><svg width="16" height="16"><path d="M3,2 L15,6 L3,10 Z" fill="#ff9d00"/><line x1="3" y1="1" x2="3" y2="16" stroke="#ddd" stroke-width="2"/></svg>Zorunlu ödev</span>
+ <span>Zamanında teslim <b>tam puan</b>, geç <b>yarım puan</b></span><span class="im">@etkilesimsihirbazi</span>`, 0, 0).removeAttribute("style");
+el("rect", { width: 1920, height: 1080, fill: "url(#vin)", "pointer-events": "none" });
+// çakışma raporu
+window.cakisma = (() => { const r = []; const et = [...kap.querySelectorAll(".et,.mod,.hf,.zirve,.kart,.bas")].map(kutu);
+  for (let i = 0; i < et.length; i++) for (let j = i + 1; j < et.length; j++) { const a = et[i], b = et[j];
+    if (a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h) r.push([i, j]); }
+  et.forEach((a, i) => { if (a.x < 0 || a.y < 0 || a.x + a.w > 1920 || a.y + a.h > 1034) r.push(["dışarı", i]); });
+  return r; })();
+window.hazir = true;
+})();
+</script>
+</body>
+</html>
