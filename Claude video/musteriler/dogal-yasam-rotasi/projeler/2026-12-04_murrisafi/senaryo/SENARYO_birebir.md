@@ -1,33 +1,20 @@
-# Mürrisafi şurup — müşteriye birebir video (9:16, ~55 sn, İrem) · cilt odaklı, faydalar
-**Esin:** `kaynak/murrisafi_surup.md` (Mürrisafi Şurup Cilt Etkileri): cilde odak, her bitki bir rol, etken bileşen adları.
-**Kullanım:** Sadece birebir (WhatsApp/DM). Güvenlik/ilaç/hamilelik detayları Berkay'da (videoda yok). Çörek otu yağı ayrı ürün → anılmaz.
-**Sınır:** Fayda = araştırılan/geleneksel özellik. Hastalık adı (sedef, egzama, rozasea, atopik dermatit) + tedavi vaadi YOK.
-Sessiz ekran notu (son 3 sn, küçük): "Takviye edici gıdadır, ilaç değildir." (istenmezse kaldırılır)
+# Mürrisafi şurup — müşteriye birebir video v2 (9:16, ~53 sn, İrem)
+Berkay: "senaryo kötü" → liste/jargon yerine hikâye: müşterinin derdi → kök neden (sitenin anlatısı) → 8 bitki ve cilde kattıkları → bütüncül destek → bize yaz.
+Birebir kullanım; güvenlik detayları Berkay'da; çörek otu yağı ayrı ürün. Hastalık adı + tedavi vaadi YOK. Sessiz köşe notu: "Takviye edici gıdadır, ilaç değildir." (istenmezse kaldırılır)
 
-| # | Seslendirme | Rol rozeti / görüntü |
+| # | Seslendirme | Görüntü |
 |---|---|---|
-| b01 | Cildini içeriden desteklemek mümkün mü? | Cilt yüzeyinden içeriye (bağırsak/bağışıklık) zoom · soru |
-| b02 | …cilt ve bağışıklık dengesi üzerine araştırılan sekiz bitkiyi bir araya getiriyor. | Şişe; 8 bitki etrafında döner · "8 BİTKİ" |
-| b03 | Mürrisafi… furanoeudesma, kurzeren… iltihap sinyalleri ve mikroplar | **BAĞIŞIKLIK DENGESİ** · reçine, molekül etiketleri, söner alev + mikrop |
-| b04 | Zeytin yaprağı… oleuropein, hidroksitirozol… antioksidan | **ANTİOKSİDAN** · serbest radikal yakalayan kalkan |
-| b05 | Seylan tarçını… sinnamaldehit, öjenol… mikroplar | **MİKROP BARİYERİ** · tarçın çubuğu, geri çekilen mikroplar |
-| b06 | Safran… safranal, krosin… stres ve ruh hali… stres = tetikleyici | **STRES – CİLT** · safran, sakinleşen yüz, cilt ikonu |
-| b07 | Kakule ve muskat… sindirim… bağırsak–cilt bağlantısı | **BAĞIRSAK – CİLT EKSENİ** · bağırsaktan cilde ok |
-| b08 | Boğa dikeni… saponin, flavonoid… halk geleneği | **GELENEK** · mavi dikenli bitki, Anadolu silüeti |
-| b09 | Cedvar… zerdeçalın akrabası… kurzeren, zedoaron… iltihap | **İLTİHAP DENGESİ** · kök, terazi dengelenir |
-| b10 | Sekiz bitki, tek şişe… | 5 rol rozeti şişeye akar, şişe parlar |
-| b11 | Merak ettiğin her şeyi bize buradan sorabilirsin. | Mesaj balonu |
+| b01 | Kremler cildinin yüzeyinde kalıyor. Peki ya asıl ihtiyaç içerideyse? | Krem sürülen cilt; yakınlaşınca krem yüzeyde kalıyor, kamera cildin altına iniyor · "YA İÇERİDEYSE?" |
+| b02 | Cildindeki sorun çoğu zaman sadece cildinle ilgili değil. | Cilt yüzeyinde tek bir leke; çevresine soru işaretleri |
+| b03 | Bağışıklığın, bağırsağın, hatta stresin bile cildine yansıyor. | Üç ikon cilde ok atıyor: kalkan (bağışıklık), bağırsak, şimşek (stres) · "KÖK NEDEN" |
+| b04 | Mürrisafi şurubu tam da bu yüzden tek bir bitkiyle değil, sekiz bitkiyle hazırlandı. | Şişe ortaya iner, etrafında 8 bitki halkası belirir · "8 BİTKİ" |
+| b05 | Başrolde, firavunlardan bu yana değer verilen mürrisafi reçinesi. Bilim insanları onu bugün iltihap ve mikroplar üzerine inceliyor. | Kehribar reçine + piramit silüeti → laboratuvar · "MÜRRİSAFİ" |
+| b06 | Zeytin yaprağı, cildini yoran serbest radikallere karşı güçlü bir antioksidan kalkan. | Zeytin yaprağı kalkanı, serbest radikal topları sekerek uzaklaşıyor · "ANTİOKSİDAN" |
+| b07 | Seylan tarçını ve cedvar, iltihap dengesi üzerine araştırılan iki güçlü kök ve kabuk. | Tarçın çubuğu + cedvar kökü, terazi dengeye geliyor · "DENGE" |
+| b08 | Stresli günlerde cildinin de hassaslaştığını fark ettin mi? Safran, ruh hali üzerine yapılan çalışmalarda öne çıkan bir bitki. | Yorgun yüz → safran çiçeği açar, yüz yumuşar · "STRES & CİLT" |
+| b09 | Kakule ve muskat sindirimin geleneksel dostları. Çünkü bağırsak ile cilt arasındaki bağ, bilimin en çok konuştuğu konulardan biri. | Bağırsaktan cilde ışıklı yol · "BAĞIRSAK–CİLT" |
+| b10 | Ve Anadolu'nun geleneksel bitkilerinden boğa dikeni. | Mavi dikenli bitki, Anadolu silüeti · "GELENEK" |
+| b11 | Sekiz bitki, tek şişe. Cildine içeriden, bütüncül bir destek. | 8 bitki şişeye akar, şişe parlar · "İÇERİDEN DESTEK" |
+| b12 | Sana uygun olup olmadığını konuşmak için bize yazman yeterli. | Mesaj balonu yazıyor… · "BİZE YAZ" |
 
-## Belgeden alınan / dönüştürülen
-| Belgede | Senaryoda |
-|---|---|
-| Mürrisafi: TNF-α, IL-6, IL-1β'yı baskılar, otoimmün süreçleri düzenler | Bileşenleri iltihap sinyalleri ve mikroplar üzerine çalışmalarda inceleniyor |
-| Zeytin yaprağı: histamin/mast hücresini baskılar, bariyeri destekler | Oleuropein ve hidroksitirozol güçlü antioksidanlar |
-| Tarçın: kızarıklığı azaltır, damar genişlemesini düzenler | Sinnamaldehit ve öjenol mikroplara karşı etkileriyle biliniyor |
-| Safran: strese bağlı alevlenmeyi dengeler | Ruh hali üzerine klinik çalışmalar; stres bilinen bir tetikleyici |
-| Kakule: bağırsak florası üzerinden inflamasyonu azaltır | Geleneksel sindirim baharatı; bağırsak–cilt bağlantısı araştırılıyor |
-| Muskat: histamin reseptörlerini bloke eder, kaşıntıyı hafifletir; safrol | Geleneksel sindirim baharatı (safrol/kaşıntı iddiası yok) |
-| Boğa dikeni: karaciğer detoksu, hücre yenilenmesi | Saponin/flavonoid içeren, halk geleneğinde yer alan bitki |
-| Cedvar: lenfatik drenaj, inflamasyonun kökünü baskılar | Zerdeçal akrabası; bileşenleri iltihap üzerine laboratuvarda araştırılıyor |
-
-Bileşen listesi etiketle teyit edilecek.
+138 kelime. Bileşenler etiketle teyit edildi (Berkay 04.12): mürrisafi, zeytin yaprağı, Seylan tarçını, safran, muskat, kakule, boğa dikeni, cedvar.
