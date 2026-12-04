@@ -19,3 +19,4 @@
 - B2 v11: isim 124→118 px, hap 46→44 px (≈%5 küçültme).
 - B2 v12: kullanıcı isteğiyle isim 124 px, hap 46 px'e geri dönüldü (v10 boyutu).
 - B2 v13: isim 121 px, hap 45 px (124/46 ile 118/44 arası).
+- B2 v14: isim 114 px, hap 42 px.
