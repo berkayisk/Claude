@@ -9,3 +9,4 @@
 - B2 (kullanıcı: "daha kaliteli, etkileyici"): ince çizgi (kontur) M deseni (girdiler/m_kontur.png, alfa erozyon farkı) + arada az sayıda dolu M; yazıların çevresi radyal maske ile boşaltıldı (desen kenarlara doğru belirginleşir); beyaz alana üstten açık pembe yumuşak geçiş; foto bloğunun altında parlak pembe ince çizgi. kart8_alt_B2.html → ciktilar/alt_secenek/Yaka_Karti_9x13_B2.png/.pdf. Onur kartı şimdilik yapılmıyor (kullanıcı).
 - B2 v2 (kullanıcı): maske kaldırıldı; 16 M elle dağıtıldı, boyutlar 36–104 px karışık (çoğu ince çizgi, 4 dolu soluk).
 - B2 v3 (kullanıcı): M'ler üstteki filigran gibi dolu ve soluk (opaklık .08), boyutlar karışık kaldı; foto altındaki ince pembe çizgi kaldırıldı.
+- B2 v4 (kullanıcı): telefon alttaki şeridin içinde sol köşede (beyaz), şerit 30→150 px (≈9,7 mm görünür); isim/hap ortalandı, şeridin altında kalan M'ler beyaz alana taşındı.
