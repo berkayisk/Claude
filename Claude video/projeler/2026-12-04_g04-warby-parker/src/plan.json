@@ -1,0 +1,55 @@
+{
+ "vo": [
+  {
+   "k": "n1",
+   "metin": "Kimse gözlüğü internetten almak istemiyordu. Ya yüzüme yakışmazsa?",
+   "bas": 0.12,
+   "son": 4.108
+  },
+  {
+   "k": "n2",
+   "metin": "Warby Parker bu korkuyu tek hamleyle çözdü: evde dene.",
+   "bas": 4.258,
+   "son": 7.819
+  },
+  {
+   "k": "n3",
+   "metin": "Beş çerçeve seç, beş gün evde dene. Kargo iki yönde de ücretsiz.",
+   "bas": 7.919,
+   "son": 12.266
+  },
+  {
+   "k": "n4",
+   "metin": "Gözlükler doksan beş dolar. Kurucusu, yedi yüz dolarlık gözlüğünü kaybedince bu fikri bulmuştu.",
+   "bas": 12.416,
+   "son": 17.952
+  },
+  {
+   "k": "n5",
+   "metin": "İlk yılın satış hedefine üç haftada ulaştılar. Yirmi bin kişi deneme sırası bekledi.",
+   "bas": 18.102,
+   "son": 22.678
+  },
+  {
+   "k": "n6",
+   "metin": "Ders şu: müşterinin korkusunu bul, riski sen üstlen.",
+   "bas": 22.878,
+   "son": 26.297
+  },
+  {
+   "k": "n7",
+   "metin": "Senin müşterini en çok ne korkutuyor? Yorumlara yaz.",
+   "bas": 26.547,
+   "son": 29.366
+  },
+  {
+   "k": "n8",
+   "metin": "E-ticaretin perde arkası için, beni de takip et.",
+   "bas": 29.566,
+   "son": 32.371
+  }
+ ],
+ "bitis": 33.07,
+ "ses": "ses.wav",
+ "takipTik": 31.79
+}
