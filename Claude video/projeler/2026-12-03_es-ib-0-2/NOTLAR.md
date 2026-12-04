@@ -9,3 +9,9 @@ Ders kurgusu İB-0.1 boru hattıyla (../2026-12-03_es-ib-0-1/NOTLAR.md). Çekim:
 - Videoya eklerken: "8 basamak / 4 hafta" anlatılırken tam ekran; Remotion'da haftalar sırayla (merdiven gibi soldan sağa) açılabilir.
 - Harita versiyonu: `yol-haritasi/harita.html` → `ciktilar/harita_yatay.png` (3840x2160). Tek kıvrımlı yol, her hafta bir bölge (Kurulum Ovası, İçerik Ormanı, Mesaj Tepeleri, Havuz Gölü), dersler durak, ödevler bayrak, sonda İlk Sipariş zirvesi. Videoda yol çizilerek (stroke-dashoffset) animasyonlanabilir.
 - Ödev belgesi: "İlk Basamak Ödev Planı" https://claude.ai/artifact/VdH6eEYUSsa1Da2JsFYeeR
+
+## Kurguda harita animasyonu (Berkay onayladı, 2026-12-04)
+- Berkay yol haritasını anlatırken harita tam ekran; kamera haritada gezer (yakınlaştırma + kaydırma), anlatılan haftaya/modüle yaklaşır.
+- Akış: tüm harita (genel bakış) → Başlangıç'a yakınlaş → yol anlatıma senkron çizilir (stroke-dashoffset) → her modül adı söylenince o durak yanar,
+  dersleri ve bayrakları sırayla açılır → "her gün içerik/story" denince turuncu şerit belirir → İlk Sipariş zirvesine çık → geri uzaklaş, tüm harita.
+- Zamanlama STT ifadelerinden (ders_plan.py olay mantığı); harita.html'deki SVG/etiketler Remotion bileşenine taşınacak (durak konumları aynı).
