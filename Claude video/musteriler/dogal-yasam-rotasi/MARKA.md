@@ -29,6 +29,7 @@ Ekran görüntüleri: `marka/site_anasayfa.png`, `marka/site_sedef.png`.
   → Ürün adları, fiyatlar, satış linki Berkay'dan alınacak (bilinmeden uydurulmaz).
 
 ## Ürün: Mürrisafi'li bitkisel şurup + soğuk pres çörek otu yağı (cilt kombinasyonu)
+**Not (Berkay 04.12):** Mürrisafi şurup ve çörek otu yağı **ayrı ürünler**; birinin içeriğinde diğeri anılmaz.
 Kaynak: `kaynak/murrisafi_surup.md` (Berkay'ın verdiği belge). Hedef konular: sedef, egzama, rozasea, atopik dermatit.
 İçerik (belgedeki sırayla): Mürrisafi (Commiphora molmol), Zeytin yaprağı, Seylan tarçını, Safran, Besbase/Muskat,
 Kakule, Boğa dikeni, Cedvar (Curcuma zedoaria) + Çörek otu yağı (Nigella sativa, %27 timokinon).
