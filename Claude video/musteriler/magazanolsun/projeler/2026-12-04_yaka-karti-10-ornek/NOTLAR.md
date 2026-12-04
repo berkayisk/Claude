@@ -26,3 +26,10 @@
 - MATBAA ÖLÇÜSÜ (kullanıcı): net 90x130 mm, taşmalı 95x135 mm (2,5 mm taşma), yazı/logo 80x125 mm içinde (yanlarda 5 mm, üst/alt 2,5 mm güvenli pay). baski.js: HTML 1134x1606 tuvalde çizilir, her kenardan 6 px kırpılıp 1122x1594 px (95x135 mm @300 dpi). Numara güvenli alana girsin ve şeridin ortasında kalsın diye şerit görünür ≈7,8 mm'ye çıktı (strip 128 px), isim/hap 6 px yukarı. Çıktılar: ciktilar/baski/Yaka_Karti_<Ad>_95x135_tasmali.pdf/.png + _90x130_net_onizleme.png (Berkay + Ege).
 - Ege GERÇEK QR (2026-12-04): girdiler/qr_ege_url.txt (magazanolsun.com/Magaza?h=9f43d5ad-…), sürüm 5, hata düzeltme M, 37 modül. Beyaz kod (ters renk) OpenCV'de okunmadı → logodaki gibi beyaz yuvarlak karo (176 px, 22 px köşe) içinde ahududu kod (148 px, modül ≈0,34 mm, 3,5 modül sessiz alan). Kartın kendisinden okundu (tam ve yarım çözünürlük). Karo 80x125 güvenli alan içinde. Berkay QR'ı hâlâ temsili.
 - Ege beyaz/arka plansız QR seçeneği (kullanıcı isteği): kart8_ege_beyazqr.html → ciktilar/baski/Yaka_Karti_Ege_Isik_beyazQR_*. ZXing ters-renk desteğiyle okunuyor, ters-renk kapalıyken okunmuyor (eski/bazı tarayıcılar okuyamaz). Beyaz karolu sürüm ciktilar/baski/Yaka_Karti_Ege_Isik_* olarak duruyor. Baskıdan önce farklı telefonlarla ekrandan test önerildi.
+
+## Ege — CMYK + vektörel baskı PDF'i (beyaz QR son hali)
+- Kaynak: `kart_ege_vektor.html` (kart8_ege_beyazqr.html'den üretildi): logo ve M'ler potrace ile SVG'ye çevrildi (`girdiler/vektor/`), QR SVG path (37 modül), yazılar Poppins.
+- `pdf_vektor.js` → Chromium PDF (`ciktilar/baski/_ege_rgb_vektor.pdf`) → Ghostscript pdfwrite CMYK, `-dNoOutputFonts` (yazılar eğriye), FIXEDMEDIA 269.291x382.677 pt.
+- Çıktı: `ciktilar/baski/Yaka_Karti_Ege_Isik_95x135_CMYK_vektor.pdf` — 95x135 mm (2,5 mm taşma), font gömülü değil (hepsi eğri), CMYK.
+- Raster kalanlar: fotoğraf (505 ppi) + 3 küçük degrade dolgusu (üst zemin, beyaz alan, alt şerit; Chromium degradeleri görüntü olarak yazıyor, düz geçiş, kalite kaybı yok).
+- QR, PDF'in 300 dpi render'ından okundu (ZXing, invert açık) → doğru URL.
