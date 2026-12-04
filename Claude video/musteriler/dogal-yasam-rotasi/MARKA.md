@@ -12,6 +12,7 @@ Ekran görüntüleri: `marka/site_anasayfa.png`, `marka/site_sedef.png`.
 - CTA sadece içerik/takip odaklı: "Kaydet", "Paylaş", "Takip et — serinin devamı geliyor", "Merak ettiğini yorumlara yaz".
   (WhatsApp/telefon/DM satış çağrısı içerik metnine girmez; profil zaten yönlendiriyor.)
 - **Doktor karakteri kullanılmaz** (Berkay, 24.11). "Hekime / dermatoloğa danış" mesajı ikon, takvim, el gibi görsellerle verilir.
+- **İstisna (Berkay 04.12):** Ürünle ilgilenen müşteriye **birebir** gönderilecek içerikte (WhatsApp/DM) ürün adı geçebilir. Herkese açık paylaşılmaz. Tedavi/iyileşme iddiası yine YOK (mevzuat kanaldan bağımsız); bileşenler doğru bilgiyle + güvenlik uyarısı + "ilaç değil" notu.
 - Aşağıdaki "Ürün" bölümleri sadece **arka plan bilgisi**: hangi konuların/bileşenlerin işleneceğini bilmek için.
 
 ## Sektör / ne satıyor
