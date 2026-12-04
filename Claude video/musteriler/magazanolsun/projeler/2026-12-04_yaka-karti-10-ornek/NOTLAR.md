@@ -18,3 +18,4 @@
 - B2 v10 (revize): isim 108→124 px, hap 40→46 px (aynı oran ≈%15); şerit görünür 34→77 px (≈6,5 mm), numara 40 px şeridin tam ortasında, kesime 24 px (≈2 mm). Baskı: 90x130 mm + 3 mm taşma, 300 dpi; logo/QR/isim 3 mm güvenli alan içinde. PDF RGB (matbaa CMYK'ya çevirir, ahududu bir tık matlaşabilir).
 - B2 v11: isim 124→118 px, hap 46→44 px (≈%5 küçültme).
 - B2 v12: kullanıcı isteğiyle isim 124 px, hap 46 px'e geri dönüldü (v10 boyutu).
+- B2 v13: isim 121 px, hap 45 px (124/46 ile 118/44 arası).
