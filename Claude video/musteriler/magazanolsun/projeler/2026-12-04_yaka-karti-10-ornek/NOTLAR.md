@@ -3,3 +3,4 @@
 - Dil: açık pembe/beyaz zemin, ahududu #9B1E4E vurgu, Poppins; Berkay fotoğrafı (dekupe4_k), temsili QR (magenta/beyaz, arka plansız), logo (beyaz + magentaya boyanmış).
 - 1 Klasik (daire + alt bant) · 2 Üst bant · 3 Kemer · 4 Yan şerit (dikey logo) · 5 İnce çerçeve · 6 Köşe kavis · 7 Dev M filigranı · 8 Bölünmüş (ahududu üst blok) · 9 Yuvarlak kare foto · 10 Kurumsal (degrade halka + alt şerit).
 - kartlar.html + cek.js → ciktilar/Ornek_NN.png (300 dpi) + .pdf, KARSILASTIRMA_10_ornek.jpg. 1252x1724 = 100x140 mm + 3 mm taşma.
+- SEÇİLEN 8 (kullanıcı): unvan kaldırıldı, "Mağazanolsun Partner" hapı onun yerine, altına telefon +90 546 685 67 97. Ölçü 9x13 cm → 96x136 mm taşmalı = 1134x1606 px @300 dpi. kart8_9x13.html + cek8.js → ciktilar/Yaka_Karti_Berkay_Isik_9x13.png/.pdf
