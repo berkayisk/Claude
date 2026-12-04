@@ -20,3 +20,4 @@
 - B2 v12: kullanıcı isteğiyle isim 124 px, hap 46 px'e geri dönüldü (v10 boyutu).
 - B2 v13: isim 121 px, hap 45 px (124/46 ile 118/44 arası).
 - B2 v14: isim 114 px, hap 42 px.
+- B2 v14 ONAYLI ("bu hali güzel, her şeyi koru"). İsim için oval font örnekleri (kart değişmedi): Nunito 900, Baloo 2 800, M PLUS Rounded 1c 800, Comfortaa 700, Quicksand 700, Rubik 800 (Google Fonts, OFL; girdiler/fonts/oval). Fredoka Türkçe karakter içermiyor → elendi. Genişlik mevcut Poppins ile eşitlendi. cek_font.js → ciktilar/font_secenek/font_N.png + KARSILASTIRMA_font.jpg
