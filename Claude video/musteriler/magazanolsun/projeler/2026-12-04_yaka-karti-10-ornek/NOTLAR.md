@@ -10,3 +10,4 @@
 - B2 v2 (kullanıcı): maske kaldırıldı; 16 M elle dağıtıldı, boyutlar 36–104 px karışık (çoğu ince çizgi, 4 dolu soluk).
 - B2 v3 (kullanıcı): M'ler üstteki filigran gibi dolu ve soluk (opaklık .08), boyutlar karışık kaldı; foto altındaki ince pembe çizgi kaldırıldı.
 - B2 v4 (kullanıcı): telefon alttaki şeridin içinde sol köşede (beyaz), şerit 30→150 px (≈9,7 mm görünür); isim/hap ortalandı, şeridin altında kalan M'ler beyaz alana taşındı.
+- B2 v5: alt şerit 150→118 px (kesimden sonra ≈7 mm), telefon 38 px.
