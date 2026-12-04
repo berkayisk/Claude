@@ -8,3 +8,4 @@
 - B v2 (kullanıcı): M filigranları küçük (86 px) ve sık, kaydırmalı ızgara (26 adet, opaklık .055); alt şerit üst bloğun degradesiyle aynı (#C2185B→#9B1E4E), 22→30 px.
 - B2 (kullanıcı: "daha kaliteli, etkileyici"): ince çizgi (kontur) M deseni (girdiler/m_kontur.png, alfa erozyon farkı) + arada az sayıda dolu M; yazıların çevresi radyal maske ile boşaltıldı (desen kenarlara doğru belirginleşir); beyaz alana üstten açık pembe yumuşak geçiş; foto bloğunun altında parlak pembe ince çizgi. kart8_alt_B2.html → ciktilar/alt_secenek/Yaka_Karti_9x13_B2.png/.pdf. Onur kartı şimdilik yapılmıyor (kullanıcı).
 - B2 v2 (kullanıcı): maske kaldırıldı; 16 M elle dağıtıldı, boyutlar 36–104 px karışık (çoğu ince çizgi, 4 dolu soluk).
+- B2 v3 (kullanıcı): M'ler üstteki filigran gibi dolu ve soluk (opaklık .08), boyutlar karışık kaldı; foto altındaki ince pembe çizgi kaldırıldı.
