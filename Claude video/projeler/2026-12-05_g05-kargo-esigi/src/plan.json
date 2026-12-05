@@ -1,0 +1,55 @@
+{
+ "vo": [
+  {
+   "k": "n1",
+   "metin": "Ücretsiz kargo verip daha çok kazanabilirsin. Sır, eşikte.",
+   "bas": 0.12,
+   "son": 3.918
+  },
+  {
+   "k": "n2",
+   "metin": "Alışverişçilerin yüzde seksen biri, ücretsiz kargo eşiğine ulaşmak için sepete ürün ekliyor.",
+   "bas": 4.068,
+   "son": 8.893
+  },
+  {
+   "k": "n3",
+   "metin": "Çünkü sürpriz kargo ücreti, sepet terkinin bir numaralı sebebi.",
+   "bas": 9.013,
+   "son": 12.361
+  },
+  {
+   "k": "n4",
+   "metin": "Ortalama sepetin dört yüz lira mı? Eşiği beş yüz liraya koy.",
+   "bas": 12.511,
+   "son": 15.778
+  },
+  {
+   "k": "n5",
+   "metin": "Müşteri yüz liralık ürün daha ekler, kargo masrafını sepet karşılar.",
+   "bas": 15.878,
+   "son": 19.781
+  },
+  {
+   "k": "n6",
+   "metin": "Kural şu: eşiği ortalama sepetin biraz üstüne koy, sepette kalan tutarı göster.",
+   "bas": 19.981,
+   "son": 24.727
+  },
+  {
+   "k": "n7",
+   "metin": "Senin ücretsiz kargo eşiğin kaç lira? Yorumlara yaz.",
+   "bas": 24.977,
+   "son": 27.961
+  },
+  {
+   "k": "n8",
+   "metin": "E-ticaretin perde arkası için, beni de takip et.",
+   "bas": 28.161,
+   "son": 30.956
+  }
+ ],
+ "bitis": 31.66,
+ "ses": "ses.wav",
+ "takipTik": 30.38
+}

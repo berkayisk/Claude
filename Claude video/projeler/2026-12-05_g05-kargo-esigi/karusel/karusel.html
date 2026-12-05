@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<style>
+@font-face { font-family: P; font-weight: 600; src: url(../girdiler/fonts/Poppins-SemiBold.ttf); }
+@font-face { font-family: P; font-weight: 700; src: url(../girdiler/fonts/Poppins-Bold.ttf); }
+@font-face { font-family: P; font-weight: 800; src: url(../girdiler/fonts/Poppins-ExtraBold.ttf); }
+@font-face { font-family: P; font-weight: 900; src: url(../girdiler/fonts/Poppins-Black.ttf); }
+/* @eticaretteperdearkasi paleti: gece laciverti + turuncu + krem */
+:root { --zemin:#141a2e; --kart:#1f2740; --tur:#FF8A1F; --krem:#FFF6E8; --yesil:#2ED47A; --kirmizi:#FF5A5A; --soluk:#9fb3cc; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+section { width: 1080px; height: 1350px; position: relative; overflow: hidden; font-family: P, sans-serif; color: white;
+  background: radial-gradient(ellipse at 50% 15%, #26315a 0%, var(--zemin) 70%); padding: 120px 110px 150px;
+  display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+section.tur { background: linear-gradient(160deg, #ff9a3c 0%, var(--tur) 55%, #e8650a 100%); color: #141a2e; }
+.alt { position: absolute; left: 110px; right: 110px; bottom: 60px; display: flex; justify-content: space-between; font-weight: 700; font-size: 30px; opacity: .75; }
+.no { background: rgba(255,255,255,.12); border-radius: 999px; padding: 4px 20px; }
+.tur .no { background: rgba(20,26,46,.12); }
+.rozet { display: inline-block; background: var(--tur); color: #141a2e; font-weight: 900; font-size: 34px; letter-spacing: 2px; border-radius: 999px; padding: 10px 30px; }
+h1 { font-weight: 900; font-size: 112px; line-height: 1.0; letter-spacing: -2px; }
+h2 { font-weight: 900; font-size: 96px; line-height: 1.03; letter-spacing: -1px; margin-top: 30px; }
+p { font-weight: 600; font-size: 48px; line-height: 1.35; margin-top: 34px; }
+.vurgu { color: var(--tur); }
+.num { position: absolute; right: 60px; top: 30px; font-weight: 900; font-size: 380px; line-height: 1; color: rgba(255,138,31,.12); }
+.ipucu { width: 100%; margin-top: 40px; background: var(--kart); border-left: 12px solid var(--tur); border-radius: 22px; padding: 30px 34px; font-weight: 700; font-size: 42px; line-height: 1.3; }
+.ipucu b { color: var(--tur); }
+.kaynak { margin-top: 26px; font-weight: 600; font-size: 28px; color: var(--soluk); }
+.liste { width: 100%; margin-top: 30px; }
+.liste div { display: flex; align-items: center; gap: 22px; font-weight: 800; font-size: 44px; padding: 14px 0; border-bottom: 3px solid rgba(20,26,46,.15); }
+.liste span { flex: none; width: 64px; height: 64px; border-radius: 32px; background: #141a2e; color: var(--tur); display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 36px; }
+
+table { width: 100%; border-collapse: separate; border-spacing: 10px; margin-top: 40px; }
+th { font-weight: 800; font-size: 34px; color: var(--soluk); padding: 6px; }
+th.k { color: var(--tur); }
+td { background: var(--kart); border-radius: 18px; text-align: center; font-weight: 900; font-size: 50px; height: 118px; }
+td.y { background: rgba(46,212,122,.18); color: var(--yesil); }
+td.s { background: rgba(255,194,71,.18); color: #FFC247; }
+td.k { background: rgba(255,90,90,.18); color: var(--kirmizi); font-size: 34px; }
+td.bas { background: none; color: var(--tur); font-size: 40px; }
+.formul { width: 100%; margin-top: 40px; background: var(--krem); color: #141a2e; border-radius: 26px; padding: 34px; text-align: center; font-weight: 900; font-size: 54px; line-height: 1.25; }
+.lejant { display: flex; gap: 26px; margin-top: 26px; font-weight: 700; font-size: 30px; }
+.lejant span { display: inline-block; width: 26px; height: 26px; border-radius: 8px; vertical-align: -4px; margin-right: 8px; }
+
+.adim { font-weight: 900; font-size: 40px; color: var(--tur); letter-spacing: 3px; }
+p b { color: var(--tur); }
+</style></head><body>
+<section>
+  <div class="rozet">KAYDET 📌</div>
+  <h1 style="margin-top:50px;">İLK 10<br>MÜŞTERİYİ<br>BULMANIN<br><span class="vurgu">5 YOLU</span></h1>
+  <p>Reklam bütçesi olmadan, bu hafta başlayabileceğin yollar.</p>
+  <div class="alt"><span>@eticaretteperdearkasi</span><span class="no">1/8 →</span></div></section>
+<section>
+  <div class="rozet">ÖNCE MANTIK</div>
+  <h2>İlk müşteriler<br><span class="vurgu">elle</span> bulunur.</h2>
+  <p>Airbnb'nin kurucuları ilk günlerde New York'taki ev sahiplerini <b>tek tek</b> ziyaret etti, evlerin fotoğraflarını kendileri çekti.</p>
+  <div class="ipucu">İlk 10 müşteri ölçeklenmez. <b>Sen</b> gidip bulursun.</div>
+  <div class="kaynak">Kaynak: Paul Graham, “Do Things That Don't Scale” (2013)</div>
+  <div class="alt"><span>@eticaretteperdearkasi</span><span class="no">2/8</span></div></section>
+<section>
+  <div class="num">1</div>
+  <div class="adim">YOL 1</div>
+  <h2>Tanıdığın ama<br>müşterin olmayan<br><span class='vurgu'>herkes</span></h2>
+  <p style="font-size:44px;">Eski iş arkadaşları, okul grupları, komşular. Bedava verme: <b>tam fiyatla</b> sat, karşılığında dürüst yorum iste.</p>
+  <div class="ipucu">Hedef: ilk yorumlar ve ilk geri bildirim.</div>
+  <div class="alt"><span>@eticaretteperdearkasi</span><span class="no">3/8</span></div></section>
+<section>
+  <div class="num">2</div>
+  <div class="adim">YOL 2</div>
+  <h2>Müşterin nerede<br><span class='vurgu'>toplanıyor?</span></h2>
+  <p style="font-size:44px;">Facebook grupları, forumlar, WhatsApp toplulukları. Önce <b>soru yanıtla, yardım et</b>; ürününü sonra söyle.</p>
+  <div class="ipucu">Reklam değil, sohbet.</div>
+  <div class="alt"><span>@eticaretteperdearkasi</span><span class="no">4/8</span></div></section>
+<section>
+  <div class="num">3</div>
+  <div class="adim">YOL 3</div>
+  <h2>Hazır trafiğe<br><span class='vurgu'>git</span></h2>
+  <p style="font-size:44px;">Pazaryerinde mağaza aç. İnsanlar zaten <b>alışveriş yapmak için</b> orada; seni aramalarında bulurlar.</p>
+  <div class="ipucu">Kendi siten hazır olana kadar ilk satışlar buradan gelir.</div>
+  <div class="alt"><span>@eticaretteperdearkasi</span><span class="no">5/8</span></div></section>
+<section>
+  <div class="num">4</div>
+  <div class="adim">YOL 4</div>
+  <h2>Küçük hesaplara<br><span class='vurgu'>ürün gönder</span></h2>
+  <p style="font-size:44px;">Nişindeki 5–20 bin takipçili hesaplara ücret yerine <b>ürün</b> teklif et. Kitlesi küçük ama güveni yüksek.</p>
+  <div class="ipucu">Önce 10 hesaba yaz, cevap verenle başla.</div>
+  <div class="alt"><span>@eticaretteperdearkasi</span><span class="no">6/8</span></div></section>
+<section>
+  <div class="num">5</div>
+  <div class="adim">YOL 5</div>
+  <h2>Her siparişi<br><span class='vurgu'>unutulmaz</span> yap</h2>
+  <p style="font-size:44px;">Kutuya <b>el yazısı not</b> koy, teşekkür mesajı at, arkadaşına özel bir indirim kodu ver.</p>
+  <div class="ipucu">İlk 10 müşterin, sonrakileri getirir.</div>
+  <div class="alt"><span>@eticaretteperdearkasi</span><span class="no">7/8</span></div></section>
+<section class="tur">
+  <h2 style="margin-top:0; color:#141a2e;">10 MÜŞTERİN<br>OLUNCA</h2>
+  <div class="liste">
+    <div><span>?</span>Neden aldıklarını sor</div>
+    <div><span>?</span>Neyi beğenmediklerini sor</div>
+    <div><span>?</span>Kime önerirlerdi, sor</div>
+  </div>
+  <p style="font-weight:800; font-size:46px;">Cevaplar, reklam metnin olur.</p>
+  <p style="font-weight:900; font-size:46px; margin-top:22px;">İlk müşterini nasıl buldun?<br>Yorumlara yaz 💬</p>
+  <div class="alt" style="color:#141a2e;"><span>@eticaretteperdearkasi</span><span class="no">8/8</span></div></section>
+</body></html>
