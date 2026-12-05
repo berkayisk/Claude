@@ -11,7 +11,7 @@ const SSS = [
   ["Hiç deneyimim yok, İlk Basamak bana uyar mı?", "Uyar. İlk Basamak hesap açmaktan başlar; Instagram, Facebook ve WhatsApp Business'ı ekranda adım adım birlikte kurarsın."],
   ["Reklama para vermem gerekiyor mu?", "İlk Basamak'ta hayır. Reklam Yükseliş'in konusu; orada küçük bir günlük bütçeyle test etmeyi öğrenirsin."],
   ["Satın aldıktan sonra ne oluyor?", "Ödemeyi Shopier üzerinden yaparsın, ardından giriş linkin e-postana gelir; şifreni belirleyip hemen başlarsın. Panelinde dersleri izler, ödevlerini yükler, puanını ve sıranı görürsün."],
-  ["Merdiven Ligi'ni nasıl kazanırım?", "Ödevlerini zamanında teslim et ve dersleri izle. Zorunlu ödevleri tamamlayan ve en çok puanı toplayan, bir sonraki basamağı ücretsiz alır."],
+  ["Merdiven Ligi'ni nasıl kazanırım?", "Ödevlerini zamanında teslim et ve dersleri izle. Zorunlu ödevleri tamamlayan ve en çok puanı toplayan, atölyelerden seçtiği bir eğitimi hediye olarak alır."],
 ];
 
 export default async function AnaSayfa() {
@@ -100,7 +100,7 @@ export default async function AnaSayfa() {
             <h2 className="baslik mt-3 text-5xl sm:text-6xl">İzlemek değil, <span className="text-sari">yapmak</span> puan getirir</h2>
             <p className="mt-5 text-lg leading-relaxed text-white/75">
               Aynı dönemde başlayanlar 4 hafta boyunca birlikte uygular. Her ödev ve izlenen her ders puan getirir; sıralama herkese açık.
-              Dönemin birincisi bir sonraki basamağı ücretsiz alır.
+              Dönemin birincisi atölyelerden seçtiği bir eğitimi hediye olarak alır.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link href="/lig" className="btn-sari">Sıralamayı gör</Link>

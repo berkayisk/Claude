@@ -66,7 +66,7 @@ export default async function EgitimSayfasi({ params }: { params: Promise<{ slug
           <div className="wrap flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
             <div className="max-w-2xl">
               <h2 className="baslik text-4xl">Merdiven Ligi dahil</h2>
-              <p className="mt-3 text-white/75">Ödevlerini zamanında teslim et, dersleri izle, puan topla. Dönemin birincisi {sonraki ? `${sonraki.title}'i` : "bir sonraki basamağı"} ücretsiz alır.</p>
+              <p className="mt-3 text-white/75">Ödevlerini zamanında teslim et, dersleri izle, puan topla. Dönemin birincisi atölyelerden seçtiği bir eğitimi hediye olarak alır.</p>
             </div>
             <Link href="/lig" className="btn-sari">Sıralamayı gör</Link>
           </div>

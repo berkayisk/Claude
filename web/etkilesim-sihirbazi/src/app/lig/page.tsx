@@ -19,7 +19,7 @@ export default async function Lig({ searchParams }: { searchParams: Promise<{ do
       <SayfaBasi
         ust="Merdiven Ligi"
         baslik={<>İzlemek değil, <span className="vurgu">yapmak</span> puan getirir</>}
-        metin="Ödevler ve izlenen dersler puan getirir. Zorunlu ödevlerini tamamlayan ve en çok puanı toplayan, bir sonraki basamağı ücretsiz alır."
+        metin="Ödevler ve izlenen dersler puan getirir. Zorunlu ödevlerini tamamlayan ve en çok puanı toplayan, atölyelerden seçtiği bir eğitimi hediye olarak alır."
       >
         <Link href="/hukuki/lig-kurallari" className="btn-cizgi">Katılım koşulları</Link>
       </SayfaBasi>
