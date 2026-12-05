@@ -27,10 +27,10 @@ export default async function Puanlar({ searchParams }: { searchParams: Promise<
       <section className="kart overflow-x-auto">
         <h2 className="border-b border-cizgi p-5 text-lg font-semibold">Sıralama · {donem.name}</h2>
         <table className="tablo min-w-[720px]">
-          <thead><tr><th>#</th><th>Üye</th><th>Ödev</th><th>İzleme</th><th>Bonus</th><th>Toplam</th><th>İzlenen</th><th>Zorunlular</th></tr></thead>
+          <thead><tr><th>#</th><th>Üye</th><th>Ödev</th><th>İzleme</th><th>Bonus</th><th>Toplam</th><th>İzlenen</th><th>Zorunlular</th><th>Hediye</th></tr></thead>
           <tbody>
             {satirlar.map((r, i) => (
-              <tr key={r.user_id}><td>{i + 1}</td><td>{adlar.get(r.user_id) || r.display_name}</td><td>{r.odev_puani}</td><td>{r.izleme_puani}</td><td>{r.bonus_puani}</td><td className="font-bold">{r.toplam}</td><td>%{Math.round(r.izleme_yuzde)}</td><td>{r.zorunlu_tamam ? "✓" : "eksik"}</td></tr>
+              <tr key={r.user_id}><td>{i + 1}</td><td>{adlar.get(r.user_id) || r.display_name}</td><td>{r.odev_puani}</td><td>{r.izleme_puani}</td><td>{r.bonus_puani}</td><td className="font-bold">{r.toplam}</td><td>%{Math.round(r.izleme_yuzde)}</td><td>{r.zorunlu_tamam ? "✓" : "eksik"}</td><td>{r.hediye ? "Hak kazandı" : "–"}</td></tr>
             ))}
           </tbody>
         </table>

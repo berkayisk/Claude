@@ -124,7 +124,4 @@ left join public.modules m on m.product_id = p.id and m.title = v.module_title
 where p.slug = 'ilk-basamak'
   and not exists (select 1 from public.assignments a where a.product_id = p.id);
 
--- İlk dönem (tarihi yönetim panelinden değiştir)
-insert into public.cohorts (product_id, name, starts_on)
-select id, 'İlk Basamak · 1. Dönem', date '2027-01-04' from public.products
-where slug = 'ilk-basamak' and not exists (select 1 from public.cohorts c join public.products p on p.id = c.product_id where p.slug = 'ilk-basamak');
+-- Lig grupları elle açılmaz: her kayıt, başladığı ayın grubuna kendiliğinden eklenir (schema.sql: aylik_grup).

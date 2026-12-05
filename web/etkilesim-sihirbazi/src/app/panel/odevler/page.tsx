@@ -1,5 +1,5 @@
 import { uyeGerekli } from "@/lib/oturum";
-import { kayitlarim } from "@/lib/panel";
+import { kayitlarim, baslangicGunu } from "@/lib/panel";
 import { sonGun } from "@/lib/veri";
 import type { Odev, Teslim } from "@/lib/tipler";
 import { TeslimFormu } from "./TeslimFormu";
@@ -30,14 +30,14 @@ export default async function Odevlerim() {
             <div className="flex flex-wrap items-end justify-between gap-3">
               <div>
                 <h2 className="baslik text-4xl">{k.products.title} ödevleri</h2>
-                {k.cohorts && <p className="text-sm text-soluk">{k.cohorts.name} · zamanında teslim tam puan, geç teslim yarım puan</p>}
+                <p className="text-sm text-soluk">Başlangıcın {new Date(k.started_at).toLocaleDateString("tr-TR", { day: "numeric", month: "long" })} · zamanında teslim tam puan, geç teslim yarım puan</p>
               </div>
               <p className="text-sm">Ödev puanın: <span className="baslik text-3xl">{toplam}</span></p>
             </div>
             <div className="mt-5 grid gap-4 md:grid-cols-2">
               {liste.map((o) => {
                 const t = teslimler.get(o.id);
-                const son = k.cohorts ? sonGun(k.cohorts.starts_on, o.due_week) : null;
+                const son = sonGun(baslangicGunu(k.started_at), o.due_week);
                 const gecti = son ? son.getTime() < Date.now() : false;
                 return (
                   <article key={o.id} className="kart flex flex-col p-5">

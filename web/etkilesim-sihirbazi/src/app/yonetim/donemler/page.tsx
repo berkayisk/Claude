@@ -27,7 +27,7 @@ export default async function Donemler() {
   );
   return (
     <div className="space-y-4">
-      <p className="text-sm text-soluk">Yeni satılan üye, ürünün <b>en son aktif</b> dönemine otomatik eklenir. Ödev son günleri dönem başlangıcından hesaplanır (n. haftanın pazarı 23:59). Yeni dönem açınca bir öncekinin &quot;Aktif&quot; işaretini kaldır.</p>
+      <p className="text-sm text-soluk">Gruplar elle açılmaz: her üye, başladığı ayın grubuna (&quot;Aralık 2026 başlayanlar&quot;) kendiliğinden eklenir. Ödev son günleri ve 30 günlük ödül süresi üyenin kendi başlangıcından hesaplanır. Bu sayfa sadece grup adını düzeltmek içindir.</p>
       <Form />
       {donemler.map((d) => <Form key={d.id} d={d} />)}
     </div>

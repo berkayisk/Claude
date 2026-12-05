@@ -64,10 +64,11 @@ export const HUKUKI_SAYFALAR: HukukiSayfa[] = [
     bolumler: [
       {
         metin: [
-          "Merdiven Ligi, aynı dönemde eğitime başlayan katılımcıların ödev ve izleme performansına göre puan topladığı bir uygulama yarışmasıdır. Katılım ücretsiz ve isteğe bağlıdır; ayrıca bir bedel alınmaz.",
-          "Kazanan kura ile değil, sitede ilan edilen puan kurallarına göre belirlenir. Puan eşitliğinde sırasıyla: zamanında tamamlanan zorunlu ödev sayısı, sipariş sayısı ve son ödevin teslim zamanı belirleyicidir.",
-          "Zorunlu ödevlerin tamamını teslim etmeyen katılımcı, puanı ne olursa olsun kazanan olamaz.",
-          "Ödül, kazananın Atölyeler arasından seçtiği bir eğitimin ücretsiz erişimidir; devredilemez ve nakde çevrilemez.",
+          "Merdiven Ligi, eğitimi satın alan katılımcıların ödev, günlük içerik ve izleme performansına göre puan topladığı bir uygulama programıdır. Katılım ücretsiz ve isteğe bağlıdır; ayrıca bir bedel alınmaz.",
+          "Her katılımcının süresi kendi başlangıcından işler: eğitime ilk erişim günü 1. gündür, program 30 gün sürer. Ödev son günleri de bu başlangıca göre hesaplanır.",
+          "Ödül sıralamaya bağlı değildir. 30 gün içinde 4 zorunlu ödevin tamamı onaylanan ve en az 180 puana ulaşan her katılımcı, Atölyeler arasından seçtiği bir eğitimin ücretsiz erişimini kazanır.",
+          "Ödül hesap başına bir kez verilir; devredilemez ve nakde çevrilemez. 30. günden sonra kazanılan puanlar sıralamada görünür ama ödül hesabına girmez.",
+          "Sıralama, aynı takvim ayında başlayan katılımcılar arasında yapılır ve yalnızca görünürlük amaçlıdır; ayın ilk üç katılımcısı @etkilesimsihirbazi hesabında tanıtılabilir.",
           "Sahte veya başkasına ait kanıt gönderen katılımcının puanları sıfırlanır. Puan itirazları, haftalık sıralama ilan edildikten sonra 48 saat içinde yapılır.",
         ],
       },

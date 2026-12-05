@@ -98,4 +98,15 @@ export type LigSatiri = {
   zorunlu_tamam: boolean;
   zorunlu_zamaninda: number;
   son_teslim: string | null;
+  hediye: boolean;
+};
+
+export type OdulDurumu = {
+  baslangic: string;
+  bitis: string;
+  puan: number;
+  hedef: number;
+  zorunlu_adet: number;
+  zorunlu_toplam: number;
+  hak: boolean;
 };

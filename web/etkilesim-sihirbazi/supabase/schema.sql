@@ -103,7 +103,7 @@ create table if not exists public.assignments (
   proof_kind text not null default 'herhangi' check (proof_kind in ('link', 'dosya', 'metin', 'herhangi')),
   points integer not null default 10,
   required boolean not null default false,
-  due_week integer not null default 1,  -- dönemin kaçıncı haftasının pazarı son gün
+  due_week integer not null default 1,  -- üyenin kendi başlangıcından n. haftanın son günü (n*7. gün 23:59)
   sort integer not null default 0
 );
 
@@ -127,6 +127,36 @@ create table if not exists public.enrollments (
   created_at timestamptz not null default now(),
   unique (user_id, product_id)
 );
+
+-- Kişisel saat: her üyenin programı kendi başlangıcından işler (30 gün). Yönetici gerekirse elle düzeltir.
+alter table public.enrollments add column if not exists started_at timestamptz not null default now();
+alter table public.products add column if not exists reward_points integer not null default 180;
+alter table public.products add column if not exists reward_days integer not null default 30;
+
+-- Lig grubu = aynı takvim ayında başlayanlar. Kayıt açılınca o ayın grubu yoksa kurulur ve üye eklenir.
+create unique index if not exists cohorts_urun_ay on public.cohorts (product_id, starts_on);
+create or replace function public.aylik_grup() returns trigger
+language plpgsql security definer set search_path = public as $$
+declare
+  p public.products;
+  v_ay date;
+  v_id uuid;
+  aylar text[] := array['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
+begin
+  if new.cohort_id is not null then return new; end if;
+  select * into p from public.products where id = new.product_id;
+  if not coalesce(p.has_league, false) then return new; end if;
+  v_ay := date_trunc('month', new.started_at at time zone 'Europe/Istanbul')::date;
+  insert into public.cohorts (product_id, name, starts_on, weeks)
+  values (new.product_id, aylar[extract(month from v_ay)::int] || ' ' || extract(year from v_ay)::int || ' başlayanlar', v_ay, 4)
+  on conflict (product_id, starts_on) do nothing;
+  select id into v_id from public.cohorts where product_id = new.product_id and starts_on = v_ay;
+  new.cohort_id := v_id;
+  return new;
+end $$;
+drop trigger if exists enrollments_aylik_grup on public.enrollments;
+create trigger enrollments_aylik_grup before insert on public.enrollments
+  for each row execute function public.aylik_grup();
 
 create or replace function public.is_enrolled(p_product uuid) returns boolean
 language sql stable security definer set search_path = public as $$
@@ -218,27 +248,23 @@ language plpgsql security definer set search_path = public as $$
 declare
   a public.assignments;
   p public.products;
-  c public.cohorts;
   v_cohort uuid;
+  v_bas timestamptz;
   v_deadline timestamptz;
 begin
   select * into a from public.assignments where id = new.assignment_id;
   select * into p from public.products where id = a.product_id;
 
   if tg_op = 'INSERT' then
-    select e.cohort_id into v_cohort from public.enrollments e
+    select e.cohort_id, e.started_at into v_cohort, v_bas from public.enrollments e
       where e.user_id = new.user_id and e.product_id = a.product_id;
     if not found then raise exception 'Bu eğitime kayıtlı değilsiniz'; end if;
     if coalesce(new.link, '') = '' and coalesce(new.file_path, '') = '' and coalesce(new.note, '') = '' then
       raise exception 'Kanıt olarak link, dosya ya da açıklama ekleyin';
     end if;
     new.cohort_id := v_cohort;
-    new.is_late := false;
-    if v_cohort is not null then
-      select * into c from public.cohorts where id = v_cohort;
-      v_deadline := ((c.starts_on + (a.due_week * 7 - 1))::timestamp + time '23:59:59') at time zone 'Europe/Istanbul';
-      new.is_late := now() > v_deadline;
-    end if;
+    v_deadline := (((v_bas at time zone 'Europe/Istanbul')::date + (a.due_week * 7 - 1))::timestamp + time '23:59:59') at time zone 'Europe/Istanbul';
+    new.is_late := now() > v_deadline;
     new.status := 'onaylandi';
     new.admin_note := null;
     new.points := case when new.is_late and p.half_points_when_late then ceil(a.points / 2.0)::integer else a.points end;
@@ -287,6 +313,53 @@ create table if not exists public.leads (
 );
 
 -- ───────────── Liderlik tablosu (herkese açık) ─────────────
+-- ───────────── Ödül: 30 günde zorunlu ödevler + 180 puan (sıralamadan bağımsız) ─────────────
+-- Sadece üyenin kendi başlangıcından itibaren reward_days içinde kazanılan puanlar sayılır.
+create or replace function public._odul(p_user uuid, p_product uuid)
+returns table (baslangic timestamptz, bitis timestamptz, puan integer, hedef integer,
+               zorunlu_adet integer, zorunlu_toplam integer, hak boolean)
+language sql stable security definer set search_path = public as $$
+  with e as (
+    select en.started_at as bas, en.started_at + make_interval(days => pr.reward_days) as son,
+           pr.reward_points, pr.bonus_cap
+    from public.enrollments en join public.products pr on pr.id = en.product_id
+    where en.user_id = p_user and en.product_id = p_product
+  ),
+  odev as (
+    select coalesce(sum(s.points), 0)::integer as puan,
+           count(*) filter (where s.status = 'onaylandi' and a.required)::integer as zorunlu
+    from public.submissions s join public.assignments a on a.id = s.assignment_id, e
+    where s.user_id = p_user and a.product_id = p_product and s.created_at <= e.son
+  ),
+  izleme as (
+    select coalesce(sum(l.points), 0)::integer as puan
+    from public.lesson_progress lp join public.lessons l on l.id = lp.lesson_id
+    join public.modules m on m.id = l.module_id, e
+    where lp.user_id = p_user and m.product_id = p_product and lp.completed and lp.completed_at <= e.son
+  ),
+  bonus as (
+    select coalesce(sum(b.points), 0)::integer as puan
+    from public.bonuses b join public.cohorts c on c.id = b.cohort_id, e
+    where b.user_id = p_user and c.product_id = p_product and b.created_at <= e.son
+  ),
+  zt as (select count(*)::integer as n from public.assignments where product_id = p_product and required)
+  select e.bas, e.son,
+         odev.puan + izleme.puan + least(bonus.puan, e.bonus_cap),
+         e.reward_points, odev.zorunlu, zt.n,
+         odev.zorunlu >= zt.n and odev.puan + izleme.puan + least(bonus.puan, e.bonus_cap) >= e.reward_points
+  from e, odev, izleme, bonus, zt;
+$$;
+revoke all on function public._odul(uuid, uuid) from public, anon, authenticated;
+
+-- Üye kendi durumunu, yönetici herkesinkini görür.
+create or replace function public.odul_durumu(p_user uuid, p_product uuid)
+returns table (baslangic timestamptz, bitis timestamptz, puan integer, hedef integer,
+               zorunlu_adet integer, zorunlu_toplam integer, hak boolean)
+language sql stable security definer set search_path = public as $$
+  select * from public._odul(p_user, p_product) where p_user = auth.uid() or public.is_admin();
+$$;
+
+drop function if exists public.leaderboard(uuid);
 create or replace function public.leaderboard(p_cohort uuid)
 returns table (
   user_id uuid,
@@ -299,7 +372,8 @@ returns table (
   odev_sayisi integer,
   zorunlu_tamam boolean,
   zorunlu_zamaninda integer,
-  son_teslim timestamptz
+  son_teslim timestamptz,
+  hediye boolean
 )
 language sql stable security definer set search_path = public as $$
   with c as (
@@ -353,7 +427,8 @@ language sql stable security definer set search_path = public as $$
     coalesce(o.adet, 0),
     coalesce(o.zorunlu_adet, 0) >= (select count(*) from zorunlu),
     coalesce(o.zorunlu_zamaninda, 0),
-    o.son
+    o.son,
+    coalesce((select od.hak from public._odul(u.user_id, (select product_id from c)) od), false)
   from uyeler u
   left join odev o on o.user_id = u.user_id
   left join izleme i on i.user_id = u.user_id
