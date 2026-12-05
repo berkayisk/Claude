@@ -1,0 +1,675 @@
+{
+ "kod": "İB-0.2",
+ "baslik": "Satışa giden yol",
+ "seri": "İlk Basamak",
+ "video": "kaynak_1440.mp4",
+ "yuz": [
+  980,
+  470
+ ],
+ "parcalar": [
+  {
+   "bas": 0,
+   "kare": 5223,
+   "tl": 0
+  }
+ ],
+ "altyazi": [
+  {
+   "m": "Herkese merhabalar",
+   "s": 0.06,
+   "e": 0.98
+  },
+  {
+   "m": "İlk Basamak eğitiminin ikinci bölümündeyiz",
+   "s": 0.98,
+   "e": 3.06
+  },
+  {
+   "m": "Bu eğitim kimler için",
+   "s": 3.52,
+   "e": 4.7
+  },
+  {
+   "m": "bu eğitimi kimler almalı?",
+   "s": 5.4,
+   "e": 7.12
+  },
+  {
+   "m": "Biraz bundan bahsedeceğim",
+   "s": 7.12,
+   "e": 8.16
+  },
+  {
+   "m": "Sonrasında da satışa giden",
+   "s": 8.62,
+   "e": 10.08
+  },
+  {
+   "m": "yola birlikte bakacağız",
+   "s": 10.08,
+   "e": 11.16
+  },
+  {
+   "m": "Bir yol haritası çıkartacağız",
+   "s": 11.16,
+   "e": 12.44
+  },
+  {
+   "m": "Nasıl bir yol haritamız var",
+   "s": 12.84,
+   "e": 13.86
+  },
+  {
+   "m": "nasıl ilerlemeliyiz?",
+   "s": 13.86,
+   "e": 14.82
+  },
+  {
+   "m": "Bunlara hep birlikte göz atıyor olacağız",
+   "s": 14.82,
+   "e": 16.56
+  },
+  {
+   "m": "Bu eğitim öncelikle satış yapan, hizmet satan",
+   "s": 16.56,
+   "e": 19.22
+  },
+  {
+   "m": "herhangi bir şekilde sosyal medyadan gelir",
+   "s": 19.68,
+   "e": 21.64
+  },
+  {
+   "m": "elde etmeyi hedefleyen herkes için uygun",
+   "s": 21.64,
+   "e": 23.64
+  },
+  {
+   "m": "Buradaki temel amacımız sosyal medyadan",
+   "s": 23.64,
+   "e": 25.74
+  },
+  {
+   "m": "gelir elde etmeyi hedefleyenlerin",
+   "s": 25.74,
+   "e": 27.52
+  },
+  {
+   "m": "bunu en doğru şekilde yapmaları",
+   "s": 28.1,
+   "e": 29.98
+  },
+  {
+   "m": "ve en yüksek kazançlara ulaşabilmeleri",
+   "s": 30.4,
+   "e": 32.52
+  },
+  {
+   "m": "Burada ciddi bir rekabet var",
+   "s": 32.88,
+   "e": 34.32
+  },
+  {
+   "m": "son dönemlerde özellikle",
+   "s": 34.32,
+   "e": 35.68
+  },
+  {
+   "m": "Hem yapay zekânın",
+   "s": 35.68,
+   "e": 36.72
+  },
+  {
+   "m": "geldiği seviye hem de herkesin",
+   "s": 37.42,
+   "e": 39.12
+  },
+  {
+   "m": "influencerlığa ya da işte sosyal medyadan",
+   "s": 39.12,
+   "e": 41.66
+  },
+  {
+   "m": "online'dan kazanç sağlamaya",
+   "s": 41.66,
+   "e": 43.14
+  },
+  {
+   "m": "bu kadar merak saldığı bir dönemde",
+   "s": 43.92,
+   "e": 45.5
+  },
+  {
+   "m": "bu işi en doğru şekilde yapmak en önemlisi",
+   "s": 45.5,
+   "e": 47.68
+  },
+  {
+   "m": "Yolumuz dört temel duraktan oluşuyor",
+   "s": 47.68,
+   "e": 49.94
+  },
+  {
+   "m": "Bu dört temel durak: içerik",
+   "s": 49.94,
+   "e": 51.86
+  },
+  {
+   "m": "mesaj, sipariş ve havuz kısmı",
+   "s": 52.24,
+   "e": 55.34
+  },
+  {
+   "m": "Tabii ki birçok alt başlığımız var",
+   "s": 56.04,
+   "e": 57.64
+  },
+  {
+   "m": "Zaten bahsettim, bu modül 28 bölümden oluşacak",
+   "s": 57.64,
+   "e": 60.52
+  },
+  {
+   "m": "Bu 28 bölümde birçok noktaya değineceğiz",
+   "s": 60.52,
+   "e": 63.1
+  },
+  {
+   "m": "Ama dört temel noktamız bunlar",
+   "s": 63.1,
+   "e": 65.239
+  },
+  {
+   "m": "İçerik üretimini doğru yapmak",
+   "s": 66.1,
+   "e": 67.58
+  },
+  {
+   "m": "profili doğru kurgulamak",
+   "s": 67.58,
+   "e": 68.76
+  },
+  {
+   "m": "Sonrasında bu şekilde",
+   "s": 69.14,
+   "e": 71.04
+  },
+  {
+   "m": "vitrine çektiğimiz müşteriyi",
+   "s": 71.04,
+   "e": 72.5
+  },
+  {
+   "m": "doğru şekilde yönlendirip değerlendirebilmek",
+   "s": 72.92,
+   "e": 74.92
+  },
+  {
+   "m": "satın alıma götürebilmek",
+   "s": 75.78,
+   "e": 77.06
+  },
+  {
+   "m": "Satın alıma götüremediğimiz müşterilerimizi",
+   "s": 77.06,
+   "e": 79.14
+  },
+  {
+   "m": "ise havuzda bekletebilmek",
+   "s": 79.14,
+   "e": 81.5
+  },
+  {
+   "m": "satın almaya hazır olduklarında",
+   "s": 81.5,
+   "e": 83.5
+  },
+  {
+   "m": "o satışı kapatabilmek",
+   "s": 83.5,
+   "e": 84.9
+  },
+  {
+   "m": "Dört haftalık, yani 30 günlük bir planımız var",
+   "s": 84.9,
+   "e": 87.32
+  },
+  {
+   "m": "Şu an ekranda yol haritasını görüyorsun",
+   "s": 87.68,
+   "e": 89.72
+  },
+  {
+   "m": "Bu bizim yol haritamız",
+   "s": 89.72,
+   "e": 90.7
+  },
+  {
+   "m": "Bunu PDF olarak da ekliyor olacağım",
+   "s": 90.7,
+   "e": 93.24
+  },
+  {
+   "m": "Ulaşabileceksin",
+   "s": 93.24,
+   "e": 94.16
+  },
+  {
+   "m": "Adım adım neler yapacağız, nasıl ilerleyeceğiz",
+   "s": 94.54,
+   "e": 96.88
+  },
+  {
+   "m": "ilk Basamak eğitimini tamamladığımızda",
+   "s": 97.3,
+   "e": 99.56
+  },
+  {
+   "m": "hangi noktaya gelmiş olacağız",
+   "s": 99.56,
+   "e": 100.9
+  },
+  {
+   "m": "ilk siparişe giden süreçte neler yapacağız?",
+   "s": 101.38,
+   "e": 103.76
+  },
+  {
+   "m": "Şu an hepsini görebiliyorsun",
+   "s": 103.76,
+   "e": 105.58
+  },
+  {
+   "m": "Bu yol haritasını adım adım",
+   "s": 106.0,
+   "e": 107.44
+  },
+  {
+   "m": "takip etmeni istiyorum",
+   "s": 107.44,
+   "e": 108.54
+  },
+  {
+   "m": "Bu eğitim",
+   "s": 108.92,
+   "e": 109.48
+  },
+  {
+   "m": "sadece bir eğitim olsun istemiyoruz",
+   "s": 110.46,
+   "e": 112.5
+  },
+  {
+   "m": "Bu yüzden bir ödev programımız var",
+   "s": 113.06,
+   "e": 115.12
+  },
+  {
+   "m": "Uygulamalı bir",
+   "s": 115.12,
+   "e": 115.9
+  },
+  {
+   "m": "eğitim olmasını istiyoruz",
+   "s": 116.6,
+   "e": 117.8
+  },
+  {
+   "m": "Dolayısıyla sana verilen ödevlere uyman",
+   "s": 118.16,
+   "e": 120.86
+  },
+  {
+   "m": "bunları takip etmen, eğitimleri sırasıyla",
+   "s": 120.86,
+   "e": 123.38
+  },
+  {
+   "m": "düzenli şekilde izliyor olman çok çok önemli",
+   "s": 123.38,
+   "e": 126.2
+  },
+  {
+   "m": "Zaten bunları yaptığında",
+   "s": 126.2,
+   "e": 127.42
+  },
+  {
+   "m": "da atölye eğitimlerinden",
+   "s": 127.42,
+   "e": 128.66
+  },
+  {
+   "m": "birini sana hediye ediyor olacağız",
+   "s": 128.66,
+   "e": 130.34
+  },
+  {
+   "m": "O yüzden yapmanı mutlaka öneriyorum",
+   "s": 130.34,
+   "e": 132.4
+  },
+  {
+   "m": "İkinci haftadan itibaren her gün bir içerik",
+   "s": 132.4,
+   "e": 135.08
+  },
+  {
+   "m": "ve üç story paylaşmanı isteyeceğiz",
+   "s": 135.08,
+   "e": 137.14
+  },
+  {
+   "m": "Bu da yine sana puan olarak geri dönecek",
+   "s": 137.58,
+   "e": 139.76
+  },
+  {
+   "m": "Bu düzenli paylaşımlar size",
+   "s": 140.12,
+   "e": 141.36
+  },
+  {
+   "m": "yalnızca puan olarak değil",
+   "s": 141.36,
+   "e": 142.66
+  },
+  {
+   "m": "göreceksiniz, size satış olarak da geri dönecek",
+   "s": 143.36,
+   "e": 145.78
+  },
+  {
+   "m": "Bir sonraki derste ürünümüz ne, sattığımız",
+   "s": 145.78,
+   "e": 149.04
+  },
+  {
+   "m": "ürünü nasıl anlatmalıyız, müşteriye bunu nasıl",
+   "s": 149.04,
+   "e": 152.08
+  },
+  {
+   "m": "aktarmalıyız, ürüne göre nasıl bir planlama",
+   "s": 152.08,
+   "e": 154.78
+  },
+  {
+   "m": "çıkartabiliriz, bunu anlatıyor olacağım",
+   "s": 154.78,
+   "e": 156.94
+  },
+  {
+   "m": "Niş ürünler üzerinde yoğunlaştığımız bir ders",
+   "s": 156.94,
+   "e": 159.22
+  },
+  {
+   "m": "olacak ve bu ürünlerin nasıl",
+   "s": 159.22,
+   "e": 160.98
+  },
+  {
+   "m": "sergilenmesi gerektiği",
+   "s": 160.98,
+   "e": 162.42
+  },
+  {
+   "m": "nasıl yansıtılması gerektiğiyle ilgili",
+   "s": 162.42,
+   "e": 164.2
+  },
+  {
+   "m": "bir eğitimimiz olacak",
+   "s": 164.84,
+   "e": 166.02
+  },
+  {
+   "m": "Diğer bölümler bu bölümler kadar kısa olmayacak",
+   "s": 166.02,
+   "e": 168.9
+  },
+  {
+   "m": "Onlar daha uzun",
+   "s": 168.9,
+   "e": 170.12
+  },
+  {
+   "m": "ve daha uygulamalı olacak",
+   "s": 170.94,
+   "e": 172.88
+  },
+  {
+   "m": "Görüşmek üzere, hoşça kal",
+   "s": 172.88,
+   "e": 174.0
+  }
+ ],
+ "olaylar": [
+  {
+   "tip": "altbant",
+   "ad": "Berkay Işık",
+   "unvan": "Etkileşim Sihirbazı",
+   "s": 0.06,
+   "son": 4.26
+  },
+  {
+   "tip": "liste",
+   "taraf": "sag",
+   "baslik": "Kimler için?",
+   "alt": "Bu eğitim",
+   "ogeler": [
+    {
+     "metin": "Ürün satanlar",
+     "s": 17.5
+    },
+    {
+     "metin": "Hizmet satanlar",
+     "s": 18.36
+    },
+    {
+     "metin": "Sosyal medyadan gelir hedefleyen herkes",
+     "s": 20.48
+    }
+   ],
+   "s": 16.41,
+   "son": 24.48
+  },
+  {
+   "tip": "akis",
+   "taraf": "sag",
+   "baslik": "Satışa giden yol",
+   "ogeler": [
+    {
+     "metin": "İçerik",
+     "alt": "vitrin ve profil",
+     "s": 51.3
+    },
+    {
+     "metin": "Mesaj",
+     "alt": "doğru yönlendirme",
+     "s": 52.14
+    },
+    {
+     "metin": "Sipariş",
+     "alt": "satın alma",
+     "s": 53.14
+    },
+    {
+     "metin": "Havuz",
+     "alt": "hazır olunca satış",
+     "s": 54.46
+    }
+   ],
+   "s": 47.53,
+   "son": 56.54
+  },
+  {
+   "tip": "rakam",
+   "taraf": "sol",
+   "baslik": "İlk Basamak",
+   "ogeler": [
+    {
+     "metin": "28",
+     "alt": "ders",
+     "s": 59.02
+    }
+   ],
+   "s": 58.43,
+   "son": 63.76
+  },
+  {
+   "tip": "liste",
+   "taraf": "sag",
+   "baslik": "4 temel nokta",
+   "tikli": true,
+   "ogeler": [
+    {
+     "metin": "Doğru içerik, doğru profil",
+     "s": 66.0
+    },
+    {
+     "metin": "Müşteriyi doğru yönlendir",
+     "s": 73.38
+    },
+    {
+     "metin": "Satın almaya götür",
+     "s": 75.68
+    },
+    {
+     "metin": "Hazır olana kadar havuzda tut",
+     "s": 79.72
+    }
+   ],
+   "s": 65.95,
+   "son": 84.18
+  },
+  {
+   "tip": "panel",
+   "cesit": "harita",
+   "ciz_bas": 88.4,
+   "ciz_son": 103.2,
+   "zum": 1.7,
+   "s": 84.6,
+   "son": 109.04
+  },
+  {
+   "tip": "akis",
+   "taraf": "sol",
+   "baslik": "Ödev programı",
+   "ogeler": [
+    {
+     "metin": "Ödevleri yap",
+     "alt": "uygulamalı eğitim",
+     "s": 119.76
+    },
+    {
+     "metin": "Sırayla izle",
+     "alt": "düzenli ilerle",
+     "s": 123.28
+    },
+    {
+     "metin": "Hediye",
+     "alt": "bir atölye eğitimi",
+     "s": 127.6
+    }
+   ],
+   "s": 112.91,
+   "son": 132.16
+  },
+  {
+   "tip": "liste",
+   "taraf": "sag",
+   "baslik": "Her gün",
+   "alt": "2. haftadan itibaren",
+   "ogeler": [
+    {
+     "metin": "1 içerik · +3 puan",
+     "s": 134.12
+    },
+    {
+     "metin": "3 story · +1 puan",
+     "s": 135.4
+    },
+    {
+     "metin": "Düzenli paylaşım satış getirir",
+     "s": 144.38
+    }
+   ],
+   "s": 132.4,
+   "son": 145.42
+  },
+  {
+   "tip": "siradaki",
+   "taraf": "sag",
+   "kod2": "İB-1.1",
+   "baslik2": "Hangi ürünle başlamalısın",
+   "not": "Niş ürünler ve doğru sergileme",
+   "s": 145.78,
+   "son": 166.46
+  }
+ ],
+ "temel": [
+  {
+   "t": 0.0,
+   "mod": "genis"
+  },
+  {
+   "t": 32.83,
+   "mod": "yakin"
+  },
+  {
+   "t": 47.63,
+   "mod": "genis"
+  },
+  {
+   "t": 110.41,
+   "mod": "yakin"
+  },
+  {
+   "t": 165.97,
+   "mod": "genis"
+  }
+ ],
+ "kamera": [
+  {
+   "s": 16.06,
+   "e": 24.48,
+   "mod": "kisi_sol"
+  },
+  {
+   "s": 47.18,
+   "e": 56.54,
+   "mod": "kisi_sol"
+  },
+  {
+   "s": 58.08,
+   "e": 63.76,
+   "mod": "kisi_sag"
+  },
+  {
+   "s": 65.6,
+   "e": 84.18,
+   "mod": "kisi_sol"
+  },
+  {
+   "s": 112.56,
+   "e": 132.16,
+   "mod": "kisi_sag"
+  },
+  {
+   "s": 132.05,
+   "e": 145.42,
+   "mod": "kisi_sol"
+  },
+  {
+   "s": 145.43,
+   "e": 166.46,
+   "mod": "kisi_sol"
+  }
+ ],
+ "toplamKare": 5223,
+ "muzik": null,
+ "muzikSes": 0.05
+}

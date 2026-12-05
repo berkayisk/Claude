@@ -3,6 +3,9 @@ import { AbsoluteFill, Audio, OffthreadVideo, Sequence, interpolate, spring, use
 import "@fontsource/anton/400.css";
 import "@fontsource/inter/600.css";
 import "@fontsource/inter/800.css";
+import "@fontsource/inter/700.css";
+import "@fontsource/inter/900.css";
+import { HaritaPanel, HaritaVeri } from "./HaritaPanel";
 
 // Merdiven eğitim dersi şablonu (Etkileşim Sihirbazı) — referans: projeler/2026-12-03_es-ib-0-1
 // Sakin ders dili: küçük altyazı, gerektiğinde yan kart (kamera kişiyi karşı tarafa alır), tam ekran animasyon paneli
@@ -325,7 +328,7 @@ const Altyazi: React.FC<{ v: DersVeri; f: number }> = ({ v, f }) => {
 };
 
 // ---------------- ana bileşen ----------------
-export const Ders: React.FC<{ v: DersVeri }> = ({ v }) => {
+export const Ders: React.FC<{ v: DersVeri; harita?: HaritaVeri }> = ({ v, harita }) => {
   const f = useCurrentFrame();
   const t = f / FPS;
   const bolumler = React.useMemo(() => kameraBolumleri(v), [v]);
@@ -379,7 +382,7 @@ export const Ders: React.FC<{ v: DersVeri }> = ({ v }) => {
           if (o.tip === "siradaki") return <Siradaki key={n} o={o} f={f} />;
           if (o.tip === "altbant") return <AltBant key={n} o={o} f={f} v={v} />;
           if (o.tip === "panel") return (
-            <AbsoluteFill key={n} style={{ opacity: pg }}>{o.cesit === "telefon" ? <PanelTelefon o={o} f={f} /> : <PanelYol o={o} f={f} />}</AbsoluteFill>
+            <AbsoluteFill key={n} style={{ opacity: pg }}>{o.cesit === "harita" && harita ? <HaritaPanel d={harita} o={o} f={f} /> : o.cesit === "telefon" ? <PanelTelefon o={o} f={f} /> : <PanelYol o={o} f={f} />}</AbsoluteFill>
           );
           return null;
         })}

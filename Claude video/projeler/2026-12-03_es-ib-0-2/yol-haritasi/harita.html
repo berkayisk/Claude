@@ -138,6 +138,7 @@ parca.style.strokeDasharray = `0 ${gun0} ` + Array(400).fill("9 9").join(" ");
 const dolu = [];   // etiket kutuları (çakışma ve süs yerleşimi için)
 const kutu = d => { const r = d.getBoundingClientRect(); const k = kap.getBoundingClientRect(); return { x: r.left - k.left, y: r.top - k.top, w: r.width, h: r.height }; };
 const nokG = el("g", {});
+const DUR = [];
 H.forEach((h, r) => {
   const slot = [{ tip: "h", h }];
   h.moduller.forEach(m => { slot.push({ tip: "m", m }); m.dersler.forEach(d => slot.push({ tip: "d", d })); });
@@ -146,40 +147,41 @@ H.forEach((h, r) => {
   slot.forEach((s, i) => {
     const L = l0 + adim * (i + .2), p = yolAna.getPointAtLength(L);
     const ust = (i % 2 === 0);  // etiket yukarı mı
+    const sg = el("g", {}, nokG); DUR.push({ L, g: sg, d: [] });
     if (s.tip === "h") {
-      el("circle", { cx: p.x, cy: p.y, r: 9, fill: "#111", stroke: "#FFE600", "stroke-width": 3 }, nokG);
+      el("circle", { cx: p.x, cy: p.y, r: 9, fill: "#111", stroke: "#FFE600", "stroke-width": 3 }, sg);
       const d = div("hf", `<b>${h.no}. Hafta</b><small>${h.ad.toLocaleUpperCase("tr")}</small>`, 0, 0);
       const k = kutu(d); d.style.left = (p.x - k.w / 2) + "px"; d.style.top = (ust ? p.y - k.h - 26 : p.y + 24) + "px";
-      el("line", { x1: p.x, y1: p.y, x2: p.x, y2: ust ? p.y - 26 : p.y + 24, stroke: "#FFE600", "stroke-width": 2 }, nokG);
-      dolu.push(kutu(d));
+      el("line", { x1: p.x, y1: p.y, x2: p.x, y2: ust ? p.y - 26 : p.y + 24, stroke: "#FFE600", "stroke-width": 2 }, sg);
+      dolu.push(kutu(d)); DUR[DUR.length - 1].d.push(d);
     } else if (s.tip === "m") {
-      el("circle", { cx: p.x, cy: p.y, r: 17, fill: "#FFE600", stroke: "#111", "stroke-width": 3, filter: "url(#golge)" }, nokG);
-      const t = el("text", { x: p.x, y: p.y + 7.5, "text-anchor": "middle", "font-family": "Anton", "font-size": 21, fill: "#111" }, nokG); t.textContent = s.m.no;
+      el("circle", { cx: p.x, cy: p.y, r: 17, fill: "#FFE600", stroke: "#111", "stroke-width": 3, filter: "url(#golge)" }, sg);
+      const t = el("text", { x: p.x, y: p.y + 7.5, "text-anchor": "middle", "font-family": "Anton", "font-size": 21, fill: "#111" }, sg); t.textContent = s.m.no;
       const d = div("mod", `<small>MODÜL ${s.m.no}</small><b>${s.m.ad}</b>`, 0, 0);
       const k = kutu(d); d.style.left = (p.x - k.w / 2) + "px"; d.style.top = (ust ? p.y - k.h - 26 : p.y + 27) + "px";
-      dolu.push(kutu(d));
+      dolu.push(kutu(d)); DUR[DUR.length - 1].d.push(d);
     } else {
       const [kod, ad, od] = s.d;
-      el("circle", { cx: p.x, cy: p.y, r: 7.5, fill: "#0b0d12", stroke: "#FFE600", "stroke-width": 3 }, nokG);
+      el("circle", { cx: p.x, cy: p.y, r: 7.5, fill: "#0b0d12", stroke: "#FFE600", "stroke-width": 3 }, sg);
       const chip = od ? `<span class="ch${od[2] ? " z" : ""}">${od[0]} · ${od[1]} p${od[2] ? " · ZORUNLU" : ""}</span>` : "";
       const d = div("et", `<div class="k">${kod}${chip}</div><div class="t">${ad}</div>`, 0, 0);
       const k = kutu(d); const ara = od ? 30 : 16;
       d.style.left = (p.x - k.w / 2) + "px"; d.style.top = (ust ? p.y - k.h - ara : p.y + ara) + "px";
-      el("line", { x1: p.x, y1: p.y + (ust ? -8 : 8), x2: p.x, y2: ust ? p.y - ara : p.y + ara, stroke: "#4a5262", "stroke-width": 1.5 }, nokG);
+      el("line", { x1: p.x, y1: p.y + (ust ? -8 : 8), x2: p.x, y2: ust ? p.y - ara : p.y + ara, stroke: "#4a5262", "stroke-width": 1.5 }, sg);
       if (od) { // bayrak
         const yon = ust ? -1 : 1, fx = p.x + 6, fy = p.y + yon * 4;
-        el("line", { x1: fx, y1: p.y, x2: fx, y2: p.y + yon * 30, stroke: "#ddd", "stroke-width": 2 }, nokG);
+        el("line", { x1: fx, y1: p.y, x2: fx, y2: p.y + yon * 30, stroke: "#ddd", "stroke-width": 2 }, sg);
         const ty = ust ? p.y - 30 : p.y + 16;
-        el("path", { d: `M${fx},${ty} l17,6 l-17,6 z`, fill: od[2] ? "#ff9d00" : "#FFE600", stroke: "#111", "stroke-width": 1 }, nokG);
+        el("path", { d: `M${fx},${ty} l17,6 l-17,6 z`, fill: od[2] ? "#ff9d00" : "#FFE600", stroke: "#111", "stroke-width": 1 }, sg);
       }
-      dolu.push(kutu(d));
+      dolu.push(kutu(d)); DUR[DUR.length - 1].d.push(d);
     }
   });
 });
 // başlangıç ve zirve
 const bp = yolAna.getPointAtLength(0);
-el("circle", { cx: bp.x, cy: bp.y, r: 13, fill: "#111", stroke: "#fff", "stroke-width": 3 }, nokG);
-const bd = div("bas", "Başlangıç", bp.x - 30, bp.y + 22); dolu.push(kutu(bd));
+{ const sg = el("g", {}, nokG); el("circle", { cx: bp.x, cy: bp.y, r: 13, fill: "#111", stroke: "#fff", "stroke-width": 3 }, sg);
+const bd = div("bas", "Başlangıç", bp.x - 30, bp.y + 22); dolu.push(kutu(bd)); DUR.unshift({ L: 0, g: sg, d: [bd] }); }
 const zp = yolAna.getPointAtLength(UZ);
 // zirve dağı
 const dag = (x, y, s, ana) => {
@@ -190,10 +192,11 @@ const dag = (x, y, s, ana) => {
   return g;
 };
 dag(zp.x - 20, zp.y + 34, 1.35, true);
-el("line", { x1: zp.x + 10, y1: zp.y - 77, x2: zp.x + 10, y2: zp.y - 117, stroke: "#fff", "stroke-width": 2.5 });
-el("path", { d: `M${zp.x + 10},${zp.y - 117} l30,9 l-30,9 z`, fill: "#FFE600" });
+const zg = el("g", {}, nokG);
+el("line", { x1: zp.x + 10, y1: zp.y - 77, x2: zp.x + 10, y2: zp.y - 117, stroke: "#fff", "stroke-width": 2.5 }, zg);
+el("path", { d: `M${zp.x + 10},${zp.y - 117} l30,9 l-30,9 z`, fill: "#FFE600" }, zg);
 const zd = div("zirve", `<b>İlk sipariş</b><small>ZİRVE · SIRADAKİ BASAMAK: YÜKSELİŞ</small>`, 0, 0);
-{ const k = kutu(zd); zd.style.left = (zp.x + 60) + "px"; zd.style.top = (zp.y - 170) + "px"; dolu.push(kutu(zd)); }
+{ const k = kutu(zd); zd.style.left = (zp.x + 60) + "px"; zd.style.top = (zp.y - 170) + "px"; dolu.push(kutu(zd)); DUR.push({ L: UZ, g: zg, d: [zd] }); }
 
 // başlık kartı
 const kart = div("kart", `<div class="u">ETKİLEŞİM SİHİRBAZI · İLK BASAMAK HARİTASI</div><h1>Sıfırdan <em>ilk siparişe</em><br>4 hafta</h1><p>Yolu takip et: her durak bir ders, her bayrak bir ödev. 2. haftadan itibaren her gün 1 içerik ve 3 story.</p>`, 0, 0);
@@ -265,6 +268,10 @@ window.cakisma = (() => { const r = []; const et = [...kap.querySelectorAll(".et
     if (a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h) r.push([i, j]); }
   et.forEach((a, i) => { if (a.x < 0 || a.y < 0 || a.x + a.w > 1920 || a.y + a.h > 1034) r.push(["dışarı", i]); });
   return r; })();
+const KATMAN = new URLSearchParams(location.search).get("katman");
+window.disari = { yol: YOL, uz: UZ, gunBas: gun0, orn: ORN.filter((o, i) => i % 3 === 0).map(o => o.map(v => Math.round(v * 10) / 10)),
+  duraklar: DUR.map(x => ({ L: Math.round(x.L), svg: x.g.innerHTML, html: x.d.map(e => e.outerHTML).join("") })) };
+if (KATMAN === "zemin") { yolG.style.display = "none"; nokG.style.display = "none"; DUR.forEach(x => x.d.forEach(e => e.style.display = "none")); }
 window.hazir = true;
 })();
 </script>

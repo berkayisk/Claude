@@ -19,7 +19,8 @@ BOSLUK_MAX = AYAR.get("bosluk_max", 0.34)     # bundan uzun sessizlik kısaltıl
 BOSLUK_HEDEF = AYAR.get("bosluk_hedef", 0.24)  # kısaltılmış sessizlik (doğal nefes payı)
 
 # ---------- ses ----------
-w = wave.open(f"{P}/calisma/ses_temiz.wav"); SR = w.getframerate(); KN = w.getnchannels()
+# "ses": "calisma/ham.wav" -> işlenmemiş ses; "kesme": false -> kesmesiz
+w = wave.open(f"{P}/" + AYAR.get("ses", "calisma/ses_temiz.wav")); SR = w.getframerate(); KN = w.getnchannels()
 SES = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32).reshape(-1, KN) / 32768
 MONO = SES.mean(1)
 def rms_db(a, b):
@@ -77,6 +78,7 @@ for a, b in araliklar:
     if tmp and a - tmp[-1][1] < MIN_KESIM: tmp[-1][1] = b
     else: tmp.append([a, b])
 araliklar = tmp
+if AYAR.get("kesme", True) is False: araliklar = [[0, SURE]]  # kesmesiz kurgu: tüm çekim tek parça
 
 # kare hizası: baş floor, son ceil
 parcalar = []; tl = 0
@@ -101,7 +103,7 @@ for p in parcalar:
     if len(x) < n: x = np.vstack([x, np.zeros((n - len(x), KN), np.float32)])
     x = x[:n]
     r = np.linspace(0, 1, FADE)[:, None]
-    x[:FADE] *= r; x[-FADE:] *= r[::-1]
+    if len(parcalar) > 1: x[:FADE] *= r; x[-FADE:] *= r[::-1]
     out.append(x)
 ses = np.vstack(out)
 wo = wave.open(f"{P}/girdiler/ses_kurgu.wav", "wb"); wo.setnchannels(KN); wo.setsampwidth(2); wo.setframerate(SR)
@@ -122,9 +124,14 @@ def bul(ifade, bitis=False, bastan=False):
 # ---------- altyazı (öbekler) ----------
 DUZ = AYAR.get("duzelt", {})
 kel_tl = []
+DOLGU = re.compile(r"^(e{2,}|ı{2,}|ee+m|hı+)$")  # "eee", "ıı": altyazıya yazılmaz (ses aynen kalır)
+buyut = True
 for k in KEL:
     if harici(k["s"]): continue
+    if DOLGU.match(norm(k["w"])): continue
     m = DUZ.get(k["w"], k["w"])
+    if buyut and m[:1].islower(): m = (m[0].replace("i", "İ").upper() if m[0] == "i" else m[0].upper()) + m[1:]
+    buyut = bool(re.search(r"[.?!]$", m))
     kel_tl.append({"w": m, "s": round(kaynak2tl(k["s"]), 3), "e": round(kaynak2tl(k["e"]), 3)})
 MAKS = AYAR.get("altyazi_karakter", 42)
 # önce cümlelere (ve uzun duraklara) ayır, sonra her cümleyi dengeli parçalara böl (virgül tercihli)

@@ -1,0 +1,213 @@
+{
+ "kod": "İB-0.2",
+ "baslik": "Satışa giden yol",
+ "seri": "İlk Basamak",
+ "video": "derin_1440.mp4",
+ "yuz": [
+  980,
+  470
+ ],
+ "ses": "calisma/ham.wav",
+ "kesme": false,
+ "altyazi_karakter": 48,
+ "duzelt": {
+  "basamak": "Basamak",
+  "28": "28"
+ },
+ "ilk_plan": "genis",
+ "kamera": [
+  {
+   "ifade": "Burada ciddi bir rekabet",
+   "mod": "yakin"
+  },
+  {
+   "ifade": "Yolumuz dört temel",
+   "mod": "genis"
+  },
+  {
+   "ifade": "sadece bir eğitim olsun",
+   "mod": "yakin"
+  },
+  {
+   "ifade": "Diğer bölümler bu",
+   "mod": "genis"
+  }
+ ],
+ "olaylar": [
+  {
+   "tip": "altbant",
+   "ifade": "Herkese merhabalar",
+   "bitis": "ikinci bölümündeyiz",
+   "once": 0,
+   "sonra": 1.2,
+   "ad": "Berkay Işık",
+   "unvan": "Etkileşim Sihirbazı"
+  },
+  {
+   "tip": "liste",
+   "ifade": "Bu eğitim öncelikle",
+   "bitis": "herkes için uygun",
+   "taraf": "sag",
+   "sonra": 1.0,
+   "baslik": "Kimler için?",
+   "alt": "Bu eğitim",
+   "ogeler": [
+    {
+     "metin": "Ürün satanlar",
+     "ifade": "satış yapan"
+    },
+    {
+     "metin": "Hizmet satanlar",
+     "ifade": "hizmet satan"
+    },
+    {
+     "metin": "Sosyal medyadan gelir hedefleyen herkes",
+     "ifade": "sosyal medyadan gelir"
+    }
+   ]
+  },
+  {
+   "tip": "akis",
+   "ifade": "Yolumuz dört temel",
+   "bitis": "havuz kısmı",
+   "taraf": "sag",
+   "sonra": 1.2,
+   "baslik": "Satışa giden yol",
+   "ogeler": [
+    {
+     "metin": "İçerik",
+     "alt": "vitrin ve profil",
+     "ifade": "içerik"
+    },
+    {
+     "metin": "Mesaj",
+     "alt": "doğru yönlendirme",
+     "ifade": "mesaj"
+    },
+    {
+     "metin": "Sipariş",
+     "alt": "satın alma",
+     "ifade": "sipariş"
+    },
+    {
+     "metin": "Havuz",
+     "alt": "hazır olunca satış",
+     "ifade": "havuz"
+    }
+   ]
+  },
+  {
+   "tip": "rakam",
+   "ifade": "bu modül 28",
+   "bitis": "birçok noktaya değineceğiz",
+   "taraf": "sol",
+   "sonra": 0.8,
+   "baslik": "İlk Basamak",
+   "ogeler": [
+    {
+     "metin": "28",
+     "alt": "ders",
+     "ifade": "28"
+    }
+   ]
+  },
+  {
+   "tip": "liste",
+   "ifade": "içerik üretimini doğru",
+   "bitis": "satışı kapatabilmek",
+   "taraf": "sag",
+   "sonra": -0.6,
+   "baslik": "4 temel nokta",
+   "tikli": true,
+   "ogeler": [
+    {
+     "metin": "Doğru içerik, doğru profil",
+     "ifade": "içerik üretimini"
+    },
+    {
+     "metin": "Müşteriyi doğru yönlendir",
+     "ifade": "yönlendirip"
+    },
+    {
+     "metin": "Satın almaya götür",
+     "ifade": "satın alıma götürebilmek"
+    },
+    {
+     "metin": "Hazır olana kadar havuzda tut",
+     "ifade": "havuzda"
+    }
+   ]
+  },
+  {
+   "tip": "panel",
+   "cesit": "harita",
+   "ifade": "Dört haftalık",
+   "bitis": "takip etmeni istiyorum",
+   "once": 0.3,
+   "sonra": 0.5,
+   "ciz_bas": 88.4,
+   "ciz_son": 103.2,
+   "zum": 1.7
+  },
+  {
+   "tip": "akis",
+   "ifade": "bu yüzden bir ödev programımız",
+   "bitis": "mutlaka öneriyorum",
+   "taraf": "sol",
+   "sonra": -0.2,
+   "baslik": "Ödev programı",
+   "ogeler": [
+    {
+     "metin": "Ödevleri yap",
+     "alt": "uygulamalı eğitim",
+     "ifade": "ödevlere uyman"
+    },
+    {
+     "metin": "Sırayla izle",
+     "alt": "düzenli ilerle",
+     "ifade": "düzenli şekilde"
+    },
+    {
+     "metin": "Hediye",
+     "alt": "bir atölye eğitimi",
+     "ifade": "atölye eğitimlerinden"
+    }
+   ]
+  },
+  {
+   "tip": "liste",
+   "ifade": "İkinci haftadan itibaren",
+   "bitis": "satış olarak da geri dönecek",
+   "taraf": "sag",
+   "sonra": -0.3,
+   "baslik": "Her gün",
+   "alt": "2. haftadan itibaren",
+   "ogeler": [
+    {
+     "metin": "1 içerik · +3 puan",
+     "ifade": "bir içerik"
+    },
+    {
+     "metin": "3 story · +1 puan",
+     "ifade": "üç story"
+    },
+    {
+     "metin": "Düzenli paylaşım satış getirir",
+     "ifade": "satış olarak"
+    }
+   ],
+   "once": 0.0
+  },
+  {
+   "tip": "siradaki",
+   "ifade": "Bir sonraki derste",
+   "bitis": "eğitimimiz olacak",
+   "taraf": "sag",
+   "sonra": 0.6,
+   "kod2": "İB-1.1",
+   "baslik2": "Hangi ürünle başlamalısın",
+   "not": "Niş ürünler ve doğru sergileme",
+   "once": 0.0
+  }
+ ]
+}
