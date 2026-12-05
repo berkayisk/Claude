@@ -10,8 +10,8 @@ Onur'u bir videoya Berkay kendisi eklemek isterse ekler; bunu planlarda varsayma
 **Hedef kitle: sosyal medyadan satış yapmak isteyen HERKES** (2026-12-03 kararı). Dükkânı olan, evden üreten, stoksuz satan, hizmet satan.
 Eğitim, içerik ve site metinleri belirli bir satış platformuna (stoksuz platform vb.) bağlanmaz; örnekler bu türlerden karışık verilir.
 Merdiven Ligi puanının yarısı günlük içerikten gelir (2. haftadan itibaren her gün 1 içerik +3, 3 story +1, 7 gün seri +5);
-Merdiven Ligi ödülü sıralamaya bağlı DEĞİL (eğitim dönemsiz; herkes istediği gün başlar): kişisel 30 günde 4 zorunlu ödev + 180 puan → Atölyeler'den seçilen bir eğitim hediye (Yükseliş değil). Sıralama aynı ay başlayanlar arasında, sadece görünürlük.
 ödev planı: "İlk Basamak Ödev Planı" belgesi, yol haritası görseli projeler/2026-12-03_es-ib-0-2/yol-haritasi.
+Merdiven Ligi ödülü sıralamaya bağlı DEĞİL (eğitim dönemsiz; herkes istediği gün başlar): kişisel 30 günde 4 zorunlu ödev + 180 puan → Atölyeler'den seçilen bir eğitim hediye (Yükseliş değil). Sıralama aynı ay başlayanlar arasında, sadece görünürlük.
 Durum (2026-11-25): 8 gönderi, 90 takipçi, son 30 günde 805 görüntüleme. Yeni hesap; büyütme aşamasında.
 
 Sıfırdan Satışa kanalından ve müşteri işlerinden AYRI bir iş kolu. Kanalın turuncu/lacivert stili, "İlk Ağızdan" kartı,
