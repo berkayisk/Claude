@@ -15,3 +15,10 @@ Ders kurgusu İB-0.1 boru hattıyla (../2026-12-03_es-ib-0-1/NOTLAR.md). Çekim:
 - Akış: tüm harita (genel bakış) → Başlangıç'a yakınlaş → yol anlatıma senkron çizilir (stroke-dashoffset) → her modül adı söylenince o durak yanar,
   dersleri ve bayrakları sırayla açılır → "her gün içerik/story" denince turuncu şerit belirir → İlk Sipariş zirvesine çık → geri uzaklaş, tüm harita.
 - Zamanlama STT ifadelerinden (ders_plan.py olay mantığı); harita.html'deki SVG/etiketler Remotion bileşenine taşınacak (durak konumları aynı).
+
+## Kurgu (5 Aralık) — teslim edildi
+- Berkay'ın isteği: KESME YOK, sese dokunma (temizlik/loudnorm yok). ders_ayar: `"kesme": false`, `"ses": "calisma/ham.wav"`.
+- Altyazıda "eee" yazılmaz (ders_plan.py DOLGU), ses aynen kalır.
+- Harita paneli `bilesenler/HaritaPanel.tsx` (olay `tip: panel, cesit: harita`, `ciz_bas/ciz_son` kaynak sn, `zum`).
+  Zemin: `harita.html?katman=zemin` → girdiler/harita_zemin.png; veri → src/harita/veri.json; CSS .hrt kapsamlı.
+- Çıktı: ciktilar/IB-0.2.mp4 (174 sn) + ciktilar/ilk-basamak-yol-haritasi.pdf → Drive "İB - 0.2 Hazır".
