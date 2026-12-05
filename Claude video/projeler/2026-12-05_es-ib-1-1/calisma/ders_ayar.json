@@ -1,0 +1,238 @@
+{
+ "kod": "İB-1.1",
+ "baslik": "Hangi ürünle başlamalısın",
+ "seri": "İlk Basamak",
+ "video": "derin_1440.mp4",
+ "yuz": [
+  960,
+  480
+ ],
+ "ses": "calisma/ham.wav",
+ "kesme": false,
+ "altyazi_karakter": 48,
+ "duzelt": {},
+ "ilk_plan": "genis",
+ "kamera": [
+  {
+   "ifade": "Seçtiğiniz ürünün anlatılabilir",
+   "mod": "yakin"
+  },
+  {
+   "ifade": "Birkaç örnek vererek",
+   "mod": "genis"
+  },
+  {
+   "ifade": "Evet, ürün konusunu",
+   "mod": "yakin"
+  },
+  {
+   "ifade": "İkinci bölümümüzde",
+   "mod": "genis"
+  }
+ ],
+ "olaylar": [
+  {
+   "tip": "altbant",
+   "ifade": "Birinci modülün",
+   "bitis": "ilk bölümündeyiz",
+   "once": 0,
+   "sonra": 0.6,
+   "ad": "Berkay Işık",
+   "unvan": "Etkileşim Sihirbazı"
+  },
+  {
+   "tip": "liste",
+   "ifade": "Bu bölümde ürününü",
+   "bitis": "konuşuyor olacağız",
+   "taraf": "sag",
+   "sonra": 0.1,
+   "baslik": "Bu derste",
+   "ogeler": [
+    {
+     "metin": "Ürününü nasıl anlatmalısın",
+     "ifade": "anlatmalısın"
+    },
+    {
+     "metin": "Nasıl tanıtmalısın",
+     "ifade": "tanıtmalısın"
+    },
+    {
+     "metin": "Nasıl konumlandırmalısın",
+     "ifade": "konumlandırmalısın"
+    }
+   ],
+   "once": -1.8
+  },
+  {
+   "tip": "rakam",
+   "ifade": "Elinde bir ürün",
+   "bitis": "kitlemizi toplayalım",
+   "taraf": "sol",
+   "sonra": 0.6,
+   "baslik": "Vitrin ürünü",
+   "ogeler": [
+    {
+     "metin": "1",
+     "alt": "ürün öne çıkar",
+     "ifade": "bir ürünü ön"
+    }
+   ],
+   "once": -0.5
+  },
+  {
+   "tip": "liste",
+   "ifade": "ürünün kendisini satmaktan",
+   "bitis": "ihtiyacı satmakla ilgili",
+   "taraf": "sag",
+   "once": 0.4,
+   "sonra": 0.8,
+   "baslik": "Ne satıyoruz?",
+   "alt": "Sosyal medyada",
+   "ogeler": [
+    {
+     "metin": "Ürünün kendisini değil",
+     "ifade": "ürünün kendisini"
+    },
+    {
+     "metin": "Çözdüğü sorunu",
+     "ifade": "çözdüğü sorunu"
+    },
+    {
+     "metin": "Karşıladığı ihtiyacı",
+     "ifade": "ihtiyacı satmakla"
+    }
+   ]
+  },
+  {
+   "tip": "liste",
+   "ifade": "ne satacaksak bir kategoride",
+   "bitis": "en verimlisi olur",
+   "taraf": "sol",
+   "sonra": 0.6,
+   "baslik": "Tek hesap, tek kategori",
+   "tikli": true,
+   "ogeler": [
+    {
+     "metin": "Bir kategori belirle",
+     "ifade": "kategoride"
+    },
+    {
+     "metin": "Oraya yoğunlaş",
+     "ifade": "yoğunlaşalım"
+    },
+    {
+     "metin": "Çok ürün varsa ayrı hesaplar",
+     "ifade": "farklı farklı hesaplardan"
+    }
+   ]
+  },
+  {
+   "tip": "liste",
+   "ifade": "hizmet de sunuyor",
+   "bitis": "kervana katılıp ilerlemeliyiz",
+   "taraf": "sag",
+   "sonra": 0.6,
+   "baslik": "Sen de ön plandasın",
+   "ogeler": [
+    {
+     "metin": "Hizmette en önde sen varsın",
+     "ifade": "Sunduğunuz hizmette"
+    },
+    {
+     "metin": "Üründe de ürün + sen",
+     "ifade": "kendinizi de ön"
+    },
+    {
+     "metin": "Kişisel marka kuruyoruz",
+     "ifade": "kişisel bir marka"
+    }
+   ]
+  },
+  {
+   "tip": "akis",
+   "ifade": "Ürünün üç ölçütü",
+   "bitis": "rahat ilerleyeceksiniz",
+   "taraf": "sol",
+   "sonra": 0.8,
+   "baslik": "Vitrin ürününün 3 ölçütü",
+   "ogeler": [
+    {
+     "metin": "Kendin kullan, anlat",
+     "alt": "deneyimini anlatabiliyor musun?",
+     "ifade": "Kendin kullanıp"
+    },
+    {
+     "metin": "Öncesi / sonrası",
+     "alt": "yasal riskli kategoride kaçın",
+     "ifade": "öncesi sonrası tarzda"
+    },
+    {
+     "metin": "Tekrar alınır",
+     "alt": "sürekli kullanım, tavsiye",
+     "ifade": "tekrar tekrar alabiliyor"
+    }
+   ]
+  },
+  {
+   "tip": "liste",
+   "ifade": "Bir butiğiniz var",
+   "bitis": "nasıl sıcak tuttuğuyla ilgili",
+   "taraf": "sag",
+   "sonra": 0.6,
+   "baslik": "Örnek: butik",
+   "alt": "Neyi çözüyorsun?",
+   "ogeler": [
+    {
+     "metin": "Beden soruları",
+     "ifade": "bedenle"
+    },
+    {
+     "metin": "İade süreci",
+     "ifade": "iadelerle"
+    },
+    {
+     "metin": "Farkın: güneşte renk değiştiren tişört",
+     "ifade": "güneşte"
+    },
+    {
+     "metin": "Termal kıyafet: nasıl sıcak tutuyor",
+     "ifade": "termal bir tişört"
+    }
+   ]
+  },
+  {
+   "tip": "liste",
+   "ifade": "evde pasta yapıyorsunuz",
+   "bitis": "aktarıyor olmanız lazım",
+   "taraf": "sol",
+   "sonra": 0.6,
+   "baslik": "Örnek: evde pasta",
+   "alt": "Neyi çözüyorsun?",
+   "ogeler": [
+    {
+     "metin": "Diğer pastalardan farkın ne?",
+     "ifade": "diğer pastalardan"
+    },
+    {
+     "metin": "Özel istek: Örümcek Adam + meyveler",
+     "ifade": "Örümcek"
+    },
+    {
+     "metin": "Yapım sürecini göster",
+     "ifade": "süreçlerini"
+    }
+   ]
+  },
+  {
+   "tip": "siradaki",
+   "ifade": "İkinci bölümümüzde",
+   "bitis": "Görüşmek üzere",
+   "taraf": "sag",
+   "once": 0.2,
+   "sonra": 0.5,
+   "kod2": "İB-1.2",
+   "baslik2": "Müşterini tanı",
+   "not": "Hedef kitleni netleştir"
+  }
+ ]
+}

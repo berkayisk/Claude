@@ -1,0 +1,911 @@
+{
+ "kod": "İB-1.1",
+ "baslik": "Hangi ürünle başlamalısın",
+ "seri": "İlk Basamak",
+ "video": "derin_1440.mp4",
+ "yuz": [
+  960,
+  480
+ ],
+ "parcalar": [
+  {
+   "bas": 0,
+   "kare": 8061,
+   "tl": 0
+  }
+ ],
+ "altyazi": [
+  {
+   "m": "Birinci modülün ilk bölümündeyiz",
+   "s": 0.48,
+   "e": 2.42
+  },
+  {
+   "m": "Bu bölümde ürününü nasıl anlatmalısın",
+   "s": 2.42,
+   "e": 5.22
+  },
+  {
+   "m": "nasıl tanıtmalısın, sosyal medyada ürününü nasıl",
+   "s": 5.22,
+   "e": 8.76
+  },
+  {
+   "m": "konumlandırmalısın, bunları konuşuyor olacağız",
+   "s": 8.76,
+   "e": 11.44
+  },
+  {
+   "m": "Elinde bir ürün de olsa 200 ürün de olsa",
+   "s": 11.44,
+   "e": 13.92
+  },
+  {
+   "m": "senin vitrinin için bir ürünü",
+   "s": 14.56,
+   "e": 16.76
+  },
+  {
+   "m": "ön plana çıkarman lazım",
+   "s": 16.76,
+   "e": 18.02
+  },
+  {
+   "m": "Yani, bir vitrin ürününün olması lazım",
+   "s": 18.02,
+   "e": 20.28
+  },
+  {
+   "m": "ki biz ilk etapta o ürünle kitlemizi toplayalım",
+   "s": 20.28,
+   "e": 24.0
+  },
+  {
+   "m": "Yani, şimdi özellikle, çok alakasız ürünlere",
+   "s": 24.4,
+   "e": 27.04
+  },
+  {
+   "m": "yoğunlaşmamak lazım tek bir hesapta",
+   "s": 27.4,
+   "e": 29.28
+  },
+  {
+   "m": "Yani, siz hem köpek mamasını",
+   "s": 29.7,
+   "e": 31.36
+  },
+  {
+   "m": "hem de duş başlığını aynı hesapta satmaya",
+   "s": 31.36,
+   "e": 33.62
+  },
+  {
+   "m": "çalıştığınızda burada biraz problem yaşarız",
+   "s": 33.62,
+   "e": 35.9
+  },
+  {
+   "m": "Çünkü temel olarak sosyal medyada yapacağımız",
+   "s": 35.9,
+   "e": 38.0
+  },
+  {
+   "m": "şey ürünün kendisini satmaktan ziyade ürünün",
+   "s": 38.0,
+   "e": 40.52
+  },
+  {
+   "m": "çözdüğü sorunu satmak, ihtiyacı satmakla ilgili",
+   "s": 40.52,
+   "e": 43.6
+  },
+  {
+   "m": "Dolayısıyla öyle karışık kuruş ürünlerin hepsini",
+   "s": 44.02,
+   "e": 46.36
+  },
+  {
+   "m": "bir hesapta satmaktan bir kere uzaklaşın",
+   "s": 46.36,
+   "e": 48.32
+  },
+  {
+   "m": "Ne satacaksak bir kategoride",
+   "s": 48.98,
+   "e": 51.04
+  },
+  {
+   "m": "belirleyelim ve oraya yoğunlaşalım",
+   "s": 51.04,
+   "e": 53.1
+  },
+  {
+   "m": "Ha, çok fazla ürün gamınız vardır",
+   "s": 53.1,
+   "e": 55.16
+  },
+  {
+   "m": "Bence o zaman farklı farklı hesaplardan",
+   "s": 55.16,
+   "e": 57.18
+  },
+  {
+   "m": "hepsiyle ilgili ayrı çalışmalar",
+   "s": 57.18,
+   "e": 58.78
+  },
+  {
+   "m": "yapmak bizim için en verimlisi olur",
+   "s": 58.78,
+   "e": 60.54
+  },
+  {
+   "m": "Öncelikle bir ürünü belirleyin",
+   "s": 60.9,
+   "e": 63.08
+  },
+  {
+   "m": "ve onu vitrin ürününüz yapın",
+   "s": 63.08,
+   "e": 64.72
+  },
+  {
+   "m": "Bu hesapta o ürünle ilgili paylaşımlarla",
+   "s": 65.099,
+   "e": 67.68
+  },
+  {
+   "m": "başlayıp adım adım ilerleyelim",
+   "s": 67.68,
+   "e": 69.38
+  },
+  {
+   "m": "Seçtiğiniz ürünün anlatılabilir olması ve karşı",
+   "s": 69.38,
+   "e": 72.58
+  },
+  {
+   "m": "tarafın ihtiyacını, sorununu nasıl giderdiğini",
+   "s": 72.58,
+   "e": 75.34
+  },
+  {
+   "m": "gösterebiliyor olmamız çok çok önemli",
+   "s": 75.34,
+   "e": 77.3
+  },
+  {
+   "m": "Bununla ilgili içerikler üretmeliyiz",
+   "s": 77.72,
+   "e": 79.74
+  },
+  {
+   "m": "İlk etapta hem ürününüz hem sizinle",
+   "s": 79.74,
+   "e": 82.48
+  },
+  {
+   "m": "ilgili bu ürünler çok çok önemli",
+   "s": 82.48,
+   "e": 84.64
+  },
+  {
+   "m": "Yani, hizmet de sunuyor olabilirsiniz",
+   "s": 84.64,
+   "e": 86.2
+  },
+  {
+   "m": "Sunduğunuz hizmette siz daha",
+   "s": 86.2,
+   "e": 87.48
+  },
+  {
+   "m": "ön planda olursunuz",
+   "s": 87.48,
+   "e": 88.4
+  },
+  {
+   "m": "Ürün de satıyor olabilirsiniz",
+   "s": 88.78,
+   "e": 90.24
+  },
+  {
+   "m": "Sadece ürün ön planda olmamalı bu durumda da",
+   "s": 90.24,
+   "e": 92.42
+  },
+  {
+   "m": "Yine siz kendinizi de ön plana koymalısınız",
+   "s": 92.78,
+   "e": 94.94
+  },
+  {
+   "m": "Çünkü",
+   "s": 94.94,
+   "e": 95.24
+  },
+  {
+   "m": "ilk videoda da söylemiştim",
+   "s": 96.08,
+   "e": 97.32
+  },
+  {
+   "m": "kişisel bir marka kuracağız",
+   "s": 97.7,
+   "e": 99.58
+  },
+  {
+   "m": "Çünkü sosyal medya kişisel markaların",
+   "s": 99.58,
+   "e": 102.46
+  },
+  {
+   "m": "yoğunlaştığı bir dönemde şu an",
+   "s": 102.46,
+   "e": 104.1
+  },
+  {
+   "m": "Biz de bu kervana katılıp ilerlemeliyiz",
+   "s": 104.1,
+   "e": 106.48
+  },
+  {
+   "m": "Vitrin ürünü olacak",
+   "s": 106.48,
+   "e": 107.74
+  },
+  {
+   "m": "Ürünün üç ölçütü var",
+   "s": 107.74,
+   "e": 108.96
+  },
+  {
+   "m": "Kendin kullanıp anlatabiliyor musun?",
+   "s": 108.96,
+   "e": 111.0
+  },
+  {
+   "m": "Ürünü öncesi sonrası tarzda",
+   "s": 111.0,
+   "e": 113.02
+  },
+  {
+   "m": "videolarla gösterebiliyor musun?",
+   "s": 113.02,
+   "e": 114.56
+  },
+  {
+   "m": "Ki öncesi sonrası olması şart değil",
+   "s": 114.92,
+   "e": 116.64
+  },
+  {
+   "m": "Yani, burada, yasal olarak problemler",
+   "s": 116.64,
+   "e": 118.76
+  },
+  {
+   "m": "yaşayabileceğiniz kategoriler var, biliyorum",
+   "s": 118.76,
+   "e": 120.88
+  },
+  {
+   "m": "Bunlar olduğunda öncesi sonrasından kaçının",
+   "s": 121.66,
+   "e": 123.62
+  },
+  {
+   "m": "Ama bunlar dışındaki ürünlerde öncesi",
+   "s": 124.44,
+   "e": 126.18
+  },
+  {
+   "m": "sonrası mutlaka işimize yarayacaktır",
+   "s": 126.18,
+   "e": 127.94
+  },
+  {
+   "m": "Ve üçüncüsü ise en önemlisi olabilir",
+   "s": 127.94,
+   "e": 130.52
+  },
+  {
+   "m": "Müşteri ürününüzü tekrar tekrar alabiliyor",
+   "s": 130.52,
+   "e": 132.9
+  },
+  {
+   "m": "mu ve sürekli olarak kullanabiliyor mu?",
+   "s": 132.9,
+   "e": 135.74
+  },
+  {
+   "m": "Böyle bir ürün tercih ettiğinizde emin",
+   "s": 135.74,
+   "e": 137.5
+  },
+  {
+   "m": "olun çok daha rahat ilerleyeceksiniz",
+   "s": 137.5,
+   "e": 139.48
+  },
+  {
+   "m": "Çünkü bazı müşteriler hem kendileri",
+   "s": 139.9,
+   "e": 141.9
+  },
+  {
+   "m": "sürekli satın alacak hem de sürekli",
+   "s": 141.9,
+   "e": 144.5
+  },
+  {
+   "m": "olarak başkalarına önermeye devam edecek",
+   "s": 144.5,
+   "e": 146.52
+  },
+  {
+   "m": "Yani, bir problemi anlık olarak çözmek yerine",
+   "s": 146.52,
+   "e": 149.14
+  },
+  {
+   "m": "sürekli olarak çözebildiğiniz bir ürününüz",
+   "s": 149.64,
+   "e": 151.58
+  },
+  {
+   "m": "varsa bu sizin için çok büyük bir avantajdır",
+   "s": 151.58,
+   "e": 154.62
+  },
+  {
+   "m": "Birkaç örnek vererek ilerleyelim",
+   "s": 154.62,
+   "e": 156.44
+  },
+  {
+   "m": "Bir butiğiniz var ve giyim üzerine",
+   "s": 156.44,
+   "e": 158.64
+  },
+  {
+   "m": "satışlar gerçekleştiriyorsunuz",
+   "s": 158.64,
+   "e": 160.44
+  },
+  {
+   "m": "Burada mutlaka dikkat etmemiz",
+   "s": 160.44,
+   "e": 161.86
+  },
+  {
+   "m": "gereken müşteri soruları",
+   "s": 161.86,
+   "e": 163.56
+  },
+  {
+   "m": "bedenle ilgili problemler",
+   "s": 164.18,
+   "e": 165.82
+  },
+  {
+   "m": "yaşadığınızda neler yaptığınız",
+   "s": 165.82,
+   "e": 167.64
+  },
+  {
+   "m": "iadelerle ilgili neler yaptığınız",
+   "s": 168.12,
+   "e": 170.16
+  },
+  {
+   "m": "Yani, müşteri neyi sorun ediyorsa",
+   "s": 170.16,
+   "e": 172.5
+  },
+  {
+   "m": "neyi problem olarak görüyorsa",
+   "s": 172.5,
+   "e": 173.96
+  },
+  {
+   "m": "bir kıyafet almakla ilgili",
+   "s": 173.96,
+   "e": 175.28
+  },
+  {
+   "m": "Yani, buradaki baştaki",
+   "s": 175.64,
+   "e": 176.48
+  },
+  {
+   "m": "ihtiyaç çok temeldir zaten",
+   "s": 176.48,
+   "e": 178.2
+  },
+  {
+   "m": "İnsanın giyinmekle ilgili tabii ki ihtiyacı var",
+   "s": 178.2,
+   "e": 180.44
+  },
+  {
+   "m": "Ama giyinmekle ilgili ihtiyacı",
+   "s": 180.88,
+   "e": 182.56
+  },
+  {
+   "m": "çözen birçok firma var zaten",
+   "s": 182.56,
+   "e": 184.38
+  },
+  {
+   "m": "Sizin burada",
+   "s": 184.86,
+   "e": 185.66
+  },
+  {
+   "m": "onlardan farklı neyi çözdüğünüzü",
+   "s": 186.3,
+   "e": 188.26
+  },
+  {
+   "m": "net gösteriyor olmanız lazım",
+   "s": 188.26,
+   "e": 189.88
+  },
+  {
+   "m": "Yani, bir baskıysa baskı ya da güneşte",
+   "s": 190.26,
+   "e": 193.28
+  },
+  {
+   "m": "renk değiştiren bir tişörtse",
+   "s": 193.28,
+   "e": 194.68
+  },
+  {
+   "m": "burada neyi çözdüğünüzle ilgili",
+   "s": 195.36,
+   "e": 197.18
+  },
+  {
+   "m": "Ya da termal bir tişört",
+   "s": 197.18,
+   "e": 198.74
+  },
+  {
+   "m": "termal bir kıyafetse nasıl",
+   "s": 198.74,
+   "e": 200.32
+  },
+  {
+   "m": "sıcak tuttuğuyla ilgili",
+   "s": 200.32,
+   "e": 201.46
+  },
+  {
+   "m": "Birçok farklı sorun ve birçok farklı çözüm var",
+   "s": 201.46,
+   "e": 204.02
+  },
+  {
+   "m": "Sizin kendi çözümünüzü net bir şekilde",
+   "s": 204.52,
+   "e": 206.74
+  },
+  {
+   "m": "belirleyip karşıya da net bir şekilde",
+   "s": 206.74,
+   "e": 208.66
+  },
+  {
+   "m": "aktarıyor olabilmeniz lazım",
+   "s": 208.66,
+   "e": 209.88
+  },
+  {
+   "m": "Ya da diyelim evde pasta yapıyorsunuz",
+   "s": 209.88,
+   "e": 212.1
+  },
+  {
+   "m": "Yaptığınız pastanın diğer pastalardan farkı ne?",
+   "s": 212.1,
+   "e": 214.54
+  },
+  {
+   "m": "Müşterinin nasıl bir sorununu çözüyorsunuz?",
+   "s": 214.92,
+   "e": 217.44
+  },
+  {
+   "m": "Mesela müşteriniz Örümcek Adam'lı",
+   "s": 217.44,
+   "e": 219.52
+  },
+  {
+   "m": "bir pasta istiyor ama içerisinde de muz",
+   "s": 219.52,
+   "e": 222.8
+  },
+  {
+   "m": "çilek ve ananas istiyor",
+   "s": 222.8,
+   "e": 224.32
+  },
+  {
+   "m": "Sizin bunları, yapıp yapamadığınızla",
+   "s": 224.8,
+   "e": 227.3
+  },
+  {
+   "m": "ilgili soruları cevaplamanız lazım",
+   "s": 227.3,
+   "e": 229.14
+  },
+  {
+   "m": "Ve yaparken Örümcek Adam'ı nasıl inşa ettiğiniz",
+   "s": 229.6,
+   "e": 232.62
+  },
+  {
+   "m": "nasıl belirlediğiniz, bunların tamamının",
+   "s": 232.62,
+   "e": 234.7
+  },
+  {
+   "m": "süreçlerini karşı tarafa",
+   "s": 234.7,
+   "e": 235.92
+  },
+  {
+   "m": "aktarıyor olmanız lazım",
+   "s": 235.92,
+   "e": 237.06
+  },
+  {
+   "m": "Evet, ürün konusunu hallettiğimizi düşünüyorum",
+   "s": 237.06,
+   "e": 239.14
+  },
+  {
+   "m": "Bununla ilgili sorularınız olursa",
+   "s": 239.52,
+   "e": 241.2
+  },
+  {
+   "m": "web sitemizden bize mutlaka ulaştırın",
+   "s": 241.2,
+   "e": 243.14
+  },
+  {
+   "m": "Sorularınızı fırsat buldukça cevaplayıp",
+   "s": 243.56,
+   "e": 246.06
+  },
+  {
+   "m": "sizlere yanıtlarını ileteceğiz",
+   "s": 246.06,
+   "e": 247.78
+  },
+  {
+   "m": "İkinci bölümümüzde kime",
+   "s": 248.22,
+   "e": 250.02
+  },
+  {
+   "m": "sattığımızla ilgili konuşacağız",
+   "s": 250.02,
+   "e": 251.86
+  },
+  {
+   "m": "Yani, hedef kitlemizi netleştireceğiz",
+   "s": 251.86,
+   "e": 254.24
+  },
+  {
+   "m": "Evet, ürünümüz tamam",
+   "s": 254.24,
+   "e": 255.32
+  },
+  {
+   "m": "ama bizim hedef kitlemiz kim?",
+   "s": 255.32,
+   "e": 257.019
+  },
+  {
+   "m": "Biz çocuklara mı, annelere mi, babalara mı yoksa",
+   "s": 257.019,
+   "e": 259.579
+  },
+  {
+   "m": "genel bir kitleye mi hitap ediyoruz?",
+   "s": 260.54,
+   "e": 261.959
+  },
+  {
+   "m": "Bunu net belirlememiz lazım",
+   "s": 261.959,
+   "e": 263.32
+  },
+  {
+   "m": "ki çalışmalarımızı bunlara göre yapalım",
+   "s": 263.32,
+   "e": 265.6
+  },
+  {
+   "m": "Hemen ikinci videoya geçmeni tavsiye ediyorum",
+   "s": 266.0,
+   "e": 267.92
+  },
+  {
+   "m": "Görüşmek üzere",
+   "s": 267.92,
+   "e": 268.5
+  }
+ ],
+ "olaylar": [
+  {
+   "tip": "altbant",
+   "ad": "Berkay Işık",
+   "unvan": "Etkileşim Sihirbazı",
+   "s": 0.48,
+   "son": 2.9
+  },
+  {
+   "tip": "liste",
+   "taraf": "sag",
+   "baslik": "Bu derste",
+   "ogeler": [
+    {
+     "metin": "Ürününü nasıl anlatmalısın",
+     "s": 4.24
+    },
+    {
+     "metin": "Nasıl tanıtmalısın",
+     "s": 5.4
+    },
+    {
+     "metin": "Nasıl konumlandırmalısın",
+     "s": 8.66
+    }
+   ],
+   "s": 4.22,
+   "son": 11.22
+  },
+  {
+   "tip": "rakam",
+   "taraf": "sol",
+   "baslik": "Vitrin ürünü",
+   "ogeler": [
+    {
+     "metin": "1",
+     "alt": "ürün öne çıkar",
+     "s": 16.24
+    }
+   ],
+   "s": 11.94,
+   "son": 24.6
+  },
+  {
+   "tip": "liste",
+   "taraf": "sag",
+   "baslik": "Ne satıyoruz?",
+   "alt": "Sosyal medyada",
+   "ogeler": [
+    {
+     "metin": "Ürünün kendisini değil",
+     "s": 38.16
+    },
+    {
+     "metin": "Çözdüğü sorunu",
+     "s": 40.42
+    },
+    {
+     "metin": "Karşıladığı ihtiyacı",
+     "s": 42.12
+    }
+   ],
+   "s": 37.86,
+   "son": 44.4
+  },
+  {
+   "tip": "liste",
+   "taraf": "sol",
+   "baslik": "Tek hesap, tek kategori",
+   "tikli": true,
+   "ogeler": [
+    {
+     "metin": "Bir kategori belirle",
+     "s": 50.0
+    },
+    {
+     "metin": "Oraya yoğunlaş",
+     "s": 52.0
+    },
+    {
+     "metin": "Çok ürün varsa ayrı hesaplar",
+     "s": 55.82
+    }
+   ],
+   "s": 48.83,
+   "son": 61.14
+  },
+  {
+   "tip": "liste",
+   "taraf": "sag",
+   "baslik": "Sen de ön plandasın",
+   "ogeler": [
+    {
+     "metin": "Hizmette en önde sen varsın",
+     "s": 86.1
+    },
+    {
+     "metin": "Üründe de ürün + sen",
+     "s": 93.3
+    },
+    {
+     "metin": "Kişisel marka kuruyoruz",
+     "s": 97.6
+    }
+   ],
+   "s": 84.69,
+   "son": 106.94
+  },
+  {
+   "tip": "akis",
+   "taraf": "sol",
+   "baslik": "Vitrin ürününün 3 ölçütü",
+   "ogeler": [
+    {
+     "metin": "Kendin kullan, anlat",
+     "alt": "deneyimini anlatabiliyor musun?",
+     "s": 108.86
+    },
+    {
+     "metin": "Öncesi / sonrası",
+     "alt": "yasal riskli kategoride kaçın",
+     "s": 111.36
+    },
+    {
+     "metin": "Tekrar alınır",
+     "alt": "sürekli kullanım, tavsiye",
+     "s": 131.44
+    }
+   ],
+   "s": 107.59,
+   "son": 140.28
+  },
+  {
+   "tip": "liste",
+   "taraf": "sag",
+   "baslik": "Örnek: butik",
+   "alt": "Neyi çözüyorsun?",
+   "ogeler": [
+    {
+     "metin": "Beden soruları",
+     "s": 164.08
+    },
+    {
+     "metin": "İade süreci",
+     "s": 168.02
+    },
+    {
+     "metin": "Farkın: güneşte renk değiştiren tişört",
+     "s": 192.46
+    },
+    {
+     "metin": "Termal kıyafet: nasıl sıcak tutuyor",
+     "s": 197.7
+    }
+   ],
+   "s": 156.29,
+   "son": 202.02
+  },
+  {
+   "tip": "liste",
+   "taraf": "sol",
+   "baslik": "Örnek: evde pasta",
+   "alt": "Neyi çözüyorsun?",
+   "ogeler": [
+    {
+     "metin": "Diğer pastalardan farkın ne?",
+     "s": 213.0
+    },
+    {
+     "metin": "Özel istek: Örümcek Adam + meyveler",
+     "s": 218.4
+    },
+    {
+     "metin": "Yapım sürecini göster",
+     "s": 234.6
+    }
+   ],
+   "s": 210.39,
+   "son": 237.6
+  },
+  {
+   "tip": "siradaki",
+   "taraf": "sag",
+   "kod2": "İB-1.2",
+   "baslik2": "Müşterini tanı",
+   "not": "Hedef kitleni netleştir",
+   "s": 248.02,
+   "son": 268.7
+  }
+ ],
+ "temel": [
+  {
+   "t": 0.0,
+   "mod": "genis"
+  },
+  {
+   "t": 69.33,
+   "mod": "yakin"
+  },
+  {
+   "t": 154.57,
+   "mod": "genis"
+  },
+  {
+   "t": 237.01,
+   "mod": "yakin"
+  },
+  {
+   "t": 248.17,
+   "mod": "genis"
+  }
+ ],
+ "kamera": [
+  {
+   "s": 3.87,
+   "e": 11.22,
+   "mod": "kisi_sol"
+  },
+  {
+   "s": 11.59,
+   "e": 24.6,
+   "mod": "kisi_sag"
+  },
+  {
+   "s": 37.51,
+   "e": 44.4,
+   "mod": "kisi_sol"
+  },
+  {
+   "s": 48.48,
+   "e": 61.14,
+   "mod": "kisi_sag"
+  },
+  {
+   "s": 84.34,
+   "e": 106.94,
+   "mod": "kisi_sol"
+  },
+  {
+   "s": 107.24,
+   "e": 140.28,
+   "mod": "kisi_sag"
+  },
+  {
+   "s": 155.94,
+   "e": 202.02,
+   "mod": "kisi_sol"
+  },
+  {
+   "s": 210.04,
+   "e": 237.6,
+   "mod": "kisi_sag"
+  },
+  {
+   "s": 247.67,
+   "e": 268.7,
+   "mod": "kisi_sol"
+  }
+ ],
+ "toplamKare": 8061,
+ "muzik": null,
+ "muzikSes": 0.05
+}
