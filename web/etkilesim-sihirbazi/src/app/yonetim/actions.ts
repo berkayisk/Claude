@@ -185,3 +185,9 @@ export async function siparisTekrar(f: FormData) {
   if (data?.raw) await siparisIsle(data.raw as Record<string, unknown>, { testiDeIsle: true });
   yenile("/yonetim/siparisler", "/yonetim/uyeler");
 }
+
+export async function gunlukGuncelle(f: FormData) {
+  const { sb } = await yoneticiGerekli();
+  await sb.from("daily_tasks").update({ status: s(f, "status"), admin_note: s(f, "admin_note") || null }).eq("id", s(f, "id"));
+  yenile("/yonetim/gunluk", "/lig");
+}

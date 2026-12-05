@@ -16,6 +16,11 @@ export type Urun = {
   shopier_id?: string | null;
   level: number | null;
   has_league: boolean;
+  daily_start_day?: number;
+  daily_days?: number;
+  daily_content_points?: number;
+  daily_story_points?: number;
+  streak_points?: number;
   bonus_cap: number;
   half_points_when_late: boolean;
   is_published: boolean;
@@ -99,6 +104,7 @@ export type LigSatiri = {
   zorunlu_zamaninda: number;
   son_teslim: string | null;
   hediye: boolean;
+  gunluk_puani: number;
 };
 
 export type OdulDurumu = {
@@ -110,3 +116,18 @@ export type OdulDurumu = {
   zorunlu_toplam: number;
   hak: boolean;
 };
+
+export type GunlukGorev = {
+  id: string;
+  product_id: string;
+  day: string;
+  day_no: number;
+  kind: "icerik" | "story";
+  link: string | null;
+  file_path: string | null;
+  status: "onaylandi" | "reddedildi";
+  points: number;
+  admin_note: string | null;
+};
+
+export type GunlukOzet = { gorev_puani: number; seri_sayisi: number; seri_puani: number; tam_gun: number; toplam: number };

@@ -298,6 +298,108 @@ create table if not exists public.bonuses (
   created_at timestamptz not null default now()
 );
 
+-- ───────────── Günlük görevler: her gün 1 içerik (+3) ve 3 story (+1); 7 gün tam seri +5 ─────────────
+-- Üyenin kendi saatine göre: daily_start_day. günde açılır, daily_days gün sürer (varsayılan 8.–28. gün).
+-- Teslim sadece o günün tarihine yazılır (geriye dönük giriş yok); puan teslimde kendiliğinden gelir.
+alter table public.products add column if not exists daily_start_day integer not null default 8;
+alter table public.products add column if not exists daily_days integer not null default 21;
+alter table public.products add column if not exists daily_content_points integer not null default 3;
+alter table public.products add column if not exists daily_story_points integer not null default 1;
+alter table public.products add column if not exists streak_points integer not null default 5;
+
+create table if not exists public.daily_tasks (
+  id uuid primary key default gen_random_uuid(),
+  user_id uuid not null references public.profiles(id) on delete cascade,
+  product_id uuid not null references public.products(id) on delete cascade,
+  day date not null,
+  day_no integer not null,
+  kind text not null check (kind in ('icerik', 'story')),
+  link text,
+  file_path text,
+  note text,
+  status text not null default 'onaylandi' check (status in ('onaylandi', 'reddedildi')),
+  points integer not null default 0,
+  admin_note text,
+  created_at timestamptz not null default now(),
+  updated_at timestamptz not null default now(),
+  unique (user_id, product_id, day, kind)
+);
+
+create or replace function public.score_daily() returns trigger
+language plpgsql security definer set search_path = public as $$
+declare
+  p public.products;
+  v_bas timestamptz;
+  v_tam integer;
+begin
+  select * into p from public.products where id = new.product_id;
+  v_tam := case when new.kind = 'icerik' then p.daily_content_points else p.daily_story_points end;
+  if tg_op = 'INSERT' then
+    select e.started_at into v_bas from public.enrollments e where e.user_id = new.user_id and e.product_id = new.product_id;
+    if not found then raise exception 'Bu eğitime kayıtlı değilsiniz'; end if;
+    if not p.has_league then raise exception 'Bu eğitimde günlük görev yok'; end if;
+    if coalesce(new.link, '') = '' and coalesce(new.file_path, '') = '' then
+      raise exception 'Kanıt olarak link ya da ekran görüntüsü ekleyin';
+    end if;
+    new.day := (now() at time zone 'Europe/Istanbul')::date;
+    new.day_no := new.day - (v_bas at time zone 'Europe/Istanbul')::date + 1;
+    if new.day_no < p.daily_start_day then
+      raise exception 'Günlük görevler %. gününde açılır', p.daily_start_day;
+    end if;
+    if new.day_no >= p.daily_start_day + p.daily_days then
+      raise exception 'Günlük görev süresi bitti';
+    end if;
+    new.status := 'onaylandi';
+    new.admin_note := null;
+    new.points := v_tam;
+    new.created_at := now();
+  elsif tg_op = 'UPDATE' then
+    if not public.is_admin() and auth.uid() is not null then
+      raise exception 'Günlük görevleri sadece yönetici değiştirebilir';
+    end if;
+    if new.status = 'reddedildi' then new.points := 0;
+    elsif old.status = 'reddedildi' then new.points := v_tam;
+    end if;
+  end if;
+  new.updated_at := now();
+  return new;
+end $$;
+
+drop trigger if exists daily_tasks_score on public.daily_tasks;
+create trigger daily_tasks_score before insert or update on public.daily_tasks
+  for each row execute function public.score_daily();
+
+-- Günlük özet: görev puanı + seri puanı. Seri = üyenin kendi haftasında (8–14, 15–21, 22–28. gün) 7 günün hepsinde içerik + story.
+create or replace function public._gunluk(p_user uuid, p_product uuid)
+returns table (gorev_puani integer, seri_sayisi integer, seri_puani integer, tam_gun integer, toplam integer)
+language sql stable security definer set search_path = public as $$
+  with p as (select daily_start_day as s, streak_points as sp from public.products where id = p_product),
+  g as (
+    select d.day_no,
+           bool_or(d.kind = 'icerik' and d.status = 'onaylandi') as ic,
+           bool_or(d.kind = 'story' and d.status = 'onaylandi') as st,
+           sum(d.points)::integer as pt
+    from public.daily_tasks d where d.user_id = p_user and d.product_id = p_product
+    group by d.day_no
+  ),
+  hafta as (
+    select (g.day_no - p.s) / 7 as w from g, p where g.ic and g.st and g.day_no >= p.s
+    group by 1 having count(*) = 7
+  )
+  select coalesce((select sum(pt) from g), 0)::integer,
+         (select count(*) from hafta)::integer,
+         ((select count(*) from hafta) * (select sp from p))::integer,
+         (select count(*) from g where ic and st)::integer,
+         (coalesce((select sum(pt) from g), 0) + (select count(*) from hafta) * (select sp from p))::integer;
+$$;
+revoke all on function public._gunluk(uuid, uuid) from public, anon, authenticated;
+
+create or replace function public.gunluk_ozet(p_user uuid, p_product uuid)
+returns table (gorev_puani integer, seri_sayisi integer, seri_puani integer, tam_gun integer, toplam integer)
+language sql stable security definer set search_path = public as $$
+  select * from public._gunluk(p_user, p_product) where p_user = auth.uid() or public.is_admin();
+$$;
+
 -- ───────────── Hizmet talepleri (sosyal medya yönetimi formu) ─────────────
 create table if not exists public.leads (
   id uuid primary key default gen_random_uuid(),
@@ -342,12 +444,13 @@ language sql stable security definer set search_path = public as $$
     from public.bonuses b join public.cohorts c on c.id = b.cohort_id, e
     where b.user_id = p_user and c.product_id = p_product and b.created_at <= e.son
   ),
+  gunluk as (select g.toplam as puan from public._gunluk(p_user, p_product) g),
   zt as (select count(*)::integer as n from public.assignments where product_id = p_product and required)
   select e.bas, e.son,
-         odev.puan + izleme.puan + least(bonus.puan, e.bonus_cap),
+         odev.puan + izleme.puan + gunluk.puan + least(bonus.puan, e.bonus_cap),
          e.reward_points, odev.zorunlu, zt.n,
-         odev.zorunlu >= zt.n and odev.puan + izleme.puan + least(bonus.puan, e.bonus_cap) >= e.reward_points
-  from e, odev, izleme, bonus, zt;
+         odev.zorunlu >= zt.n and odev.puan + izleme.puan + gunluk.puan + least(bonus.puan, e.bonus_cap) >= e.reward_points
+  from e, odev, izleme, bonus, gunluk, zt;
 $$;
 revoke all on function public._odul(uuid, uuid) from public, anon, authenticated;
 
@@ -373,7 +476,8 @@ returns table (
   zorunlu_tamam boolean,
   zorunlu_zamaninda integer,
   son_teslim timestamptz,
-  hediye boolean
+  hediye boolean,
+  gunluk_puani integer
 )
 language sql stable security definer set search_path = public as $$
   with c as (
@@ -410,6 +514,9 @@ language sql stable security definer set search_path = public as $$
   ),
   bonus as (
     select b.user_id, sum(b.points)::integer as puan from public.bonuses b join c on b.cohort_id = c.id group by b.user_id
+  ),
+  gunluk as (
+    select u.user_id, (select g.toplam from public._gunluk(u.user_id, (select product_id from c)) g) as puan from uyeler u
   )
   select
     u.user_id,
@@ -421,15 +528,17 @@ language sql stable security definer set search_path = public as $$
     coalesce(o.puan, 0),
     coalesce(i.puan, 0),
     least(coalesce(b.puan, 0), (select bonus_cap from c)),
-    coalesce(o.puan, 0) + coalesce(i.puan, 0) + least(coalesce(b.puan, 0), (select bonus_cap from c)),
+    coalesce(o.puan, 0) + coalesce(i.puan, 0) + coalesce(g.puan, 0) + least(coalesce(b.puan, 0), (select bonus_cap from c)),
     case when (select count(*) from dersler) = 0 then 0
          else round(100.0 * coalesce(i.adet, 0) / (select count(*) from dersler))::integer end,
     coalesce(o.adet, 0),
     coalesce(o.zorunlu_adet, 0) >= (select count(*) from zorunlu),
     coalesce(o.zorunlu_zamaninda, 0),
     o.son,
-    coalesce((select od.hak from public._odul(u.user_id, (select product_id from c)) od), false)
+    coalesce((select od.hak from public._odul(u.user_id, (select product_id from c)) od), false),
+    coalesce(g.puan, 0)
   from uyeler u
+  left join gunluk g on g.user_id = u.user_id
   left join odev o on o.user_id = u.user_id
   left join izleme i on i.user_id = u.user_id
   left join bonus b on b.user_id = u.user_id
@@ -505,6 +614,16 @@ create policy submissions_delete_rejected on public.submissions for delete using
 drop policy if exists submissions_admin on public.submissions;
 create policy submissions_admin on public.submissions for update using (public.is_admin()) with check (public.is_admin());
 
+alter table public.daily_tasks enable row level security;
+drop policy if exists daily_read on public.daily_tasks;
+create policy daily_read on public.daily_tasks for select using (user_id = auth.uid() or public.is_admin());
+drop policy if exists daily_insert on public.daily_tasks;
+create policy daily_insert on public.daily_tasks for insert with check (user_id = auth.uid());
+drop policy if exists daily_delete_rejected on public.daily_tasks;
+create policy daily_delete_rejected on public.daily_tasks for delete using ((user_id = auth.uid() and status = 'reddedildi') or public.is_admin());
+drop policy if exists daily_admin on public.daily_tasks;
+create policy daily_admin on public.daily_tasks for update using (public.is_admin()) with check (public.is_admin());
+
 drop policy if exists bonuses_read on public.bonuses;
 create policy bonuses_read on public.bonuses for select using (user_id = auth.uid() or public.is_admin());
 drop policy if exists bonuses_admin on public.bonuses;
@@ -518,6 +637,8 @@ create policy leads_admin on public.leads for all using (public.is_admin()) with
 
 grant execute on function public.leaderboard(uuid) to anon, authenticated;
 grant execute on function public.track_progress(uuid, integer, integer, integer) to authenticated;
+grant execute on function public.gunluk_ozet(uuid, uuid) to authenticated;
+grant execute on function public.odul_durumu(uuid, uuid) to authenticated;
 
 -- ───────────── Dosya depolama ─────────────
 insert into storage.buckets (id, name, public) values ('videolar', 'videolar', false) on conflict (id) do nothing;

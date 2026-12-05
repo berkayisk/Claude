@@ -84,6 +84,7 @@ function OdulKutusu({ o }: { o: OdulDurumu }) {
       </div>
       <div className="mt-3"><Cubuk yuzde={Math.min(100, (100 * o.puan) / o.hedef)} etiket={`${o.puan} / ${o.hedef} puan`} /></div>
       <p className="mt-2 text-xs text-soluk">Zorunlu ödevler {o.zorunlu_adet} / {o.zorunlu_toplam} · 30 gün içinde ikisini de tamamlarsan atölyelerden seçtiğin bir eğitim hediye.</p>
+      <Link href="/panel/gunluk" className="mt-3 inline-block text-sm font-semibold underline">Bugünün görevleri</Link>
     </div>
   );
 }

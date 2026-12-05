@@ -43,18 +43,19 @@ export default async function Lig({ searchParams }: { searchParams: Promise<{ do
                 <p className="text-sm text-soluk">{tablo.length} katılımcı · hediye sıralamaya değil 30 günde 180 puana bağlı</p>
               </div>
               <div className="overflow-x-auto">
-                <table className="tablo min-w-[640px]">
+                <table className="tablo min-w-[720px]">
                   <thead>
-                    <tr><th className="w-14">Sıra</th><th>Katılımcı</th><th className="text-right">Ödev</th><th className="text-right">İzleme</th><th className="text-right">Bonus</th><th className="text-right">Toplam</th><th>Zorunlular</th><th>Hediye</th></tr>
+                    <tr><th className="w-14">Sıra</th><th>Katılımcı</th><th className="text-right">Ödev</th><th className="text-right">İzleme</th><th className="text-right">Günlük</th><th className="text-right">Bonus</th><th className="text-right">Toplam</th><th>Zorunlular</th><th>Hediye</th></tr>
                   </thead>
                   <tbody>
-                    {tablo.length === 0 && <tr><td colSpan={8} className="py-10 text-center text-soluk">Henüz puan yok.</td></tr>}
+                    {tablo.length === 0 && <tr><td colSpan={9} className="py-10 text-center text-soluk">Henüz puan yok.</td></tr>}
                     {tablo.map((s, i) => (
                       <tr key={s.user_id} className={s.user_id === kullanici?.id ? "bg-sari-acik" : ""}>
                         <td className={`baslik text-2xl ${i === 0 ? "text-murekkep" : "text-soluk"}`}>{i + 1}</td>
                         <td className="font-medium">{s.display_name}{s.user_id === kullanici?.id && <span className="ml-2 text-xs text-soluk">(sen)</span>}<div className="text-xs font-normal text-soluk">Derslerin %{s.izleme_yuzde}&apos;i izlendi</div></td>
                         <td className="text-right tabular-nums">{s.odev_puani}</td>
                         <td className="text-right tabular-nums">{s.izleme_puani}</td>
+                        <td className="text-right tabular-nums">{s.gunluk_puani}</td>
                         <td className="text-right tabular-nums">{s.bonus_puani}</td>
                         <td className="baslik text-right text-2xl">{s.toplam}</td>
                         <td>{s.zorunlu_tamam ? <span className="rozet bg-yesil/10 text-yesil">Tamam</span> : <span className="rozet bg-cizgi text-soluk">Eksik</span>}</td>
