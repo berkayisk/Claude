@@ -24,6 +24,7 @@ type Oge = { metin: string; alt?: string; s?: number };
 type Olay = { tip: string; s: number; son: number; taraf?: "sag" | "sol"; baslik?: string; alt?: string; ogeler?: Oge[]; [k: string]: any };
 export type DersVeri = {
   kod: string; baslik: string; seri: string; video: string; yuz: [number, number];
+  etiket?: string; // ders dışı videolar: kod/seri yerine tek etiket (örn. "Yüz Yüze E-Ticaret Etkinliği")
   parcalar: { bas: number; kare: number; tl: number }[];
   altyazi: { m: string; s: number; e: number }[];
   olaylar: Olay[];
@@ -227,7 +228,7 @@ const AltBant: React.FC<{ o: Olay; f: number; v: DersVeri }> = ({ o, f, v }) => 
           <div style={{ fontFamily: INTER, fontWeight: 600, fontSize: 24, color: "#fff", opacity: 0.88, textShadow: "0 1px 8px rgba(0,0,0,0.6)" }}>{o.unvan}</div>
           <div style={{ display: "inline-block", marginTop: 12, background: "rgba(12,14,20,0.78)", borderRadius: 8, padding: "6px 12px",
             fontFamily: INTER, fontWeight: 800, fontSize: 16, letterSpacing: 2.5, color: SARI, textTransform: "uppercase" }}>
-            {v.seri} · {v.kod} · {v.baslik}
+            {v.etiket ?? `${v.seri} · ${v.kod} · ${v.baslik}`}
           </div>
         </div>
       </div>
@@ -327,6 +328,25 @@ const Altyazi: React.FC<{ v: DersVeri; f: number }> = ({ v, f }) => {
   );
 };
 
+// ---------------- B-roll kutusu ----------------
+const BrollKutu: React.FC<{ o: Olay; f: number; g: number }> = ({ o, f, g }) => {
+  const sp = spring({ frame: f - o.s * FPS, fps: FPS, config: { damping: 20, mass: 0.7 } });
+  const dikey = o.dikey !== false;
+  const kh = dikey ? 900 : 640, kw = dikey ? Math.round(900 * 9 / 16) : Math.round(640 * 16 / 9);
+  const sc = (0.9 + 0.1 * sp) * (1 + (f - o.s * FPS) * 0.0004);
+  return (
+    <>
+      <AbsoluteFill style={{ background: `rgba(8,10,14,${0.45 * g})` }} />
+      <div style={{ position: "absolute", left: (W - kw) / 2, top: (H - kh) / 2 - 20, width: kw, height: kh, borderRadius: 26, overflow: "hidden",
+        opacity: g, transform: `scale(${sc})`, boxShadow: "0 30px 80px rgba(0,0,0,0.6)", border: "3px solid rgba(255,255,255,0.14)" }}>
+        <Sequence from={Math.round(o.s * FPS) - 15} durationInFrames={Math.round((o.son - o.s) * FPS) + 30} layout="none">
+          <OffthreadVideo src={staticFile(o.video)} startFrom={Math.round((o.bas ?? 0) * FPS)} muted style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+        </Sequence>
+      </div>
+    </>
+  );
+};
+
 // ---------------- ana bileşen ----------------
 export const Ders: React.FC<{ v: DersVeri; harita?: HaritaVeri }> = ({ v, harita }) => {
   const f = useCurrentFrame();
@@ -348,12 +368,15 @@ export const Ders: React.FC<{ v: DersVeri; harita?: HaritaVeri }> = ({ v, harita
   // panel (tam ekran) etkinliği
   const panel = v.olaylar.find((o) => o.tip === "panel" && t >= o.s - 0.5 && t < o.son + 0.5);
   const pg = panel ? Math.min(interpolate(f, [panel.s * FPS, panel.s * FPS + 12], [0, 1], clamp), interpolate(f, [panel.son * FPS - 10, panel.son * FPS], [1, 0], clamp)) : 0;
+  // B-roll: kutu içinde, bulanık konuşma görüntüsünün önünde
+  const broll = v.olaylar.find((o) => o.tip === "broll" && t >= o.s - 0.5 && t < o.son + 0.5);
+  const bg = broll ? Math.min(interpolate(f, [broll.s * FPS, broll.s * FPS + 12], [0, 1], { ...clamp, easing: yumusak }), interpolate(f, [broll.son * FPS - 10, broll.son * FPS], [1, 0], { ...clamp, easing: yumusak })) : 0;
 
   // giriş / çıkış (sakin)
   const son = v.toplamKare;
   const ac = interpolate(f, [0, 20], [0, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
   const kapa = interpolate(f, [son - 26, son - 1], [1, 0], { ...clamp, easing: Easing.in(Easing.cubic) });
-  const genelBlur = (1 - ac) * 10 + pg * 18;
+  const genelBlur = (1 - ac) * 10 + pg * 18 + bg * 22;
 
   return (
     <AbsoluteFill style={{ background: "#000" }}>
@@ -371,10 +394,11 @@ export const Ders: React.FC<{ v: DersVeri; harita?: HaritaVeri }> = ({ v, harita
         <AbsoluteFill style={{ background: "radial-gradient(ellipse 75% 70% at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.42) 100%)" }} />
         {/* panel karartma */}
         {pg > 0 && <AbsoluteFill style={{ background: `rgba(8,10,14,${0.72 * pg})` }} />}
+        {bg > 0 && broll && <BrollKutu o={broll} f={f} g={bg} />}
 
         {v.olaylar.map((o, n) => {
           if (t < o.s - 0.5 || t > o.son + 0.5) return null;
-          const props = { o, f, kod: v.kod };
+          const props = { o, f, kod: v.etiket ?? v.kod };
           if (o.tip === "liste") return <Liste key={n} {...props} />;
           if (o.tip === "merdiven") return <Merdiven key={n} {...props} />;
           if (o.tip === "rakam") return <Rakam key={n} {...props} />;
@@ -396,7 +420,7 @@ export const Ders: React.FC<{ v: DersVeri; harita?: HaritaVeri }> = ({ v, harita
       <Sequence from={Math.max(0, son - 46)} durationInFrames={46}><Audio src={staticFile("sfx/cikis.wav")} volume={0.12} /></Sequence>
       {v.olaylar.map((o, n) => {
         const kare = Math.round((o.tip === "altbant" ? o.s + 0.6 : o.s + 0.25) * FPS);
-        const ses = o.tip === "panel" ? "sfx/panel.wav" : "sfx/kart.wav";
+        const ses = o.tip === "panel" || o.tip === "broll" ? "sfx/panel.wav" : "sfx/kart.wav";
         return (
           <React.Fragment key={n}>
             <Sequence from={Math.max(0, kare)} durationInFrames={30}><Audio src={staticFile(ses)} volume={o.tip === "panel" ? 0.16 : 0.13} /></Sequence>

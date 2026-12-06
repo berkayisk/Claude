@@ -189,7 +189,7 @@ for o in olaylar:
     if o.get("taraf") in ("sag", "sol"):
         kamera.append({"s": round(o["s"] - 0.35, 3), "e": o["son"], "mod": "kisi_sol" if o["taraf"] == "sag" else "kisi_sag"})
 veri = {
-    "kod": AYAR["kod"], "baslik": AYAR["baslik"], "seri": AYAR["seri"],
+    "kod": AYAR["kod"], "baslik": AYAR["baslik"], "seri": AYAR["seri"], "etiket": AYAR.get("etiket"),
     "video": AYAR.get("video", "derin_1440.mp4"), "yuz": AYAR.get("yuz", [940, 480]),
     "parcalar": parcalar, "altyazi": altyazi, "olaylar": olaylar,
     "temel": temel, "kamera": kamera, "toplamKare": TOPLAM,

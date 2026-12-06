@@ -1,0 +1,309 @@
+{
+ "kod": "Etkinlik",
+ "baslik": "Kayıt öncesi",
+ "seri": "Yüz Yüze E-Ticaret Etkinliği",
+ "etiket": "Yüz Yüze E-Ticaret Etkinliği",
+ "video": "derin_1440.mp4",
+ "yuz": [
+  930,
+  420
+ ],
+ "parcalar": [
+  {
+   "bas": 0,
+   "kare": 1829,
+   "tl": 0
+  }
+ ],
+ "altyazi": [
+  {
+   "m": "Merhabalar, ben Berkay Işık",
+   "s": 0.12,
+   "e": 1.74
+  },
+  {
+   "m": "Etkinliğimize başvurmuşsunuz ancak kaydınızı",
+   "s": 2.2,
+   "e": 4.24
+  },
+  {
+   "m": "tamamlamadan önce birkaç",
+   "s": 4.24,
+   "e": 5.52
+  },
+  {
+   "m": "şeye değinmek istiyorum",
+   "s": 5.52,
+   "e": 6.52
+  },
+  {
+   "m": "Biz bu etkinliği yalnızca e-ticaret",
+   "s": 6.52,
+   "e": 8.64
+  },
+  {
+   "m": "hakkında bilgi vermek için düzenlemiyoruz",
+   "s": 8.64,
+   "e": 10.68
+  },
+  {
+   "m": "Gerçekten kendi işini kurmak isteyen",
+   "s": 10.68,
+   "e": 12.62
+  },
+  {
+   "m": "uzun zamandır başlangıç yapmak",
+   "s": 12.62,
+   "e": 14.46
+  },
+  {
+   "m": "isteyen ama henüz doğru iş modeliyle",
+   "s": 14.46,
+   "e": 16.96
+  },
+  {
+   "m": "tanışamamış kişilerle buluşuyoruz",
+   "s": 16.96,
+   "e": 19.34
+  },
+  {
+   "m": "Etkinliğimizde sıfırdan, şirketiniz olmadan",
+   "s": 19.34,
+   "e": 21.92
+  },
+  {
+   "m": "ürününüz olmadan nasıl e-ticarete",
+   "s": 21.92,
+   "e": 23.66
+  },
+  {
+   "m": "başlayabileceğinizi konuşuyoruz",
+   "s": 23.66,
+   "e": 25.16
+  },
+  {
+   "m": "Nasıl bir altyapıya sahip olacaksınız",
+   "s": 25.66,
+   "e": 27.36
+  },
+  {
+   "m": "nasıl desteklerle ilerleyeceksiniz",
+   "s": 27.78,
+   "e": 29.42
+  },
+  {
+   "m": "adım adım nasıl bir yol haritasını",
+   "s": 29.96,
+   "e": 31.54
+  },
+  {
+   "m": "takip edeceksiniz",
+   "s": 31.54,
+   "e": 32.439
+  },
+  {
+   "m": "bunları konuşuyor olacağız",
+   "s": 32.82,
+   "e": 33.88
+  },
+  {
+   "m": "Bir sermayeye ihtiyacınız olup olmadığı",
+   "s": 34.44,
+   "e": 36.58
+  },
+  {
+   "m": "başlangıç maliyetlerinin neler olduğunu",
+   "s": 36.94,
+   "e": 39.16
+  },
+  {
+   "m": "da yine tüm açıklığıyla konuşuyor olacağız",
+   "s": 39.16,
+   "e": 41.84
+  },
+  {
+   "m": "Eğer uzun zamandır bir şeyler yapmayı",
+   "s": 42.42,
+   "e": 43.98
+  },
+  {
+   "m": "düşünüyorsanız ve doğru fırsatla",
+   "s": 43.98,
+   "e": 46.06
+  },
+  {
+   "m": "karşılaştığınızda harekete geçmeye hazırsanız",
+   "s": 46.06,
+   "e": 48.78
+  },
+  {
+   "m": "bu etkinliğe katılmanızı öneririm",
+   "s": 49.34,
+   "e": 51.08
+  },
+  {
+   "m": "Aksi takdirde katılmamanız daha doğru olacaktır",
+   "s": 51.08,
+   "e": 54.04
+  },
+  {
+   "m": "Eğer gerçekten kendinizi harekete geçmeye hazır",
+   "s": 54.04,
+   "e": 56.12
+  },
+  {
+   "m": "hissediyorsanız sizinle tanışmayı çok isteriz",
+   "s": 56.12,
+   "e": 59.0
+  },
+  {
+   "m": "Etkinliğimizde görüşmek üzere",
+   "s": 59.5,
+   "e": 60.72
+  }
+ ],
+ "olaylar": [
+  {
+   "tip": "altbant",
+   "ad": "Berkay Işık",
+   "unvan": "Etkileşim Sihirbazı",
+   "s": 0.12,
+   "son": 6.08
+  },
+  {
+   "tip": "broll",
+   "video": "broll1.mp4",
+   "bas": 0,
+   "s": 6.42,
+   "son": 10.55
+  },
+  {
+   "tip": "liste",
+   "taraf": "sag",
+   "baslik": "Kimlerle buluşuyoruz?",
+   "ogeler": [
+    {
+     "metin": "Kendi işini kurmak isteyenler",
+     "s": 11.16
+    },
+    {
+     "metin": "Uzun zamandır başlamak isteyenler",
+     "s": 12.52
+    },
+    {
+     "metin": "Doğru iş modelini arayanlar",
+     "s": 15.84
+    }
+   ],
+   "s": 10.88,
+   "son": 19.22
+  },
+  {
+   "tip": "broll",
+   "video": "broll2.mp4",
+   "bas": 0,
+   "s": 19.39,
+   "son": 25.21
+  },
+  {
+   "tip": "liste",
+   "taraf": "sol",
+   "baslik": "Etkinlikte konuşacaklarımız",
+   "tikli": true,
+   "ogeler": [
+    {
+     "metin": "Nasıl bir altyapı kuracaksın",
+     "s": 25.88
+    },
+    {
+     "metin": "Hangi desteklerle ilerleyeceksin",
+     "s": 27.9
+    },
+    {
+     "metin": "Adım adım yol haritası",
+     "s": 29.86
+    },
+    {
+     "metin": "Sermaye ve başlangıç maliyetleri",
+     "s": 34.52
+    }
+   ],
+   "s": 25.81,
+   "son": 41.99
+  },
+  {
+   "tip": "liste",
+   "taraf": "sag",
+   "baslik": "Bu etkinlik sana göre mi?",
+   "ogeler": [
+    {
+     "metin": "Uzun zamandır bir şey yapmak istiyorsan",
+     "s": 43.28
+    },
+    {
+     "metin": "Doğru fırsatta harekete geçmeye hazırsan",
+     "s": 47.24
+    },
+    {
+     "metin": "Değilsen katılmaman daha doğru",
+     "s": 50.98
+    }
+   ],
+   "s": 42.42,
+   "son": 54.5
+  },
+  {
+   "tip": "broll",
+   "video": "broll2.mp4",
+   "bas": 7.5,
+   "s": 57.16,
+   "son": 60.967
+  }
+ ],
+ "temel": [
+  {
+   "t": 0.0,
+   "mod": "genis"
+  },
+  {
+   "t": 6.47,
+   "mod": "yakin"
+  },
+  {
+   "t": 25.61,
+   "mod": "genis"
+  },
+  {
+   "t": 42.37,
+   "mod": "yakin"
+  },
+  {
+   "t": 51.03,
+   "mod": "genis"
+  },
+  {
+   "t": 53.99,
+   "mod": "yakin"
+  }
+ ],
+ "kamera": [
+  {
+   "s": 10.53,
+   "e": 19.22,
+   "mod": "kisi_sol"
+  },
+  {
+   "s": 25.46,
+   "e": 41.99,
+   "mod": "kisi_sag"
+  },
+  {
+   "s": 42.07,
+   "e": 54.5,
+   "mod": "kisi_sol"
+  }
+ ],
+ "toplamKare": 1829,
+ "muzik": null,
+ "muzikSes": 0.05
+}
