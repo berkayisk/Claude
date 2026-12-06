@@ -1,0 +1,61 @@
+{
+ "vo": [
+  {
+   "k": "n1",
+   "metin": "Dört bin beş yüz dolarlık bir video, bir milyar dolarlık şirket doğurdu.",
+   "bas": 0.12,
+   "son": 3.724
+  },
+  {
+   "k": "n2",
+   "metin": "Yıl 2012. Dollar Shave Club, ayda bir dolara jilet gönderen küçük bir girişim.",
+   "bas": 3.874,
+   "son": 8.566
+  },
+  {
+   "k": "n3",
+   "metin": "Kurucusu videoyu tek günde, kendi birikimiyle çekti.",
+   "bas": 8.666,
+   "son": 11.412
+  },
+  {
+   "k": "n4",
+   "metin": "Kendisi oynadı ve tek bir soruya odaklandı: jilet neden bu kadar pahalı?",
+   "bas": 11.532,
+   "son": 15.511
+  },
+  {
+   "k": "n5",
+   "metin": "Video yayınlandı. İlk kırk sekiz saatte on iki bin sipariş geldi.",
+   "bas": 15.661,
+   "son": 19.712
+  },
+  {
+   "k": "n6",
+   "metin": "Dört yıl sonra Unilever, şirketi yaklaşık bir milyar dolara satın aldı.",
+   "bas": 19.862,
+   "son": 23.454
+  },
+  {
+   "k": "n7",
+   "metin": "Ders şu: müşterinin sinir olduğu şeyi bul, kendi ağzından, eğlenceli anlat.",
+   "bas": 23.654,
+   "son": 28.196
+  },
+  {
+   "k": "n8",
+   "metin": "Sen ürününü kendin mi anlatıyorsun? Yorumlara yaz.",
+   "bas": 28.446,
+   "son": 30.929
+  },
+  {
+   "k": "n9",
+   "metin": "E-ticaretin perde arkası için, beni de takip et.",
+   "bas": 31.129,
+   "son": 33.819
+  }
+ ],
+ "bitis": 34.52,
+ "ses": "ses.wav",
+ "takipTik": 33.27
+}
