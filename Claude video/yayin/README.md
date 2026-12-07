@@ -19,6 +19,8 @@ Onay yoksa PAYLAŞMA, kullanıcıya bildir. Takvim: `takvim.json` (durum: plan �
 7. SendUserFile ile video + kapak + karusel + açıklamaları gönder, "onay" iste. takvim durum=uretildi.
 
 ## Paylaşım (18.00 görevi)
+- **AI etiketi ZORUNLU (kullanıcı kararı 2026-12-07):** create_video_post ve create_carousel_post çağrılarına her zaman `is_ai_generated: true` ekle. Etiketsiz paylaşım YAPMA (Instagram etiketi sadece paylaşım anında kabul eder, sonradan eklenemez).
+- Windsor zaman aşımı (60 sn) olursa: aynı isteği tekrar gönder (10 dk içinde ilk isteğin sonucunu bildirir, ikinci kez paylaşmaz); parametre değiştirme (yeni paylaşım başlar).
 - durum=onaylandi ise: Windsor instagram create_video_post (video_url, cover_url, caption) → karusel günü create_carousel_post
   (image_urls, caption) → sabitlenmiş yorumu create_comment ile ekle (sabitleme API'de yok: kullanıcıya hatırlat). durum=paylasildi.
 - Değilse paylaşma; kullanıcıya "onay gelmedi, paylaşılmadı" de.
