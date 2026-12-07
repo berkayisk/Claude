@@ -1,0 +1,61 @@
+{
+ "vo": [
+  {
+   "k": "n1",
+   "metin": "Yılbaşı siparişlerin az mı? Şu üç hatadan birini yapıyor olabilirsin.",
+   "bas": 0.12,
+   "son": 3.98
+  },
+  {
+   "k": "n2",
+   "metin": "Bir: son kargo tarihini yazmamak.",
+   "bas": 4.18,
+   "son": 6.337
+  },
+  {
+   "k": "n3",
+   "metin": "Hediye yetişmeyecekse müşteri almaz. Son sipariş gününü ürün sayfasına yaz.",
+   "bas": 6.437,
+   "son": 10.651
+  },
+  {
+   "k": "n4",
+   "metin": "İki: iade ve değişim şartını saklamak.",
+   "bas": 10.851,
+   "son": 12.949
+  },
+  {
+   "k": "n5",
+   "metin": "Yılbaşı alışverişçilerinin yüzde seksen üçü iade şartına bakıyor. Açıkça yaz.",
+   "bas": 13.049,
+   "son": 17.654
+  },
+  {
+   "k": "n6",
+   "metin": "Üç: hediye seçeneği sunmamak.",
+   "bas": 17.854,
+   "son": 19.797
+  },
+  {
+   "k": "n7",
+   "metin": "Hediye paketi, fiyatsız fatura, kısa bir not. Küçük dokunuşlar seni rakibinden ayırır.",
+   "bas": 19.897,
+   "son": 24.909
+  },
+  {
+   "k": "n8",
+   "metin": "Sen bu yılbaşı için ne hazırladın? Yorumlara yaz.",
+   "bas": 25.159,
+   "son": 27.556
+  },
+  {
+   "k": "n9",
+   "metin": "E-ticaretin perde arkası için, beni de takip et.",
+   "bas": 27.756,
+   "son": 30.437
+  }
+ ],
+ "bitis": 31.14,
+ "ses": "ses.wav",
+ "takipTik": 29.9
+}
