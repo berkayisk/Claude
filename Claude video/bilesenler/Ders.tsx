@@ -24,7 +24,7 @@ type Oge = { metin: string; alt?: string; s?: number };
 type Olay = { tip: string; s: number; son: number; taraf?: "sag" | "sol"; baslik?: string; alt?: string; ogeler?: Oge[]; [k: string]: any };
 export type DersVeri = {
   kod: string; baslik: string; seri: string; video: string; yuz: [number, number];
-  etiket?: string; // ders dışı videolar: kod/seri yerine tek etiket (örn. "Yüz Yüze E-Ticaret Etkinliği")
+  etiket?: string; // ders dışı videolar: kod/seri yerine tek etiket
   parcalar: { bas: number; kare: number; tl: number }[];
   altyazi: { m: string; s: number; e: number }[];
   olaylar: Olay[];
