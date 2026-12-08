@@ -11,3 +11,4 @@
 - Murat Ünlü (kullanıcı "olmadı"): yanak onarımı geri alındı; kullanıcının yeniden gönderdiği görsel (formdakiyle piksel piksel aynı) kendi alfasıyla, hiç işlenmeden kullanıldı (`dekupe: 02_MURAT_UNLU_gonderilen.png`, ölçek 0.88, x +55).
 - Onur Altunay yeni foto (sohbetten, 1200x1600 boy fotoğrafı, havuz önü): üst gövdeye kırpıldı (330,400,850,1150) → BiRefNet; yüz küçük olduğundan ~125 ppi.
 - Meral Selçuk Saygı: yeni foto (sohbetten) + soyadı iki kelime (`soyad_kelime: 2` → SELÇUK SAYGI ahududu). kart.py `soyad_kelime` alanını okur.
+- İkinci Excel (54 satır): `ekle.py kisisel/basvurular_2.xlsx` → telefon/linke göre yeni 8 kişi (no 46–53) eklendi, mevcutlarda link farkı yok. Farhad Yazdani: basılı vesikalığın fotoğrafı → kâğıt kenarı kırpıldı; linki (h=4c58d3f0…) Recep Osman Circi ile AYNI mağaza (Excel’de %0A satır sonu temizlendi) → kullanıcıya soruldu. Nuray Tiryaki: ödeme sütunu boş. dekupe_seffaf.py artık numara argümanı alır. Zip adları 53_kisi + yeni_8.

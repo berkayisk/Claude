@@ -1,10 +1,12 @@
 # Arka planı zaten kesilmiş (saydam) gelen fotoğraflar: gri zemine basıp modeli çalıştır,
 # sonucu orijinal alfanın 3 px aşındırılmış hali ile kesiştir (beyaz pürüzlü kenar gider), hafif yumuşat.
-import json, numpy as np, onnxruntime as ort
+import sys, json, numpy as np, onnxruntime as ort
 from PIL import Image, ImageOps, ImageFilter
 from huggingface_hub import hf_hub_download
 sess = ort.InferenceSession(hf_hub_download("onnx-community/BiRefNet_lite-ONNX", "onnx/model.onnx"), providers=["CPUExecutionProvider"])
+SEC = sys.argv[1:]
 for k in json.load(open('kisisel/kisiler.json')):
+    if SEC and str(k['no']) not in SEC: continue
     src = ImageOps.exif_transpose(Image.open(k['foto']))
     if src.mode not in ('RGBA', 'LA', 'P'): continue
     src = src.convert('RGBA'); oa = src.getchannel('A')
