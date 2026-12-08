@@ -165,7 +165,7 @@ const Rakam: React.FC<{ o: Olay; f: number; kod: string }> = ({ o, f, kod }) => 
         const say = x.s === undefined ? n : Math.round(n * interpolate(f, [x.s * FPS, x.s * FPS + 16], [0, 1], { ...clamp, easing: Easing.out(Easing.cubic) }));
         return (
           <div key={i} style={{ opacity: g, transform: `translateY(${(1 - g) * 14}px)` }}>
-            <div style={{ fontFamily: ANTON, fontSize: 150, lineHeight: 1, color: SARI }}>{say}</div>
+            <div style={{ fontFamily: ANTON, fontSize: 150, lineHeight: 1, color: SARI }}>{/^\d+$/.test(x.metin.trim()) ? say : x.metin}</div>
             <div style={{ fontFamily: INTER, fontWeight: 800, fontSize: 28, letterSpacing: 2, color: "#fff", textTransform: "uppercase", marginTop: 6 }}>{x.alt}</div>
           </div>
         );
