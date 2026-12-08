@@ -1416,7 +1416,6 @@
   {
    "tip": "altbant",
    "ad": "Berkay Işık",
-   "unvan": "Etkileşim Sihirbazı",
    "s": 0.14,
    "son": 11.15
   },
@@ -2176,6 +2175,7 @@
    }
   ]
  },
+ "jenerikT": 15.26,
  "muzik": null,
  "muzikSes": 0.05
 }

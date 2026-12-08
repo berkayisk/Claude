@@ -33,6 +33,7 @@ export type DersVeri = {
   temel: { t: number; mod: string }[];
   kamera: { s: number; e: number; mod: string }[];
   toplamKare: number; muzik?: string; muzikSes?: number;
+  jenerikT?: number; // YouTube: jeneriğin videoya gireceği an (kaynak sn); yoksa en başta
   // Sıfırdan Satışa kanal öğeleri (YouTube): Abone Ol butonu + Instagram etiketi
   kanal?: {
     aboneOl?: { s: number; sure: number; x?: number; y?: number; k?: number; o?: number }[];
@@ -232,7 +233,7 @@ const AltBant: React.FC<{ o: Olay; f: number; v: DersVeri }> = ({ o, f, v }) => 
         <div style={{ width: 6, background: SARI, borderRadius: 3, transform: `scaleY(${cizgi})`, transformOrigin: "bottom" }} />
         <div style={{ transform: `translateX(${(1 - g) * -20}px)` }}>
           <div style={{ fontFamily: ANTON, fontSize: 50, lineHeight: 1.05, color: "#fff", textShadow: "0 2px 12px rgba(0,0,0,0.5)", textTransform: "uppercase" }}>{o.ad}</div>
-          <div style={{ fontFamily: INTER, fontWeight: 600, fontSize: 24, color: "#fff", opacity: 0.88, textShadow: "0 1px 8px rgba(0,0,0,0.6)" }}>{o.unvan}</div>
+          {o.unvan && <div style={{ fontFamily: INTER, fontWeight: 600, fontSize: 24, color: "#fff", opacity: 0.88, textShadow: "0 1px 8px rgba(0,0,0,0.6)" }}>{o.unvan}</div>}
           <div style={{ display: "inline-block", marginTop: 12, background: "rgba(12,14,20,0.78)", borderRadius: 8, padding: "6px 12px",
             fontFamily: INTER, fontWeight: 800, fontSize: 16, letterSpacing: 2.5, color: SARI, textTransform: "uppercase" }}>
             {v.etiket ?? `${v.seri} · ${v.kod} · ${v.baslik}`}
@@ -463,13 +464,19 @@ const KanalSolma: React.FC<{ giris?: number; cikis?: number; sure: number; child
   return <AbsoluteFill style={{ opacity: Math.min(a, b) }}>{children}</AbsoluteFill>;
 };
 export const KanalVideo: React.FC<{ v: DersVeri; harita?: HaritaVeri }> = ({ v, harita }) => {
-  const bas = KANAL.jenerik - KANAL.jenerikGecis;
-  const bitisBas = bas + v.toplamKare - KANAL.bitisGecis;
+  const J = KANAL.jenerik, JG = KANAL.jenerikGecis;
+  // jeneriğin girdiği kare (video zamanı); 0 ise en başta
+  const T = v.jenerikT ? Math.round(v.jenerikT * FPS) : 0;
+  const ikinci = T + J - JG; // videonun devam ettiği kare
+  const bitisBas = ikinci + (v.toplamKare - T) - KANAL.bitisGecis;
   return (
     <AbsoluteFill style={{ background: "#000" }}>
-      <Sequence from={bas} durationInFrames={v.toplamKare}><Ders v={v} harita={harita} /></Sequence>
-      <Sequence from={0} durationInFrames={KANAL.jenerik}>
-        <KanalSolma cikis={KANAL.jenerikGecis} sure={KANAL.jenerik}><OffthreadVideo src={staticFile("kanal-jenerigi-2sn.mp4")} /></KanalSolma>
+      {T > 0 && <Sequence from={0} durationInFrames={T}><Ders v={v} harita={harita} /></Sequence>}
+      <Sequence from={ikinci} durationInFrames={v.toplamKare - T}>
+        <Sequence from={-T}><Ders v={v} harita={harita} /></Sequence>
+      </Sequence>
+      <Sequence from={T} durationInFrames={J}>
+        <KanalSolma giris={T > 0 ? 6 : 0} cikis={JG} sure={J}><OffthreadVideo src={staticFile("kanal-jenerigi-2sn.mp4")} /></KanalSolma>
       </Sequence>
       <Sequence from={bitisBas} durationInFrames={KANAL.bitis}>
         <KanalSolma giris={KANAL.bitisGecis} sure={KANAL.bitis}><OffthreadVideo src={staticFile("bitis-ekrani-9sn.mp4")} /></KanalSolma>
