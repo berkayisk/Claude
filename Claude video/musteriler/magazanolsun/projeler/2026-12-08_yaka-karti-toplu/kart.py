@@ -38,7 +38,7 @@ for k in K:
     big = im.resize((max(1, round(w * s * X2)), max(1, round(h * s * X2))), Image.LANCZOS)
     lay.alpha_composite(big, (round(ox * X2), round((oy - TOP) * X2))) if ox >= 0 and oy >= TOP else lay.paste(big, (round(ox * X2), round((oy - TOP) * X2)), big)
     lp = os.path.abspath(f"kisisel/katman/{k['slug']}.png"); lay.save(lp)
-    kel = buyuk(k['ad']).split(); ad = ' '.join(kel[:-1]); soy = kel[-1]
+    kel = buyuk(k['ad']).split(); ns = k.get('soyad_kelime', 1); ad = ' '.join(kel[:-ns]); soy = ' '.join(kel[-ns:])
     n, d = qr_svg(k['link'])
     html = re.sub(r'<svg class="a" style="right:100px; top:76px; width:150px; height:150px" viewBox="0 0 37 37"[^>]*><path fill="white" d="[^"]*"/></svg>',
                   f'<svg class="a" style="right:100px; top:76px; width:150px; height:150px" viewBox="0 0 {n} {n}" shape-rendering="crispEdges"><path fill="white" d="{d}"/></svg>', T)

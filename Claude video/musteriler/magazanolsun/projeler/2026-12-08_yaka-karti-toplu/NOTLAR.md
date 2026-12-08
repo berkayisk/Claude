@@ -10,3 +10,4 @@
 - Murat Ünlü: gönderilen foto önceden dekupe edilmiş ve sağ yanak/kulak kesik gelmiş → `yanak.py` (saç bitimi→çene arası doğal yanak eğrisi, ten pikselli inpaint, alfa tamamlama) + gürültü azaltma (palet basamakları); kisiler.json `dekupe`, `olcek_carpan 0.88`, `x_kaydir 55` (gövde ortalama). kart.py artık `dekupe` ve `x_kaydir` alanlarını okur.
 - Murat Ünlü (kullanıcı "olmadı"): yanak onarımı geri alındı; kullanıcının yeniden gönderdiği görsel (formdakiyle piksel piksel aynı) kendi alfasıyla, hiç işlenmeden kullanıldı (`dekupe: 02_MURAT_UNLU_gonderilen.png`, ölçek 0.88, x +55).
 - Onur Altunay yeni foto (sohbetten, 1200x1600 boy fotoğrafı, havuz önü): üst gövdeye kırpıldı (330,400,850,1150) → BiRefNet; yüz küçük olduğundan ~125 ppi.
+- Meral Selçuk Saygı: yeni foto (sohbetten) + soyadı iki kelime (`soyad_kelime: 2` → SELÇUK SAYGI ahududu). kart.py `soyad_kelime` alanını okur.
