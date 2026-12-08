@@ -6,3 +6,4 @@
 - Düzeltme (kullanıcı): Fırat Acu yeni foto (838x1136) + adı FIRAT; DİNÇER; AYDOĞAN (kisiler.json ad alanı elle düzeltildi). `dekupe_toplu.py <no>` tek kişiyi yeniden dekupe eder.
 - Dikkat: Murat Ünlü 500x500 (~150 ppi, hafif yumuşak). Sema Kahraman'ın linki kişisel mağaza değil, genel satın alma sayfası.
 - Tek kişi düzeltme: `python3 kart.py <no>` → `node onizle.js <NN>` / `node pdf.js <NN>` → `./baski.sh` (hepsini yeniden çevirir).
+- 45. kişi Ayşe Zehra Mavili (sohbetten foto + link; telefon verilmedi → telefon satırı kaldırıldı, şerit boş). Başörtüsünde YuNet yüz kutusu küçük ölçüyor → kisiler.json `olcek_carpan: 0.78`. Kaynak 563x845 (~170 ppi). Zip adları 45_kisi.

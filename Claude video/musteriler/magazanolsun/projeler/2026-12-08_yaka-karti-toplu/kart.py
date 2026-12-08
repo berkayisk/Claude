@@ -25,6 +25,7 @@ for k in K:
     f, top, (w, h) = yuz(src)
     im = Image.open(src).convert('RGBA'); a = np.array(im)[..., 3]
     s = np.sqrt((GOZ_M / f['gozmesafe']) * (YUZ_H / f['h']))
+    s *= k.get('olcek_carpan', 1.0)                     # elle ince ayar (kisiler.json)
     ox, oy = GX - f['gozx'] * s, GY - f['gozy'] * s
     alt_kesik = a[-3:].max() > 128
     if alt_kesik and oy + h * s < BOT + 4:             # gövde katman bitmeden kesiliyorsa göz noktası etrafında büyüt
@@ -45,7 +46,8 @@ for k in K:
     html = html.replace('<div class="a orta" style="top:1114px"><div class="ad" style="font-size:114px">EGE <b>IŞIK</b></div></div>',
                         f'<div class="a orta" id="adk" style="top:1114px"><div class="ad" id="ad" style="font-size:114px; white-space:nowrap; display:inline-block">{ad} <b>{soy}</b></div></div>')
     html = html.replace('<div class="a orta" style="top:1275px">', '<div class="a orta" id="hapk" style="top:1275px">')
-    html = html.replace('+90 507 878 48 81', tel(k['tel']))
+    if k['tel']: html = html.replace('+90 507 878 48 81', tel(k['tel']))
+    else: html = re.sub(r'<div class="a" style="left:0; width:1134px; bottom:60px;.*?</div>', '', html, flags=re.S)   # telefon yoksa satırı kaldır
     html = html.replace('</body>', '''<script>
 document.fonts.ready.then(() => { const A = document.getElementById('ad'), MAX = 930;
   let fs = 114; while (A.scrollWidth > MAX && fs > 88) { fs -= 2; A.style.fontSize = fs + 'px'; }
