@@ -19,6 +19,16 @@ Bu klasör sadece kodla video üretmek içindir (Remotion + FFmpeg).
    **Eğitim dersleri (Merdiven: İB/YK/ZR)**: referans kurgu `projeler/2026-12-03_es-ib-0-1` (NOTLAR.md'de boru hattı ve stil kuralları),
    şablon `bilesenler/Ders.tsx`, plan `araclar/ders_plan.py` + `calisma/ders_ayar.json`, derinlik `araclar/derinlik.py`. Stok görüntü YOK.
 
+## Merdiven YouTube videoları (Sıfırdan Satışa kanalına yüklenir) — 2026-12-08 kararı
+- **İçerik: üstünkörü.** Konulara kısa değin, başlıkları söyleyip geç; detay EĞİTİMDE (İB/YK/ZR) kalır.
+  Amaç bilgiyi bitirmek değil, eğitimi merak ettirmek ("bunun nasıl yapıldığını eğitimde adım adım gösteriyorum").
+  Eğitim derslerinde bir şey değişmiyor. YouTube metinleri `/senarist` ile bu kurala göre yazılır.
+- **Kurgu:** `bilesenler/Ders.tsx` şablonu, `etiket` yerine kod/seri; kesme YOK, sese dokunma (ham ses), sadece altyazıdaki "eee"ler çıkar.
+- **Kanal öğeleri** (İlk Ağızdan videosundan, `bilesenler/AboneOl.tsx`): `ders_ayar.json` → `"kanal": {"aboneOl": [...], "instagram": [...]}`.
+  Abone Ol: girişten sonra ilk boşlukta bir kez + sonda "abone olmayı unutmayın" anında; x≈1490 y≈110 (yüzün sağı).
+  Instagram etiketi `sifirdansatisa`, sonda sol üst. Profil foto `marka/sifirdan-satisa/berkay-isik-profil.png` → girdiler/.
+  Jenerik / bitiş ekranı mp4'leri depoda yok (gitignore); kullanıcıdan gelirse eklenir.
+
 ## Senaryo
 - Senaryo/metin işleri `/senarist` yeteneğiyle (`/home/user/Claude/.claude/skills/senarist/SKILL.md`); dizi kitapları `seriler/<dizi>/SERI.md`.
 

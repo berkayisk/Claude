@@ -2151,6 +2151,31 @@
   }
  ],
  "toplamKare": 16968,
+ "kanal": {
+  "aboneOl": [
+   {
+    "s": 51.2,
+    "sure": 3.6,
+    "x": 1490,
+    "y": 110
+   },
+   {
+    "s": 562.4,
+    "sure": 3.15,
+    "x": 1490,
+    "y": 110
+   }
+  ],
+  "instagram": [
+   {
+    "s": 562.7,
+    "sure": 2.85,
+    "kullanici": "sifirdansatisa",
+    "x": 90,
+    "y": 140
+   }
+  ]
+ },
  "muzik": null,
  "muzikSes": 0.05
 }

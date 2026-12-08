@@ -6,6 +6,8 @@ import "@fontsource/inter/800.css";
 import "@fontsource/inter/700.css";
 import "@fontsource/inter/900.css";
 import { HaritaPanel, HaritaVeri } from "./HaritaPanel";
+import { AboneOl, InstagramEtiketi } from "./AboneOl";
+import "@fontsource/poppins/800.css";
 
 // Merdiven eğitim dersi şablonu (Etkileşim Sihirbazı) — referans: projeler/2026-12-03_es-ib-0-1
 // Sakin ders dili: küçük altyazı, gerektiğinde yan kart (kamera kişiyi karşı tarafa alır), tam ekran animasyon paneli
@@ -31,6 +33,11 @@ export type DersVeri = {
   temel: { t: number; mod: string }[];
   kamera: { s: number; e: number; mod: string }[];
   toplamKare: number; muzik?: string; muzikSes?: number;
+  // Sıfırdan Satışa kanal öğeleri (YouTube): Abone Ol butonu + Instagram etiketi
+  kanal?: {
+    aboneOl?: { s: number; sure: number; x?: number; y?: number }[];
+    instagram?: { s: number; sure: number; kullanici: string; x: number; y: number }[];
+  };
 };
 
 const clamp = { extrapolateLeft: "clamp" as const, extrapolateRight: "clamp" as const };
@@ -411,6 +418,17 @@ export const Ders: React.FC<{ v: DersVeri; harita?: HaritaVeri }> = ({ v, harita
           return null;
         })}
         <Altyazi v={v} f={f} />
+        {(v.kanal?.aboneOl ?? []).map((a, n) => (
+          <Sequence key={`ab${n}`} from={Math.round(a.s * FPS)} durationInFrames={Math.round(a.sure * FPS)}>
+            <AboneOl foto={staticFile("berkay-isik-profil.png")} sure={Math.round(a.sure * FPS)} x={a.x} y={a.y} />
+            <Sequence from={40} durationInFrames={20}><Audio src={staticFile("sfx/oge.wav")} volume={0.12} /></Sequence>
+          </Sequence>
+        ))}
+        {(v.kanal?.instagram ?? []).map((a, n) => (
+          <Sequence key={`ig${n}`} from={Math.round(a.s * FPS)} durationInFrames={Math.round(a.sure * FPS)}>
+            <InstagramEtiketi kullanici={a.kullanici} x={a.x} y={a.y} sure={Math.round(a.sure * FPS)} />
+          </Sequence>
+        ))}
       </AbsoluteFill>
 
       {/* ses */}

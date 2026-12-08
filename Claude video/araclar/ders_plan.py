@@ -197,7 +197,7 @@ veri = {
     "video": AYAR.get("video", "derin_1440.mp4"), "yuz": AYAR.get("yuz", [940, 480]),
     "parcalar": parcalar, "altyazi": altyazi, "olaylar": olaylar,
     "temel": temel, "kamera": kamera, "toplamKare": TOPLAM,
-    "muzik": AYAR.get("muzik"), "muzikSes": AYAR.get("muzik_ses", 0.05),
+    "kanal": AYAR.get("kanal"), "muzik": AYAR.get("muzik"), "muzikSes": AYAR.get("muzik_ses", 0.05),
 }
 json.dump(veri, open(f"{P}/src/ders.json", "w"), ensure_ascii=False, indent=1)
 kesilen = SURE - TOPLAM / FPS

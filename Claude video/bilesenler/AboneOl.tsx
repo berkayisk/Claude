@@ -36,7 +36,7 @@ export const AboneOl: React.FC<{ foto: string; sure: number; x?: number; y?: num
           }}
         >
           <div style={{ width: 0, height: 0, borderTop: "30px solid transparent", borderBottom: "30px solid transparent", borderLeft: `48px solid ${RENK.krem}` }} />
-          <span style={{ fontFamily: FONT.metin, fontWeight: 800, fontSize: 76, color: RENK.krem, letterSpacing: 1 }}>{basili ? "ABONE OLUNDU" : "ABONE OL"}</span>
+          <span style={{ fontFamily: FONT.metin, fontWeight: 800, fontSize: 76, color: RENK.krem, letterSpacing: 1, whiteSpace: "nowrap" }}>{basili ? "ABONE OLUNDU" : "ABONE OL"}</span>
         </div>
       </div>
     </AbsoluteFill>
