@@ -35,7 +35,7 @@ export type DersVeri = {
   toplamKare: number; muzik?: string; muzikSes?: number;
   // Sıfırdan Satışa kanal öğeleri (YouTube): Abone Ol butonu + Instagram etiketi
   kanal?: {
-    aboneOl?: { s: number; sure: number; x?: number; y?: number; k?: number }[];
+    aboneOl?: { s: number; sure: number; x?: number; y?: number; k?: number; o?: number }[];
     instagram?: { s: number; sure: number; kullanici: string; x: number; y: number }[];
   };
 };
@@ -420,7 +420,7 @@ export const Ders: React.FC<{ v: DersVeri; harita?: HaritaVeri }> = ({ v, harita
         <Altyazi v={v} f={f} />
         {(v.kanal?.aboneOl ?? []).map((a, n) => (
           <Sequence key={`ab${n}`} from={Math.round(a.s * FPS)} durationInFrames={Math.round(a.sure * FPS)}>
-            <AboneOl foto={staticFile("berkay-isik-profil.png")} sure={Math.round(a.sure * FPS)} x={a.x} y={a.y} k={a.k ?? 0.55} />
+            <AboneOl foto={staticFile("berkay-isik-profil.png")} sure={Math.round(a.sure * FPS)} x={a.x} y={a.y} k={a.k ?? 0.55} o={a.o ?? 1.2} />
             <Sequence from={40} durationInFrames={20}><Audio src={staticFile("sfx/oge.wav")} volume={0.12} /></Sequence>
           </Sequence>
         ))}

@@ -5,7 +5,8 @@ import { RENK, FONT } from "./marka";
 // Turuncu "▶ ABONE OL" butonu, üstünden sunucu fotoğrafı iner, butona "tıklanır".
 // x: butonun yatay merkezi (varsayılan ekran ortası). Yakın planda konuşmacının olmadığı tarafa kaydır.
 // k: sadece butonun ölçeği (1 = İlk Ağızdan boyutu); fotoğraf aynı kalır.
-export const AboneOl: React.FC<{ foto: string; sure: number; x?: number; y?: number; k?: number }> = ({ foto, sure, x = 960, y = 120, k = 1 }) => {
+export const AboneOl: React.FC<{ foto: string; sure: number; x?: number; y?: number; k?: number; o?: number }> = ({ foto, sure, x = 960, y = 120, k = 1, o = 1 }) => {
+  // o: foto + buton birlikte ölçek
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const giris = spring({ frame, fps, config: { damping: 12, stiffness: 140 } });
@@ -16,7 +17,7 @@ export const AboneOl: React.FC<{ foto: string; sure: number; x?: number; y?: num
   const olcek = giris * (1 - 0.08 * Math.sin(Math.min(tik, 1) * Math.PI));
   return (
     <AbsoluteFill style={{ opacity: cikis }}>
-      <div style={{ position: "absolute", top: y, left: x, transform: "translateX(-50%)", display: "flex", flexDirection: "column", alignItems: "center" }}>
+      <div style={{ position: "absolute", top: y, left: x, transform: `translateX(-50%) scale(${o})`, transformOrigin: "50% 0", display: "flex", flexDirection: "column", alignItems: "center" }}>
         <div style={{ height: 170, overflow: "hidden", display: "flex", alignItems: "flex-end" }}>
           <Img
             src={foto}
