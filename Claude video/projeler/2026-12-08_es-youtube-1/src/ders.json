@@ -1,0 +1,2156 @@
+{
+ "kod": "Bölüm 1",
+ "baslik": "İlk siparişe giden 7 adım",
+ "seri": "Sıfırdan İlk Sipariş",
+ "etiket": null,
+ "video": "derin_1440.mp4",
+ "yuz": [
+  965,
+  460
+ ],
+ "parcalar": [
+  {
+   "bas": 0,
+   "kare": 16968,
+   "tl": 0
+  }
+ ],
+ "altyazi": [
+  {
+   "m": "Stoksuz satış yapıyorsun ama sipariş",
+   "s": 0.14,
+   "e": 2.1
+  },
+  {
+   "m": "almakta ciddi problemler yaşıyorsun",
+   "s": 2.1,
+   "e": 4.0
+  },
+  {
+   "m": "Burada her zaman sorun üründe olmayabilir",
+   "s": 4.38,
+   "e": 6.56
+  },
+  {
+   "m": "Doğru ürün seçimini yapmış",
+   "s": 6.56,
+   "e": 7.76
+  },
+  {
+   "m": "olabilirsin ama farklı",
+   "s": 7.76,
+   "e": 9.36
+  },
+  {
+   "m": "noktalarda problemler yaşıyor olabilirsin",
+   "s": 9.36,
+   "e": 11.7
+  },
+  {
+   "m": "Şimdi seninle birlikte ilk siparişe",
+   "s": 11.7,
+   "e": 13.68
+  },
+  {
+   "m": "giden yedi adımı inceleyeceğiz",
+   "s": 13.68,
+   "e": 15.34
+  },
+  {
+   "m": "İlk adımımız ürün seçimi",
+   "s": 15.34,
+   "e": 16.86
+  },
+  {
+   "m": "Her ne kadar sorun üründe olmayabilir",
+   "s": 16.86,
+   "e": 18.56
+  },
+  {
+   "m": "desek de ürün seçimini doğru yapıp",
+   "s": 18.56,
+   "e": 20.28
+  },
+  {
+   "m": "yapmadığınızı da iyi analiz etmeniz gerekiyor",
+   "s": 20.28,
+   "e": 22.4
+  },
+  {
+   "m": "Çoğu zaman satılan bir ürün bulup",
+   "s": 22.4,
+   "e": 24.14
+  },
+  {
+   "m": "\"Bu ürün çok satılıyor",
+   "s": 24.54,
+   "e": 25.66
+  },
+  {
+   "m": "ben de bu ürünü satayım.\" tarafında oluruz",
+   "s": 25.66,
+   "e": 27.74
+  },
+  {
+   "m": "Ama genelde bu metot çok da çalışmaz",
+   "s": 27.74,
+   "e": 30.44
+  },
+  {
+   "m": "Sebebi de aslında herkesin satıyor olmasıdır",
+   "s": 31.18,
+   "e": 33.18
+  },
+  {
+   "m": "Rekabetin yüksek olduğu alanlardan",
+   "s": 33.18,
+   "e": 35.38
+  },
+  {
+   "m": "rekabetin yüksek olduğu mekânlardan",
+   "s": 35.38,
+   "e": 37.7
+  },
+  {
+   "m": "buradaki kastım pazar yeri",
+   "s": 38.12,
+   "e": 39.46
+  },
+  {
+   "m": "uzak durmak gerektiğini söylemek mümkün",
+   "s": 40.2,
+   "e": 42.48
+  },
+  {
+   "m": "Çünkü artık, bir al-sat satıcısı olarak",
+   "s": 42.48,
+   "e": 45.26
+  },
+  {
+   "m": "ya da sıfırdan e-ticarete başlayan biri",
+   "s": 45.26,
+   "e": 47.26
+  },
+  {
+   "m": "olarak pazar yerlerinde tutunmak oldukça zor",
+   "s": 47.26,
+   "e": 50.14
+  },
+  {
+   "m": "Kaldı ki pazar yerlerinde olmasanız",
+   "s": 50.14,
+   "e": 52.16
+  },
+  {
+   "m": "dahi ürün seçiminiz oldukça önemli",
+   "s": 52.16,
+   "e": 54.0
+  },
+  {
+   "m": "Bununla ilgili daha önce",
+   "s": 54.4,
+   "e": 55.24
+  },
+  {
+   "m": "bir niş ürün videosu çekmiştik",
+   "s": 55.24,
+   "e": 56.62
+  },
+  {
+   "m": "onu da inceleyebilirsiniz",
+   "s": 56.62,
+   "e": 57.78
+  },
+  {
+   "m": "Niş ürünlere yönelmek gerekiyor",
+   "s": 58.5,
+   "e": 60.06
+  },
+  {
+   "m": "Yani, ürettiğiniz ürünün",
+   "s": 60.06,
+   "e": 61.22
+  },
+  {
+   "m": "ya da satacağınız ürünün",
+   "s": 61.58,
+   "e": 62.88
+  },
+  {
+   "m": "stoksuz satışını yapacağınız ürünün",
+   "s": 63.46,
+   "e": 65.459
+  },
+  {
+   "m": "gerçekten niş bir ürün olması çok önemli",
+   "s": 65.459,
+   "e": 67.68
+  },
+  {
+   "m": "\"Bu niş ürünler nedir?\" diyorsanız",
+   "s": 68.12,
+   "e": 70.04
+  },
+  {
+   "m": "niş ürün videomuzu da izlemeyi unutmayın",
+   "s": 70.04,
+   "e": 71.96
+  },
+  {
+   "m": "Seçtiğiniz ürünün anlatılabilir olması sosyal",
+   "s": 71.96,
+   "e": 75.1
+  },
+  {
+   "m": "medyada satış kısmında oldukça önemli",
+   "s": 75.1,
+   "e": 77.62
+  },
+  {
+   "m": "Viral içerikler üretebilmek",
+   "s": 78.38,
+   "e": 80.04
+  },
+  {
+   "m": "ürünü videolaştırabilmek bizim",
+   "s": 80.04,
+   "e": 81.88
+  },
+  {
+   "m": "için oldukça önemli bir nokta",
+   "s": 81.88,
+   "e": 83.22
+  },
+  {
+   "m": "Ve eğer mümkünse tekrar tekrar alınabilecek",
+   "s": 83.22,
+   "e": 85.94
+  },
+  {
+   "m": "bir ürün tercih etmenizi de öneririm",
+   "s": 85.94,
+   "e": 87.42
+  },
+  {
+   "m": "Çünkü bir müşteri havuzunuz oluşacak",
+   "s": 87.92,
+   "e": 89.76
+  },
+  {
+   "m": "Bu müşteri havuzunu kullanabilmek adına",
+   "s": 89.76,
+   "e": 91.64
+  },
+  {
+   "m": "tekrar tekrar satın alınabilecek bir ürünü",
+   "s": 91.64,
+   "e": 93.48
+  },
+  {
+   "m": "seçmek size ciddi bir avantaj sağlar",
+   "s": 93.48,
+   "e": 95.88
+  },
+  {
+   "m": "İkinci adımımız profil kısmımız",
+   "s": 95.88,
+   "e": 97.7
+  },
+  {
+   "m": "Sosyal medya profillerinizin",
+   "s": 97.7,
+   "e": 99.16
+  },
+  {
+   "m": "nasıl kurulduğu oldukça önemli",
+   "s": 99.16,
+   "e": 101.0
+  },
+  {
+   "m": "Sosyal medya profilinizi her zaman",
+   "s": 101.36,
+   "e": 103.42
+  },
+  {
+   "m": "dükkânınızın vitrini olarak düşünün",
+   "s": 103.42,
+   "e": 105.42
+  },
+  {
+   "m": "Müşteriniz geldiği anda",
+   "s": 106.02,
+   "e": 108.02
+  },
+  {
+   "m": "dükkânınıza girdiği anda ilk göreceği",
+   "s": 108.02,
+   "e": 109.9
+  },
+  {
+   "m": "şey sosyal medya hesabınız olacak",
+   "s": 109.9,
+   "e": 112.12
+  },
+  {
+   "m": "O yüzden orayı bir vitrin gibi",
+   "s": 112.12,
+   "e": 113.38
+  },
+  {
+   "m": "kurgulamak bizler için çok çok önemli",
+   "s": 113.38,
+   "e": 115.32
+  },
+  {
+   "m": "Özellikle dikkat etmemiz gereken noktalar",
+   "s": 115.32,
+   "e": 117.62
+  },
+  {
+   "m": "profil fotoğrafınız, kullanıcı adınız",
+   "s": 117.62,
+   "e": 119.86
+  },
+  {
+   "m": "isim kısmı, öne çıkarılan hikâyeleriniz",
+   "s": 120.46,
+   "e": 123.0
+  },
+  {
+   "m": "biyografi kısmınız ve başa tutturulan",
+   "s": 123.0,
+   "e": 125.84
+  },
+  {
+   "m": "yani sabitlenen içerikleriniz",
+   "s": 125.84,
+   "e": 127.72
+  },
+  {
+   "m": "Buradaki seçimleri çok doğru yapmalısınız",
+   "s": 127.72,
+   "e": 129.699
+  },
+  {
+   "m": "Öne çıkarılan kısmı ve sabitlenen",
+   "s": 129.699,
+   "e": 131.88
+  },
+  {
+   "m": "gönderiler bizim için çok çok önemli",
+   "s": 131.88,
+   "e": 133.76
+  },
+  {
+   "m": "Çünkü bizi en iyi temsil eden",
+   "s": 133.76,
+   "e": 135.12
+  },
+  {
+   "m": "içeriklerimiz onlar olacak",
+   "s": 135.12,
+   "e": 136.64
+  },
+  {
+   "m": "Yani, bunu yine dükkânınızın vitrinindeki",
+   "s": 136.64,
+   "e": 138.96
+  },
+  {
+   "m": "en göz alıcı nokta olarak düşünebilirsiniz",
+   "s": 138.96,
+   "e": 141.24
+  },
+  {
+   "m": "Kullanıcı adı kısmında \"nokta\", \"alt tire\" gibi",
+   "s": 141.24,
+   "e": 143.88
+  },
+  {
+   "m": "noktalama işaretleri kullanmamaya dikkat edin",
+   "s": 143.88,
+   "e": 146.18
+  },
+  {
+   "m": "Başlarken buna uygun bir isim seçin",
+   "s": 147.08,
+   "e": 149.02
+  },
+  {
+   "m": "Yani",
+   "s": 149.02,
+   "e": 149.26
+  },
+  {
+   "m": "boşta olan bir isim seçin ve mümkünse",
+   "s": 150.08,
+   "e": 153.0
+  },
+  {
+   "m": "sadece İngilizce karakterlerle",
+   "s": 153.0,
+   "e": 154.4
+  },
+  {
+   "m": "mecburi İngilizce karakterlerle yazabileceğiniz",
+   "s": 154.86,
+   "e": 157.98
+  },
+  {
+   "m": "şekilde bir kullanıcı adı tercih edin",
+   "s": 157.98,
+   "e": 159.62
+  },
+  {
+   "m": "İsim kısmındaysa sizi",
+   "s": 159.62,
+   "e": 161.4
+  },
+  {
+   "m": "nitelendiren ya da ürünlerinizi",
+   "s": 161.4,
+   "e": 162.92
+  },
+  {
+   "m": "nitelendiren bir isimle birlikte isim",
+   "s": 162.92,
+   "e": 165.1
+  },
+  {
+   "m": "ve soy isminizi kullanmanızda fayda var",
+   "s": 165.1,
+   "e": 166.96
+  },
+  {
+   "m": "Günümüzde kişisel markaların ne kadar",
+   "s": 167.32,
+   "e": 169.3
+  },
+  {
+   "m": "revaçta olduğunu anlamak için sosyal",
+   "s": 169.3,
+   "e": 171.38
+  },
+  {
+   "m": "medyaya şöyle bir göz atabilirsiniz",
+   "s": 171.38,
+   "e": 172.9
+  },
+  {
+   "m": "Artık klasik kurumsal markalar yerine kişisel",
+   "s": 173.32,
+   "e": 176.34
+  },
+  {
+   "m": "markalar çok daha göz önünde",
+   "s": 176.34,
+   "e": 177.84
+  },
+  {
+   "m": "çok daha ön planda",
+   "s": 177.84,
+   "e": 178.84
+  },
+  {
+   "m": "Özellikle sosyal medya tarafında bu satışları",
+   "s": 179.22,
+   "e": 181.78
+  },
+  {
+   "m": "ciddi anlamda artıran bir nokta",
+   "s": 181.78,
+   "e": 183.28
+  },
+  {
+   "m": "Yine bu noktayla ilgili olarak profil",
+   "s": 183.28,
+   "e": 184.88
+  },
+  {
+   "m": "fotoğrafınız da oldukça önemli",
+   "s": 184.88,
+   "e": 186.28
+  },
+  {
+   "m": "Elbette burada uygun bir logo",
+   "s": 186.64,
+   "e": 187.92
+  },
+  {
+   "m": "da tercih edebilirsiniz",
+   "s": 187.92,
+   "e": 189.24
+  },
+  {
+   "m": "Ama benim önerim doğru çekilmiş",
+   "s": 189.24,
+   "e": 191.1
+  },
+  {
+   "m": "bir resminizi kullanmanız",
+   "s": 191.1,
+   "e": 192.4
+  },
+  {
+   "m": "Çünkü bu şekilde kişisel marka algısını",
+   "s": 192.4,
+   "e": 194.74
+  },
+  {
+   "m": "daha da rahatlıkla oluşturabiliyorsunuz",
+   "s": 194.74,
+   "e": 196.5
+  },
+  {
+   "m": "Öne çıkarılan kısmındaysa fazla abartmadan",
+   "s": 196.5,
+   "e": 199.44
+  },
+  {
+   "m": "ama müşterinizin ihtiyacı olduğu her noktayı",
+   "s": 199.44,
+   "e": 202.0
+  },
+  {
+   "m": "cevaplayabilecek bir alan oluşturmaya çalışın",
+   "s": 202.0,
+   "e": 204.2
+  },
+  {
+   "m": "Paylaştığınız hikâyeleri paylaşırken",
+   "s": 204.2,
+   "e": 206.22
+  },
+  {
+   "m": "öne çıkarılan kısmını da mutlaka hesaba katın",
+   "s": 206.22,
+   "e": 209.16
+  },
+  {
+   "m": "En çok sorulan soruları not alıp",
+   "s": 209.16,
+   "e": 210.94
+  },
+  {
+   "m": "araştırıp buna göre bir öne çıkarılan",
+   "s": 210.94,
+   "e": 212.96
+  },
+  {
+   "m": "alanı oluşturabilirsiniz",
+   "s": 212.96,
+   "e": 214.22
+  },
+  {
+   "m": "Sabitlenen, başa tutturulan içerikler",
+   "s": 214.22,
+   "e": 216.14
+  },
+  {
+   "m": "kısmındaysa mutlaka sizi tanıtan",
+   "s": 216.14,
+   "e": 218.62
+  },
+  {
+   "m": "bir içerik olmasına dikkat edin",
+   "s": 218.62,
+   "e": 220.18
+  },
+  {
+   "m": "Ürününüzü tanıtan bir içerik olmasına",
+   "s": 220.82,
+   "e": 223.2
+  },
+  {
+   "m": "dikkat edin ve yine mutlaka bağ kuracağınız",
+   "s": 223.2,
+   "e": 226.1
+  },
+  {
+   "m": "bir içerik olmasına dikkat edin",
+   "s": 226.1,
+   "e": 227.88
+  },
+  {
+   "m": "Biyografi kısmı bizim için",
+   "s": 227.88,
+   "e": 229.22
+  },
+  {
+   "m": "en önemli kısımlardan biri",
+   "s": 229.22,
+   "e": 230.74
+  },
+  {
+   "m": "Biyografi kısmında neyi amaçladığımızı",
+   "s": 230.74,
+   "e": 233.12
+  },
+  {
+   "m": "ne sunduğumuzu",
+   "s": 233.62,
+   "e": 234.48
+  },
+  {
+   "m": "kim olduğumuzu ve nasıl",
+   "s": 235.34,
+   "e": 236.78
+  },
+  {
+   "m": "sunduğumuzu açıklamalıyız",
+   "s": 236.78,
+   "e": 238.74
+  },
+  {
+   "m": "Tabii ki çok uzun bir metine gerek yok",
+   "s": 238.74,
+   "e": 240.48
+  },
+  {
+   "m": "En kısa, en sade, en doğal hâliyle",
+   "s": 241.16,
+   "e": 243.42
+  },
+  {
+   "m": "açıklamak bizim için en faydalı olandır",
+   "s": 243.42,
+   "e": 245.42
+  },
+  {
+   "m": "Üçüncü adımdaysa bağlantılar kısmı var",
+   "s": 245.42,
+   "e": 248.0
+  },
+  {
+   "m": "Biliyorsunuz",
+   "s": 248.0,
+   "e": 248.52
+  },
+  {
+   "m": "profilinize bağlantılar ekleyebiliyorsunuz",
+   "s": 248.52,
+   "e": 250.58
+  },
+  {
+   "m": "Burada esasında çok fazla",
+   "s": 250.58,
+   "e": 251.86
+  },
+  {
+   "m": "bağlantı eklemenizi önermem",
+   "s": 251.86,
+   "e": 253.52
+  },
+  {
+   "m": "Tek bir bağlantıyla yönlendirme",
+   "s": 253.52,
+   "e": 254.92
+  },
+  {
+   "m": "sitesi kullanabilirsiniz",
+   "s": 254.92,
+   "e": 256.14
+  },
+  {
+   "m": "Ya da sizin için en kıymetli olan YouTube",
+   "s": 256.54,
+   "e": 258.64
+  },
+  {
+   "m": "kanalınızsa oraya yönlendirebilirsiniz",
+   "s": 258.64,
+   "e": 260.66
+  },
+  {
+   "m": "ya da doğrudan mağazanıza yönlendirebilirsiniz",
+   "s": 261.2,
+   "e": 263.44
+  },
+  {
+   "m": "Ama doğrudan mağazanıza yönlendirmeyi",
+   "s": 263.44,
+   "e": 265.12
+  },
+  {
+   "m": "düşünüyorsanız mutlaka mağazanızın",
+   "s": 265.12,
+   "e": 267.32
+  },
+  {
+   "m": "dizaynının çok çok önemli olması lazım",
+   "s": 267.32,
+   "e": 269.32
+  },
+  {
+   "m": "Yani, kişi mağazanıza girdiğinde",
+   "s": 269.68,
+   "e": 271.4
+  },
+  {
+   "m": "kaybolmamalı ve neyi bulmak istiyorsa",
+   "s": 271.4,
+   "e": 273.98
+  },
+  {
+   "m": "neye ihtiyacı varsa daha doğrusu",
+   "s": 273.98,
+   "e": 275.52
+  },
+  {
+   "m": "doğrudan ona ulaşacağı bir funnel ortamı olmalı",
+   "s": 275.92,
+   "e": 278.78
+  },
+  {
+   "m": "Yani, müşteriniz bağlantıya tıkladığı",
+   "s": 278.78,
+   "e": 280.8
+  },
+  {
+   "m": "anda adım adım adım ürünü satın alma",
+   "s": 280.8,
+   "e": 283.44
+  },
+  {
+   "m": "noktasına ilerleyebiliyor olmalı",
+   "s": 283.44,
+   "e": 284.86
+  },
+  {
+   "m": "Eğer mağazanız bu şekilde kurulu değilse",
+   "s": 285.28,
+   "e": 287.2
+  },
+  {
+   "m": "bunun yerine bir yönlendirme sitesi",
+   "s": 287.2,
+   "e": 288.78
+  },
+  {
+   "m": "veya dediğim gibi YouTube kanalı",
+   "s": 289.14,
+   "e": 290.48
+  },
+  {
+   "m": "kullanmanız daha faydalı olacaktır",
+   "s": 290.48,
+   "e": 292.28
+  },
+  {
+   "m": "Dördüncü adımda elbette",
+   "s": 292.28,
+   "e": 293.6
+  },
+  {
+   "m": "ne paylaşacağınızla ilgili",
+   "s": 293.6,
+   "e": 295.08
+  },
+  {
+   "m": "Paylaşımlarınızı yaparken mutlaka",
+   "s": 295.52,
+   "e": 298.04
+  },
+  {
+   "m": "içeriklerinizi türlerine göre ayırın",
+   "s": 298.04,
+   "e": 300.16
+  },
+  {
+   "m": "Yani, her içerik satış getirmez",
+   "s": 300.16,
+   "e": 301.6
+  },
+  {
+   "m": "her içerik takipçi getirmez",
+   "s": 302.0,
+   "e": 303.72
+  },
+  {
+   "m": "her içerik izlenme getirmez",
+   "s": 303.72,
+   "e": 305.94
+  },
+  {
+   "m": "her içerik etkileşim getirmez",
+   "s": 305.94,
+   "e": 307.46
+  },
+  {
+   "m": "Bunların hepsi için ayrı ayrı",
+   "s": 307.88,
+   "e": 309.2
+  },
+  {
+   "m": "çalışmalar yapmak gerekiyor",
+   "s": 309.2,
+   "e": 310.52
+  },
+  {
+   "m": "Tabii ki böyle anlattığımda",
+   "s": 310.88,
+   "e": 312.06
+  },
+  {
+   "m": "da çok zihninizde zorlaşmasın mesele",
+   "s": 312.06,
+   "e": 313.92
+  },
+  {
+   "m": "Hepsi bu şekilde ayırdığınızda",
+   "s": 314.6,
+   "e": 316.44
+  },
+  {
+   "m": "çok daha rahat ilerleyecektir",
+   "s": 316.44,
+   "e": 317.84
+  },
+  {
+   "m": "İzlenme için nasıl bir içerik üretmeniz",
+   "s": 318.4,
+   "e": 319.96
+  },
+  {
+   "m": "gerektiğini ayırın ve not alın",
+   "s": 319.96,
+   "e": 322.04
+  },
+  {
+   "m": "Satış için nasıl içerikler üretmeniz",
+   "s": 322.04,
+   "e": 323.78
+  },
+  {
+   "m": "gerektiğini de yine ayırıp notlar alın",
+   "s": 323.78,
+   "e": 325.52
+  },
+  {
+   "m": "Bu şekilde bütün çalışmalarınızı ayırarak",
+   "s": 325.98,
+   "e": 329.24
+  },
+  {
+   "m": "notlar alarak, hazırlayarak ilerlerseniz",
+   "s": 329.24,
+   "e": 331.64
+  },
+  {
+   "m": "çok daha rahat ilerlersiniz",
+   "s": 331.64,
+   "e": 333.14
+  },
+  {
+   "m": "Mümkünse ilk 30-60 gün aralığında",
+   "s": 333.14,
+   "e": 336.08
+  },
+  {
+   "m": "her gün paylaşım yapmaya dikkat edin",
+   "s": 336.08,
+   "e": 337.72
+  },
+  {
+   "m": "Hatta mümkünse bu işe başladığınız",
+   "s": 337.72,
+   "e": 339.6
+  },
+  {
+   "m": "andan itibaren her gün paylaşım",
+   "s": 339.6,
+   "e": 341.52
+  },
+  {
+   "m": "yapacak şekilde bir kurgu oluşturun",
+   "s": 341.52,
+   "e": 342.98
+  },
+  {
+   "m": "Çünkü süreklilik bizim için sosyal",
+   "s": 342.98,
+   "e": 345.0
+  },
+  {
+   "m": "medyada en önemli noktalardan biri",
+   "s": 345.0,
+   "e": 346.96
+  },
+  {
+   "m": "Beşinci adımımız: Bu kadar içerik",
+   "s": 346.96,
+   "e": 349.02
+  },
+  {
+   "m": "üreteceğiz ama nasıl üreteceğiz konusu",
+   "s": 349.02,
+   "e": 351.52
+  },
+  {
+   "m": "Tabii bu noktaya gelindiğinde",
+   "s": 352.38,
+   "e": 353.68
+  },
+  {
+   "m": "de birçok farklı seçenek var",
+   "s": 353.68,
+   "e": 355.58
+  },
+  {
+   "m": "Video karşısına çıkmak istemiyor olabilirsiniz",
+   "s": 355.58,
+   "e": 357.64
+  },
+  {
+   "m": "Çıkmak istiyorsanız da bunu nasıl",
+   "s": 358.14,
+   "e": 359.92
+  },
+  {
+   "m": "değerlendireceğinizi bilmiyor olabilirsiniz",
+   "s": 359.92,
+   "e": 362.06
+  },
+  {
+   "m": "Bu etaplarda aslında çok fazla",
+   "s": 362.76,
+   "e": 364.88
+  },
+  {
+   "m": "detaya girmemek lazım",
+   "s": 364.88,
+   "e": 366.22
+  },
+  {
+   "m": "Eğer ekran karşısına çıkmakla ilgili",
+   "s": 366.22,
+   "e": 367.74
+  },
+  {
+   "m": "probleminiz yoksa telefonu karşınıza",
+   "s": 367.74,
+   "e": 369.44
+  },
+  {
+   "m": "alın ve anlatmaya başlayın",
+   "s": 369.44,
+   "e": 370.78
+  },
+  {
+   "m": "Her zaman en iyisi doğal olanıdır",
+   "s": 371.28,
+   "e": 373.52
+  },
+  {
+   "m": "Fazla ezberden kaçının, kurgudan kaçının",
+   "s": 373.94,
+   "e": 376.2
+  },
+  {
+   "m": "En doğal hâliyle, en yalın hâliyle ürününüzü",
+   "s": 376.68,
+   "e": 379.04
+  },
+  {
+   "m": "kendinizi anlatmaya odaklanın",
+   "s": 379.04,
+   "e": 380.3
+  },
+  {
+   "m": "Kamera karşısına geçemiyorsanız bugün",
+   "s": 380.3,
+   "e": 382.24
+  },
+  {
+   "m": "yüzünüzü kullanmadan da birçok",
+   "s": 382.64,
+   "e": 384.1
+  },
+  {
+   "m": "içerik üretebileceğiniz fırsat var",
+   "s": 384.1,
+   "e": 385.8
+  },
+  {
+   "m": "Hem ürününüze odaklı çekimler yapabilirsiniz",
+   "s": 386.22,
+   "e": 389.1
+  },
+  {
+   "m": "hem de yapay zekâ kullanımıyla",
+   "s": 389.54,
+   "e": 391.48
+  },
+  {
+   "m": "doğrudan telefonunuz",
+   "s": 391.48,
+   "e": 392.58
+  },
+  {
+   "m": "tabletiniz ya da bilgisayarınız",
+   "s": 392.58,
+   "e": 393.8
+  },
+  {
+   "m": "üzerinden de içerikler üretebilirsiniz",
+   "s": 393.8,
+   "e": 395.62
+  },
+  {
+   "m": "Claude son zamanlarda bunlarla ilgili revaçta",
+   "s": 395.62,
+   "e": 398.02
+  },
+  {
+   "m": "Bunun için Claude kullanabilirsiniz",
+   "s": 398.02,
+   "e": 399.46
+  },
+  {
+   "m": "Daha öncesinde de yine bunlar için Canva",
+   "s": 399.86,
+   "e": 401.74
+  },
+  {
+   "m": "CapCut, ElevenLabs gibi araçları kullanıyordum",
+   "s": 401.74,
+   "e": 405.06
+  },
+  {
+   "m": "Yine bunları da kullanabilirsiniz",
+   "s": 405.06,
+   "e": 406.64
+  },
+  {
+   "m": "Merdiven eğitim seviyenizin",
+   "s": 406.64,
+   "e": 408.02
+  },
+  {
+   "m": "ilk basamak eğitiminde",
+   "s": 408.02,
+   "e": 409.26
+  },
+  {
+   "m": "de Bu konulara detaylıca değiniyor olacağız",
+   "s": 409.26,
+   "e": 411.91
+  },
+  {
+   "m": "Canva, CapCut, ElevenLabs kullanarak",
+   "s": 411.91,
+   "e": 414.01
+  },
+  {
+   "m": "nasıl içerikler üretebilirsiniz",
+   "s": 414.01,
+   "e": 415.61
+  },
+  {
+   "m": "bunları anlatıyor olacağız",
+   "s": 416.01,
+   "e": 417.21
+  },
+  {
+   "m": "Eğer merdiven eğitim serimizle ilgili bilgi",
+   "s": 417.21,
+   "e": 419.01
+  },
+  {
+   "m": "almak isterseniz web sitemize göz atabilirsiniz",
+   "s": 419.01,
+   "e": 421.61
+  },
+  {
+   "m": "Altıncı adımımızda artık",
+   "s": 421.61,
+   "e": 422.73
+  },
+  {
+   "m": "sipariş noktasına yaklaştık",
+   "s": 422.73,
+   "e": 424.31
+  },
+  {
+   "m": "Doğru bir profil kurulumu oluşturduk",
+   "s": 424.31,
+   "e": 425.95
+  },
+  {
+   "m": "Doğru içerikleri paylaştık ve",
+   "s": 426.39,
+   "e": 427.97
+  },
+  {
+   "m": "kitleyi hesabımıza çekmeye",
+   "s": 428.67,
+   "e": 430.23
+  },
+  {
+   "m": "profilimize çekmeye başladık",
+   "s": 430.23,
+   "e": 431.77
+  },
+  {
+   "m": "Yani, aslında vitrinimize çekmeye başladık",
+   "s": 431.77,
+   "e": 433.89
+  },
+  {
+   "m": "Ama bu kitle dükkânımızdan içeri girdiğinde",
+   "s": 434.69,
+   "e": 437.13
+  },
+  {
+   "m": "ona nasıl hitap etmeliyiz, onunla nasıl doğru",
+   "s": 437.13,
+   "e": 439.63
+  },
+  {
+   "m": "iletişimi kurmalıyız",
+   "s": 439.63,
+   "e": 440.65
+  },
+  {
+   "m": "ve satışı nasıl kapatmalıyız?",
+   "s": 440.65,
+   "e": 443.17
+  },
+  {
+   "m": "Bizim için yine çok çok önemli bir nokta",
+   "s": 443.17,
+   "e": 445.19
+  },
+  {
+   "m": "Çalıştığımız birçok arkadaşın",
+   "s": 445.19,
+   "e": 446.63
+  },
+  {
+   "m": "da en çok takıldığı",
+   "s": 446.63,
+   "e": 447.63
+  },
+  {
+   "m": "noktanın bu nokta olduğunu söyleyebilirim",
+   "s": 447.63,
+   "e": 449.41
+  },
+  {
+   "m": "Müşteriyi bir satış görüşmesinin içerisine",
+   "s": 449.41,
+   "e": 451.53
+  },
+  {
+   "m": "çekiyormuş gibi görünmekten uzak durmamız lazım",
+   "s": 451.53,
+   "e": 453.73
+  },
+  {
+   "m": "Samimi, doğal bir iletişim kurmamız lazım",
+   "s": 454.21,
+   "e": 456.21
+  },
+  {
+   "m": "Tabii, samimi derken de dozu",
+   "s": 456.21,
+   "e": 458.21
+  },
+  {
+   "m": "kaçırmamak da önemli",
+   "s": 458.21,
+   "e": 459.43
+  },
+  {
+   "m": "Burada",
+   "s": 459.43,
+   "e": 459.71
+  },
+  {
+   "m": "hem resmî hem de samimiyeti kurabilecek",
+   "s": 460.65,
+   "e": 462.75
+  },
+  {
+   "m": "bir iletişim bizim için oldukça önemli",
+   "s": 462.75,
+   "e": 464.63
+  },
+  {
+   "m": "Bu aşamada mutlaka müşterimize sorular sorun",
+   "s": 464.63,
+   "e": 466.99
+  },
+  {
+   "m": "Sorularla ihtiyacı daha net bir şekilde ortaya",
+   "s": 467.41,
+   "e": 469.85
+  },
+  {
+   "m": "çıkaracağız ve kişiye ne kadar özel yardımcı",
+   "s": 469.85,
+   "e": 473.41
+  },
+  {
+   "m": "olabileceğimizi daha net anlatabiliyor olacağız",
+   "s": 473.41,
+   "e": 475.73
+  },
+  {
+   "m": "O yüzden mutlaka sorularla ilerlemeyi önceleyin",
+   "s": 476.17,
+   "e": 478.73
+  },
+  {
+   "m": "Yedinci adımımız da aslında altıncı",
+   "s": 478.73,
+   "e": 480.35
+  },
+  {
+   "m": "adımımızla doğrudan bağlantılı",
+   "s": 480.35,
+   "e": 482.23
+  },
+  {
+   "m": "Bir müşteri havuzu oluşturma aşaması",
+   "s": 482.23,
+   "e": 484.23
+  },
+  {
+   "m": "Kişiler ürünlerinizi satın almış olabilir",
+   "s": 485.01,
+   "e": 486.85
+  },
+  {
+   "m": "satın almamış da olabilir",
+   "s": 486.85,
+   "e": 488.11
+  },
+  {
+   "m": "Ancak size başvurduysa bununla",
+   "s": 488.77,
+   "e": 490.39
+  },
+  {
+   "m": "ilgili bir ihtiyacı olduğu çok açık",
+   "s": 490.39,
+   "e": 491.91
+  },
+  {
+   "m": "Dolayısıyla bir müşteri havuzu oluşturup",
+   "s": 492.69,
+   "e": 495.11
+  },
+  {
+   "m": "satın alanları tekrar satın almakla ilgili",
+   "s": 495.11,
+   "e": 497.57
+  },
+  {
+   "m": "satın almayanları da satın almakla ilgili",
+   "s": 497.57,
+   "e": 500.43
+  },
+  {
+   "m": "değerlendirebilmeniz için bir müşteri havuzu",
+   "s": 500.43,
+   "e": 502.73
+  },
+  {
+   "m": "oluşturmanız gerekiyor ve bu havuzu doğru",
+   "s": 502.73,
+   "e": 504.57
+  },
+  {
+   "m": "şekilde değerlendirmeniz gerekiyor",
+   "s": 504.57,
+   "e": 506.29
+  },
+  {
+   "m": "Bunun günümüzde WhatsApp marketing",
+   "s": 506.29,
+   "e": 508.43
+  },
+  {
+   "m": "mail marketing hatta SMS marketing",
+   "s": 508.43,
+   "e": 510.37
+  },
+  {
+   "m": "yollarıyla yapıldığını da görebiliyoruz",
+   "s": 510.37,
+   "e": 512.29
+  },
+  {
+   "m": "Siz bu noktada sizin için en kolay",
+   "s": 512.29,
+   "e": 513.79
+  },
+  {
+   "m": "olanı tercih edebilirsiniz",
+   "s": 513.79,
+   "e": 515.17
+  },
+  {
+   "m": "Ama mutlaka müşterilerinizle iletişimde kalın",
+   "s": 515.17,
+   "e": 517.57
+  },
+  {
+   "m": "Mutlaka bir müşteri havuzu oluşturun",
+   "s": 517.57,
+   "e": 519.41
+  },
+  {
+   "m": "Müşteriniz ilk anda almamış olabilir",
+   "s": 519.41,
+   "e": 521.31
+  },
+  {
+   "m": "satın alım yapmamış olabilir ama emin olun ürüne",
+   "s": 521.31,
+   "e": 524.49
+  },
+  {
+   "m": "ihtiyacı var ve sadece o an karar veremedi",
+   "s": 524.49,
+   "e": 527.07
+  },
+  {
+   "m": "Belki biraz zamana ihtiyacı var",
+   "s": 527.07,
+   "e": 528.61
+  },
+  {
+   "m": "Belki de satın alma duygusunu",
+   "s": 528.61,
+   "e": 530.47
+  },
+  {
+   "m": "harekete geçiremediniz",
+   "s": 530.47,
+   "e": 531.57
+  },
+  {
+   "m": "Dolayısıyla havuzda bu müşterilerinizi",
+   "s": 531.93,
+   "e": 533.75
+  },
+  {
+   "m": "değerlendirmeye devam ederseniz doğru zamanda",
+   "s": 533.75,
+   "e": 536.51
+  },
+  {
+   "m": "doğru şekilde satışı kapatabilirsiniz",
+   "s": 536.87,
+   "e": 538.989
+  },
+  {
+   "m": "Evet, sizi ilk siparişinize",
+   "s": 538.989,
+   "e": 540.81
+  },
+  {
+   "m": "götürecek yedi adımı konuştuk",
+   "s": 540.81,
+   "e": 542.33
+  },
+  {
+   "m": "Eğer bunun daha detaylı hâline ulaşmak",
+   "s": 542.33,
+   "e": 544.15
+  },
+  {
+   "m": "istiyorsanız web sitemizden ilk basamak",
+   "s": 544.15,
+   "e": 546.41
+  },
+  {
+   "m": "eğitimimizi inceleyebilirsiniz",
+   "s": 546.41,
+   "e": 547.77
+  },
+  {
+   "m": "İlk basamak eğitimi, merdiven eğitim serisinin",
+   "s": 548.19,
+   "e": 550.75
+  },
+  {
+   "m": "ilk etabı ve buradaki amacımız hiç sosyal medya",
+   "s": 550.75,
+   "e": 553.63
+  },
+  {
+   "m": "kullanmayı bilmeyen birinin bile ilk siparişine",
+   "s": 553.63,
+   "e": 556.49
+  },
+  {
+   "m": "kadar olan sürecini eğitimlerle destekliyor",
+   "s": 556.49,
+   "e": 559.07
+  },
+  {
+   "m": "Beni izlediğiniz için teşekkür ederim",
+   "s": 559.07,
+   "e": 560.75
+  },
+  {
+   "m": "Bu gibi faydalı bilgiler için",
+   "s": 560.75,
+   "e": 562.19
+  },
+  {
+   "m": "kanalımıza abone olmayı unutmayın",
+   "s": 562.19,
+   "e": 563.77
+  },
+  {
+   "m": "Görüşmek üzere, hoşça kalın",
+   "s": 564.23,
+   "e": 565.53
+  }
+ ],
+ "olaylar": [
+  {
+   "tip": "altbant",
+   "ad": "Berkay Işık",
+   "unvan": "Etkileşim Sihirbazı",
+   "s": 0.14,
+   "son": 11.15
+  },
+  {
+   "tip": "panel",
+   "cesit": "yol",
+   "baslik": "İlk siparişe giden 7 adım",
+   "ogeler": [
+    {
+     "metin": "Ürün",
+     "s": 12.2
+    },
+    {
+     "metin": "Profil",
+     "s": 12.52
+    },
+    {
+     "metin": "Bağlantı",
+     "s": 12.84
+    },
+    {
+     "metin": "Ne paylaşılır",
+     "s": 13.16
+    },
+    {
+     "metin": "Nasıl üretilir",
+     "s": 13.48
+    },
+    {
+     "metin": "Mesaj",
+     "s": 13.8
+    },
+    {
+     "metin": "Havuz",
+     "s": 14.12
+    }
+   ],
+   "x0": 250,
+   "x1": 1670,
+   "yazi": 28,
+   "sonIkon": false,
+   "s": 11.5,
+   "son": 14.79
+  },
+  {
+   "tip": "liste",
+   "taraf": "sag",
+   "baslik": "Ürün seçimi",
+   "ogeler": [
+    {
+     "metin": "Herkes satıyor diye seçme",
+     "s": 24.44
+    },
+    {
+     "metin": "Rekabetin yüksek olduğu yerden uzak dur",
+     "s": 33.08
+    }
+   ],
+   "alt": "1. adım",
+   "s": 15.14,
+   "son": 50.68
+  },
+  {
+   "tip": "liste",
+   "taraf": "sol",
+   "baslik": "Doğru ürün",
+   "ogeler": [
+    {
+     "metin": "Niş bir ürün",
+     "s": 58.4
+    },
+    {
+     "metin": "Anlatılabilir, videoya dönüşür",
+     "s": 73.24
+    },
+    {
+     "metin": "Tekrar tekrar alınır",
+     "s": 84.34
+    }
+   ],
+   "tikli": true,
+   "alt": "1. adım",
+   "s": 58.3,
+   "son": 95.33
+  },
+  {
+   "tip": "panel",
+   "cesit": "yol",
+   "baslik": "2. adım: Profil",
+   "ogeler": [
+    {
+     "metin": "Ürün",
+     "s": 0
+    },
+    {
+     "metin": "Profil",
+     "s": 96.48
+    },
+    {
+     "metin": "Bağlantı",
+     "s": 99999
+    },
+    {
+     "metin": "Ne paylaşılır",
+     "s": 99999
+    },
+    {
+     "metin": "Nasıl üretilir",
+     "s": 99999
+    },
+    {
+     "metin": "Mesaj",
+     "s": 99999
+    },
+    {
+     "metin": "Havuz",
+     "s": 99999
+    }
+   ],
+   "x0": 250,
+   "x1": 1670,
+   "yazi": 28,
+   "sonIkon": false,
+   "s": 95.68,
+   "son": 99.48
+  },
+  {
+   "tip": "liste",
+   "taraf": "sag",
+   "baslik": "Profilin vitrini",
+   "ogeler": [
+    {
+     "metin": "Profil fotoğrafı",
+     "s": 117.52
+    },
+    {
+     "metin": "Kullanıcı adı",
+     "s": 118.9
+    },
+    {
+     "metin": "İsim",
+     "s": 120.36
+    },
+    {
+     "metin": "Öne çıkanlar",
+     "s": 121.22
+    },
+    {
+     "metin": "Biyografi",
+     "s": 122.9
+    },
+    {
+     "metin": "Sabitlenen içerikler",
+     "s": 126.2
+    }
+   ],
+   "alt": "2. adım",
+   "s": 115.12,
+   "son": 140.69
+  },
+  {
+   "tip": "liste",
+   "taraf": "sol",
+   "baslik": "Ad, isim, fotoğraf",
+   "ogeler": [
+    {
+     "metin": "Kullanıcı adında nokta, alt tire yok",
+     "s": 143.78
+    },
+    {
+     "metin": "İsimde adın + ne sattığın",
+     "s": 159.52
+    },
+    {
+     "metin": "Kişisel marka öne çıkıyor",
+     "s": 167.7
+    },
+    {
+     "metin": "Net, iyi çekilmiş bir fotoğraf",
+     "s": 190.04
+    }
+   ],
+   "alt": "2. adım",
+   "s": 141.04,
+   "son": 195.95
+  },
+  {
+   "tip": "liste",
+   "taraf": "sag",
+   "baslik": "Öne çıkanlar ve sabitlenenler",
+   "ogeler": [
+    {
+     "metin": "Öne çıkan: en çok sorulan sorular",
+     "s": 209.06
+    },
+    {
+     "metin": "Sabitle: seni tanıtan içerik",
+     "s": 217.82
+    },
+    {
+     "metin": "Ürününü tanıtan içerik",
+     "s": 220.72
+    },
+    {
+     "metin": "Bağ kuran içerik",
+     "s": 225.04
+    }
+   ],
+   "alt": "2. adım",
+   "s": 196.3,
+   "son": 227.33
+  },
+  {
+   "tip": "liste",
+   "taraf": "sol",
+   "baslik": "Biyografi",
+   "ogeler": [
+    {
+     "metin": "Neyi amaçladığın",
+     "s": 232.28
+    },
+    {
+     "metin": "Ne sunduğun",
+     "s": 233.52
+    },
+    {
+     "metin": "Kim olduğun",
+     "s": 235.24
+    },
+    {
+     "metin": "Nasıl sunduğun",
+     "s": 236.38
+    },
+    {
+     "metin": "Kısa, sade, doğal",
+     "s": 241.06
+    }
+   ],
+   "alt": "2. adım",
+   "tikli": true,
+   "s": 227.68,
+   "son": 244.87
+  },
+  {
+   "tip": "panel",
+   "cesit": "yol",
+   "baslik": "3. adım: Bağlantı",
+   "ogeler": [
+    {
+     "metin": "Ürün",
+     "s": 0
+    },
+    {
+     "metin": "Profil",
+     "s": 0
+    },
+    {
+     "metin": "Bağlantı",
+     "s": 246.02
+    },
+    {
+     "metin": "Ne paylaşılır",
+     "s": 99999
+    },
+    {
+     "metin": "Nasıl üretilir",
+     "s": 99999
+    },
+    {
+     "metin": "Mesaj",
+     "s": 99999
+    },
+    {
+     "metin": "Havuz",
+     "s": 99999
+    }
+   ],
+   "x0": 250,
+   "x1": 1670,
+   "yazi": 28,
+   "sonIkon": false,
+   "s": 245.22,
+   "son": 249.02
+  },
+  {
+   "tip": "liste",
+   "taraf": "sag",
+   "baslik": "Tek bağlantı",
+   "ogeler": [
+    {
+     "metin": "Yönlendirme sitesi",
+     "s": 254.32
+    },
+    {
+     "metin": "YouTube kanalın",
+     "s": 258.28
+    },
+    {
+     "metin": "Mağazan: müşteri kaybolmamalı",
+     "s": 271.3
+    },
+    {
+     "metin": "Adım adım satın almaya götürmeli",
+     "s": 281.48
+    }
+   ],
+   "alt": "3. adım",
+   "s": 250.38,
+   "son": 291.73
+  },
+  {
+   "tip": "panel",
+   "cesit": "yol",
+   "baslik": "4. adım: Ne paylaşacaksın",
+   "ogeler": [
+    {
+     "metin": "Ürün",
+     "s": 0
+    },
+    {
+     "metin": "Profil",
+     "s": 0
+    },
+    {
+     "metin": "Bağlantı",
+     "s": 0
+    },
+    {
+     "metin": "Ne paylaşılır",
+     "s": 292.88
+    },
+    {
+     "metin": "Nasıl üretilir",
+     "s": 99999
+    },
+    {
+     "metin": "Mesaj",
+     "s": 99999
+    },
+    {
+     "metin": "Havuz",
+     "s": 99999
+    }
+   ],
+   "x0": 250,
+   "x1": 1670,
+   "yazi": 28,
+   "sonIkon": false,
+   "s": 292.08,
+   "son": 294.97
+  },
+  {
+   "tip": "liste",
+   "taraf": "sol",
+   "baslik": "İçeriği amacına göre ayır",
+   "ogeler": [
+    {
+     "metin": "Her içerik satış getirmez",
+     "s": 300.3
+    },
+    {
+     "metin": "Her içerik takipçi getirmez",
+     "s": 301.9
+    },
+    {
+     "metin": "Her içerik izlenme getirmez",
+     "s": 303.62
+    },
+    {
+     "metin": "Her içerik etkileşim getirmez",
+     "s": 305.84
+    }
+   ],
+   "alt": "4. adım",
+   "s": 295.32,
+   "son": 332.59
+  },
+  {
+   "tip": "rakam",
+   "taraf": "sag",
+   "baslik": "Süreklilik",
+   "alt": "4. adım",
+   "ogeler": [
+    {
+     "metin": "30–60",
+     "alt": "gün boyunca her gün paylaş",
+     "s": 334.4
+    }
+   ],
+   "s": 332.94,
+   "son": 346.41
+  },
+  {
+   "tip": "panel",
+   "cesit": "yol",
+   "baslik": "5. adım: Nasıl üreteceksin",
+   "ogeler": [
+    {
+     "metin": "Ürün",
+     "s": 0
+    },
+    {
+     "metin": "Profil",
+     "s": 0
+    },
+    {
+     "metin": "Bağlantı",
+     "s": 0
+    },
+    {
+     "metin": "Ne paylaşılır",
+     "s": 0
+    },
+    {
+     "metin": "Nasıl üretilir",
+     "s": 347.56
+    },
+    {
+     "metin": "Mesaj",
+     "s": 99999
+    },
+    {
+     "metin": "Havuz",
+     "s": 99999
+    }
+   ],
+   "x0": 250,
+   "x1": 1670,
+   "yazi": 28,
+   "sonIkon": false,
+   "s": 346.76,
+   "son": 350.56
+  },
+  {
+   "tip": "liste",
+   "taraf": "sag",
+   "baslik": "Kameraya çıkıyorsan",
+   "ogeler": [
+    {
+     "metin": "Telefonu al, anlatmaya başla",
+     "s": 368.48
+    },
+    {
+     "metin": "En iyisi doğal olanı",
+     "s": 372.66
+    },
+    {
+     "metin": "Ezber ve kurgu yok",
+     "s": 374.18
+    }
+   ],
+   "alt": "5. adım",
+   "s": 366.02,
+   "son": 379.75
+  },
+  {
+   "tip": "liste",
+   "taraf": "sol",
+   "baslik": "Yüz göstermeden",
+   "ogeler": [
+    {
+     "metin": "Ürün odaklı çekimler",
+     "s": 386.58
+    },
+    {
+     "metin": "Yapay zekâ araçları",
+     "s": 389.96
+    },
+    {
+     "metin": "Canva, CapCut, ElevenLabs",
+     "s": 401.16
+    }
+   ],
+   "alt": "5. adım",
+   "tikli": true,
+   "s": 380.1,
+   "son": 407.08
+  },
+  {
+   "tip": "panel",
+   "cesit": "yol",
+   "baslik": "6. adım: Mesajdan siparişe",
+   "ogeler": [
+    {
+     "metin": "Ürün",
+     "s": 0
+    },
+    {
+     "metin": "Profil",
+     "s": 0
+    },
+    {
+     "metin": "Bağlantı",
+     "s": 0
+    },
+    {
+     "metin": "Ne paylaşılır",
+     "s": 0
+    },
+    {
+     "metin": "Nasıl üretilir",
+     "s": 0
+    },
+    {
+     "metin": "Mesaj",
+     "s": 422.21
+    },
+    {
+     "metin": "Havuz",
+     "s": 99999
+    }
+   ],
+   "x0": 250,
+   "x1": 1670,
+   "yazi": 28,
+   "sonIkon": false,
+   "s": 421.41,
+   "son": 425.21
+  },
+  {
+   "tip": "liste",
+   "taraf": "sag",
+   "baslik": "Gelen müşteriyle konuşmak",
+   "ogeler": [
+    {
+     "metin": "Satış görüşmesi gibi görünme",
+     "s": 452.09
+    },
+    {
+     "metin": "Samimi ama dozunda",
+     "s": 457.87
+    },
+    {
+     "metin": "Sorularla ihtiyacı ortaya çıkar",
+     "s": 467.31
+    }
+   ],
+   "alt": "6. adım",
+   "s": 449.21,
+   "son": 478.18
+  },
+  {
+   "tip": "panel",
+   "cesit": "yol",
+   "baslik": "7. adım: Müşteri havuzu",
+   "ogeler": [
+    {
+     "metin": "Ürün",
+     "s": 0
+    },
+    {
+     "metin": "Profil",
+     "s": 0
+    },
+    {
+     "metin": "Bağlantı",
+     "s": 0
+    },
+    {
+     "metin": "Ne paylaşılır",
+     "s": 0
+    },
+    {
+     "metin": "Nasıl üretilir",
+     "s": 0
+    },
+    {
+     "metin": "Mesaj",
+     "s": 0
+    },
+    {
+     "metin": "Havuz",
+     "s": 479.33
+    }
+   ],
+   "x0": 250,
+   "x1": 1670,
+   "yazi": 28,
+   "sonIkon": false,
+   "s": 478.53,
+   "son": 482.33
+  },
+  {
+   "tip": "liste",
+   "taraf": "sol",
+   "baslik": "Müşteri havuzu",
+   "ogeler": [
+    {
+     "metin": "Alanlara tekrar sat",
+     "s": 495.01
+    },
+    {
+     "metin": "Almayanları doğru zamanda kazan",
+     "s": 497.47
+    },
+    {
+     "metin": "WhatsApp, e-posta ya da SMS",
+     "s": 507.21
+    },
+    {
+     "metin": "Bugün almadıysa yarın alır",
+     "s": 525.57
+    }
+   ],
+   "alt": "7. adım",
+   "s": 484.81,
+   "son": 538.439
+  },
+  {
+   "tip": "liste",
+   "taraf": "sag",
+   "baslik": "İlk Basamak eğitimi",
+   "ogeler": [
+    {
+     "metin": "7 adımın detaylı hâli",
+     "s": 542.71
+    },
+    {
+     "metin": "Link açıklamada",
+     "s": 544.69
+    },
+    {
+     "metin": "Sıfırdan ilk siparişe kadar",
+     "s": 555.55
+    }
+   ],
+   "alt": "Merdiven eğitim serisi",
+   "s": 538.789,
+   "son": 559.61
+  }
+ ],
+ "temel": [
+  {
+   "t": 0.0,
+   "mod": "genis"
+  },
+  {
+   "t": 22.35,
+   "mod": "yakin"
+  },
+  {
+   "t": 97.65,
+   "mod": "genis"
+  },
+  {
+   "t": 247.95,
+   "mod": "yakin"
+  },
+  {
+   "t": 348.07,
+   "mod": "genis"
+  },
+  {
+   "t": 434.86,
+   "mod": "yakin"
+  },
+  {
+   "t": 506.24,
+   "mod": "genis"
+  }
+ ],
+ "kamera": [
+  {
+   "s": 14.79,
+   "e": 50.68,
+   "mod": "kisi_sol"
+  },
+  {
+   "s": 57.95,
+   "e": 95.33,
+   "mod": "kisi_sag"
+  },
+  {
+   "s": 114.77,
+   "e": 140.69,
+   "mod": "kisi_sol"
+  },
+  {
+   "s": 140.69,
+   "e": 195.95,
+   "mod": "kisi_sag"
+  },
+  {
+   "s": 195.95,
+   "e": 227.33,
+   "mod": "kisi_sol"
+  },
+  {
+   "s": 227.33,
+   "e": 244.87,
+   "mod": "kisi_sag"
+  },
+  {
+   "s": 250.03,
+   "e": 291.73,
+   "mod": "kisi_sol"
+  },
+  {
+   "s": 294.97,
+   "e": 332.59,
+   "mod": "kisi_sag"
+  },
+  {
+   "s": 332.59,
+   "e": 346.41,
+   "mod": "kisi_sol"
+  },
+  {
+   "s": 365.67,
+   "e": 379.75,
+   "mod": "kisi_sol"
+  },
+  {
+   "s": 379.75,
+   "e": 407.08,
+   "mod": "kisi_sag"
+  },
+  {
+   "s": 448.86,
+   "e": 478.18,
+   "mod": "kisi_sol"
+  },
+  {
+   "s": 484.46,
+   "e": 538.439,
+   "mod": "kisi_sag"
+  },
+  {
+   "s": 538.439,
+   "e": 559.61,
+   "mod": "kisi_sol"
+  }
+ ],
+ "toplamKare": 16968,
+ "muzik": null,
+ "muzikSes": 0.05
+}

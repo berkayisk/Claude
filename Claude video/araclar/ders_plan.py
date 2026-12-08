@@ -172,6 +172,10 @@ for o in AYAR["olaylar"]:
     else: son = s + o.pop("sure", 4.0)
     o["s"] = round(max(0, s), 3); o["son"] = round(min(TOPLAM / FPS, son), 3)
     olaylar.append(o)
+# çakışma: bir olay bitmeden sonraki başlamasın (aralarında en az 0.35 sn)
+olaylar.sort(key=lambda o: o["s"])
+for a, b in zip(olaylar, olaylar[1:]):
+    if b["s"] < a["son"] + 0.35: a["son"] = round(max(a["s"] + 1.0, b["s"] - 0.35), 3)
 
 # ---------- kamera ----------
 # temel planlar ifadelere bağlı; yan kart olan olaylarda kamera kartın karşı tarafına kayar

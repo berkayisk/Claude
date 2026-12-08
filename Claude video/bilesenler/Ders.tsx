@@ -240,7 +240,7 @@ const AltBant: React.FC<{ o: Olay; f: number; v: DersVeri }> = ({ o, f, v }) => 
 const PanelYol: React.FC<{ o: Olay; f: number }> = ({ o, f }) => {
   const og = o.ogeler ?? [];
   const aktif = sonAktif(f, og);
-  const x0 = 420, x1 = 1500, y = 600;
+  const x0 = o.x0 ?? 420, x1 = o.x1 ?? 1500, y = 600; // 7+ düğümde x0/x1 genişletilir
   const adim = (x1 - x0) / Math.max(1, og.length - 1);
   // çizgi, aktif düğüme kadar dolar (yumuşak)
   const hedefler = og.map((x) => x.s ?? o.s);
@@ -254,7 +254,7 @@ const PanelYol: React.FC<{ o: Olay; f: number }> = ({ o, f }) => {
       {og.map((x, i) => {
         const g = ogeGor(f, x.s);
         const ak = i <= aktif && g > 0.5;
-        const son = i === og.length - 1;
+        const son = i === og.length - 1 && o.sonIkon !== false;
         return (
           <div key={i} style={{ position: "absolute", left: x0 + adim * i - 160, top: y - 46, width: 320, textAlign: "center", opacity: 0.35 + 0.65 * g }}>
             <div style={{ width: 92, height: 92, borderRadius: 46, margin: "0 auto", background: ak ? SARI : "#15181f", border: `3px solid ${ak ? SARI : "rgba(255,255,255,0.25)"}`,
@@ -266,7 +266,7 @@ const PanelYol: React.FC<{ o: Olay; f: number }> = ({ o, f }) => {
                 <span style={{ fontFamily: ANTON, fontSize: 42, color: ak ? "#111" : "#fff" }}>{i + 1}</span>
               )}
             </div>
-            <div style={{ fontFamily: INTER, fontWeight: 800, fontSize: 34, color: ak ? "#fff" : SOLUK, marginTop: 22 }}>{x.metin}</div>
+            <div style={{ fontFamily: INTER, fontWeight: 800, fontSize: o.yazi ?? 34, color: ak ? "#fff" : SOLUK, marginTop: 22 }}>{x.metin}</div>
           </div>
         );
       })}
