@@ -27,7 +27,9 @@ Bu klasör sadece kodla video üretmek içindir (Remotion + FFmpeg).
 - **Kanal öğeleri** (İlk Ağızdan videosundan, `bilesenler/AboneOl.tsx`): `ders_ayar.json` → `"kanal": {"aboneOl": [...], "instagram": [...]}`.
   Abone Ol: girişten sonra ilk boşlukta bir kez + sonda "abone olmayı unutmayın" anında; x≈1490 y≈110 (yüzün sağı).
   Instagram etiketi `sifirdansatisa`, sonda sol üst. Profil foto `marka/sifirdan-satisa/berkay-isik-profil.png` → girdiler/.
-  Jenerik / bitiş ekranı mp4'leri depoda yok (gitignore); kullanıcıdan gelirse eklenir.
+  Jenerik + bitiş ekranı: `KanalVideo` sarmalayıcısı (Ders.tsx), kompozisyon `YouTube` (Root.tsx'te). Jenerik başa (2 sn),
+  bitiş ekranı sona (9.5 sn) eklenir, video kesilmez. mp4'ler `marka/sifirdan-satisa/` içinde ama gitignore'da:
+  yeni oturumda yoksa kullanıcıdan iste, sonra projenin girdiler/ klasörüne kopyala.
 
 ## Senaryo
 - Senaryo/metin işleri `/senarist` yeteneğiyle (`/home/user/Claude/.claude/skills/senarist/SKILL.md`); dizi kitapları `seriler/<dizi>/SERI.md`.

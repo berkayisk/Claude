@@ -451,3 +451,29 @@ export const Ders: React.FC<{ v: DersVeri; harita?: HaritaVeri }> = ({ v, harita
     </AbsoluteFill>
   );
 };
+
+// Sıfırdan Satışa YouTube sarmalayıcısı: kanal jeneriği (başta) + video + bitiş ekranı (sonda).
+// Videonun kendisi kesilmez; jenerik öne, bitiş ekranı arkaya eklenir (kısa crossfade'lerle).
+export const KANAL = { jenerik: 58, jenerikGecis: 8, bitis: 284, bitisGecis: 12 };
+export const kanalToplamKare = (v: DersVeri) => KANAL.jenerik - KANAL.jenerikGecis + v.toplamKare - KANAL.bitisGecis + KANAL.bitis;
+const KanalSolma: React.FC<{ giris?: number; cikis?: number; sure: number; children: React.ReactNode }> = ({ giris = 0, cikis = 0, sure, children }) => {
+  const f = useCurrentFrame();
+  const a = giris ? interpolate(f, [0, giris], [0, 1], clamp) : 1;
+  const b = cikis ? interpolate(f, [sure - cikis, sure], [1, 0], clamp) : 1;
+  return <AbsoluteFill style={{ opacity: Math.min(a, b) }}>{children}</AbsoluteFill>;
+};
+export const KanalVideo: React.FC<{ v: DersVeri; harita?: HaritaVeri }> = ({ v, harita }) => {
+  const bas = KANAL.jenerik - KANAL.jenerikGecis;
+  const bitisBas = bas + v.toplamKare - KANAL.bitisGecis;
+  return (
+    <AbsoluteFill style={{ background: "#000" }}>
+      <Sequence from={bas} durationInFrames={v.toplamKare}><Ders v={v} harita={harita} /></Sequence>
+      <Sequence from={0} durationInFrames={KANAL.jenerik}>
+        <KanalSolma cikis={KANAL.jenerikGecis} sure={KANAL.jenerik}><OffthreadVideo src={staticFile("kanal-jenerigi-2sn.mp4")} /></KanalSolma>
+      </Sequence>
+      <Sequence from={bitisBas} durationInFrames={KANAL.bitis}>
+        <KanalSolma giris={KANAL.bitisGecis} sure={KANAL.bitis}><OffthreadVideo src={staticFile("bitis-ekrani-9sn.mp4")} /></KanalSolma>
+      </Sequence>
+    </AbsoluteFill>
+  );
+};
