@@ -4,7 +4,8 @@ import { RENK, FONT } from "./marka";
 
 // Turuncu "▶ ABONE OL" butonu, üstünden sunucu fotoğrafı iner, butona "tıklanır".
 // x: butonun yatay merkezi (varsayılan ekran ortası). Yakın planda konuşmacının olmadığı tarafa kaydır.
-export const AboneOl: React.FC<{ foto: string; sure: number; x?: number; y?: number }> = ({ foto, sure, x = 960, y = 120 }) => {
+// k: sadece butonun ölçeği (1 = İlk Ağızdan boyutu); fotoğraf aynı kalır.
+export const AboneOl: React.FC<{ foto: string; sure: number; x?: number; y?: number; k?: number }> = ({ foto, sure, x = 960, y = 120, k = 1 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const giris = spring({ frame, fps, config: { damping: 12, stiffness: 140 } });
@@ -24,19 +25,19 @@ export const AboneOl: React.FC<{ foto: string; sure: number; x?: number; y?: num
         </div>
         <div
           style={{
-            marginTop: 18,
+            marginTop: 18 * k,
             transform: `scale(${olcek})`,
             background: basili ? "#6B6B6B" : RENK.turuncuButon,
-            borderRadius: 18,
-            padding: "18px 44px 18px 34px",
+            borderRadius: 18 * k,
+            padding: `${18 * k}px ${44 * k}px ${18 * k}px ${34 * k}px`,
             display: "flex",
             alignItems: "center",
-            gap: 22,
+            gap: 22 * k,
             boxShadow: "0 10px 30px rgba(0,0,0,0.45)",
           }}
         >
-          <div style={{ width: 0, height: 0, borderTop: "30px solid transparent", borderBottom: "30px solid transparent", borderLeft: `48px solid ${RENK.krem}` }} />
-          <span style={{ fontFamily: FONT.metin, fontWeight: 800, fontSize: 76, color: RENK.krem, letterSpacing: 1, whiteSpace: "nowrap" }}>{basili ? "ABONE OLUNDU" : "ABONE OL"}</span>
+          <div style={{ width: 0, height: 0, borderTop: `${30 * k}px solid transparent`, borderBottom: `${30 * k}px solid transparent`, borderLeft: `${48 * k}px solid ${RENK.krem}` }} />
+          <span style={{ fontFamily: FONT.metin, fontWeight: 800, fontSize: 76 * k, color: RENK.krem, letterSpacing: 1, whiteSpace: "nowrap" }}>{basili ? "ABONE OLUNDU" : "ABONE OL"}</span>
         </div>
       </div>
     </AbsoluteFill>
