@@ -21,7 +21,7 @@ sec = sys.argv[1:]
 for k in K:
     if sec and str(k['no']) not in sec: continue
     if 'r_sonum' in dir(): del r_sonum
-    src = f"kisisel/dekupe/{k['slug']}.png"
+    src = k.get('dekupe') or f"kisisel/dekupe/{k['slug']}.png"
     f, top, (w, h) = yuz(src)
     im = Image.open(src).convert('RGBA'); a = np.array(im)[..., 3]
     s = np.sqrt((GOZ_M / f['gozmesafe']) * (YUZ_H / f['h']))
@@ -33,6 +33,7 @@ for k in K:
         s2 = max(s, (BOT + 4 - gy) / (h - f['gozy']))           # yetmezse göz noktası etrafında büyüt
         ox = GX - f['gozx'] * s2; oy = gy - f['gozy'] * s2; s = s2
     ppi = 300 / (s * 96 / 300 * 0 + 1) if False else (min(w, h) and 300 * (1 / s))  # kaynak px başına kart px → efektif ppi
+    ox += k.get('x_kaydir', 0)                         # elle yatay ince ayar
     lay = Image.new('RGBA', (1134 * X2, (BOT - TOP) * X2), (0, 0, 0, 0))
     big = im.resize((max(1, round(w * s * X2)), max(1, round(h * s * X2))), Image.LANCZOS)
     lay.alpha_composite(big, (round(ox * X2), round((oy - TOP) * X2))) if ox >= 0 and oy >= TOP else lay.paste(big, (round(ox * X2), round((oy - TOP) * X2)), big)
