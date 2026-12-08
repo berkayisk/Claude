@@ -95,18 +95,24 @@
    "tarih": "2026-12-07",
    "reels": "Yılbaşı sezonunda satıcının yaptığı 3 hata",
    "karusel": "Ürün fotoğrafının 6 kuralı",
-   "durum": "onaylandi",
+   "durum": "paylasildi",
    "proje": "projeler/2026-12-07_g07-yilbasi-hatalar",
    "klasor": "yayin/2026-12-07",
-   "karusel_media_id": "18007195170001352",
-   "not_": "Reels Windsor'da zaman aşımı; durum belirsiz, kullanıcı profilden kontrol edecek"
+   "karusel_media_id": "17960881947282550",
+   "reels_media_id": "17957968659342719",
+   "reels_link": "https://www.instagram.com/reel/DgpzAg1u-xO/",
+   "reels_yorum_id": "17894376558652835",
+   "karusel_link": "https://www.instagram.com/p/DgpuHC8iHeU/",
+   "not_": "AI etiketsiz paylaşıldı (kural 7 Aralık akşamı geldi)"
   },
   {
    "gun": 8,
    "tarih": "2026-12-08",
    "reels": "Zappos: iadeyi silaha çeviren şirket",
    "karusel": null,
-   "durum": "plan"
+   "durum": "uretildi",
+   "proje": "projeler/2026-12-08_g08-zappos",
+   "klasor": "yayin/2026-12-08"
   },
   {
    "gun": 9,

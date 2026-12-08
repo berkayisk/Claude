@@ -1,0 +1,61 @@
+{
+ "vo": [
+  {
+   "k": "n1",
+   "metin": "Bir şirket iadeyi bedava yaptı ve milyar dolarlık oldu.",
+   "bas": 0.12,
+   "son": 2.976
+  },
+  {
+   "k": "n2",
+   "metin": "Zappos internetten ayakkabı satıyordu. Korku belliydi: ya ayağıma olmazsa?",
+   "bas": 3.126,
+   "son": 7.646
+  },
+  {
+   "k": "n3",
+   "metin": "Çözüm: ücretsiz kargo ve 365 gün içinde ücretsiz iade.",
+   "bas": 7.766,
+   "son": 12.482
+  },
+  {
+   "k": "n4",
+   "metin": "Müşteri iki numara alıp olmayanı geri gönderebiliyordu.",
+   "bas": 12.602,
+   "son": 15.088
+  },
+  {
+   "k": "n5",
+   "metin": "Müşteri hizmetleri de efsane oldu: bir görüşme 10 saat 43 dakika sürdü.",
+   "bas": 15.238,
+   "son": 19.538
+  },
+  {
+   "k": "n6",
+   "metin": "2009'da Amazon, Zappos'u yaklaşık 1,2 milyar dolara satın aldı.",
+   "bas": 19.688,
+   "son": 23.903
+  },
+  {
+   "k": "n7",
+   "metin": "Ders şu: kolay iade bir masraf değil, güven yatırımıdır.",
+   "bas": 24.103,
+   "son": 27.36
+  },
+  {
+   "k": "n8",
+   "metin": "Senin iade sürecin kaç adım? Yorumlara yaz.",
+   "bas": 27.61,
+   "son": 30.077
+  },
+  {
+   "k": "n9",
+   "metin": "E-ticaretin perde arkası için, beni de takip et.",
+   "bas": 30.277,
+   "son": 32.952
+  }
+ ],
+ "bitis": 33.65,
+ "ses": "ses.wav",
+ "takipTik": 32.4
+}
