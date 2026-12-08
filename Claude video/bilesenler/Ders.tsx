@@ -105,7 +105,7 @@ const Kart: React.FC<{ o: Olay; f: number; children: React.ReactNode; genislik?:
 const Baslik: React.FC<{ ust?: string; metin?: string }> = ({ ust, metin }) => (
   <>
     {ust && <div style={{ fontFamily: INTER, fontWeight: 800, fontSize: 18, letterSpacing: 3, color: SARI, textTransform: "uppercase", marginBottom: 8 }}>{ust}</div>}
-    {metin && <div style={{ fontFamily: ANTON, fontSize: 56, lineHeight: 1.05, color: "#fff", textTransform: "uppercase", letterSpacing: 0.5, marginBottom: 26 }}>{metin}</div>}
+    {metin && <div style={{ fontFamily: ANTON, fontSize: 56, lineHeight: 1.18, color: "#fff", textTransform: "uppercase", letterSpacing: 0.5, marginBottom: 22 }}>{metin}</div>}
   </>
 );
 
@@ -379,7 +379,7 @@ export const Ders: React.FC<{ v: DersVeri; harita?: HaritaVeri }> = ({ v, harita
   const genelBlur = (1 - ac) * 10 + pg * 18 + bg * 22;
 
   return (
-    <AbsoluteFill style={{ background: "#000" }}>
+    <AbsoluteFill lang="tr" style={{ background: "#000" }}>
       <AbsoluteFill style={{ opacity: ac * kapa }}>
         <AbsoluteFill style={{ filter: genelBlur > 0.05 ? `blur(${genelBlur}px)` : undefined, transform: `scale(${1 + (1 - ac) * 0.04})` }}>
           <AbsoluteFill style={{ transformOrigin: "0 0", transform: `translate(${txc}px, ${tyc}px) scale(${z})` }}>
