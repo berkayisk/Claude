@@ -1,0 +1,750 @@
+{
+ "kod": "İB-1.2",
+ "baslik": "Müşterini tanı",
+ "seri": "İlk Basamak",
+ "etiket": null,
+ "video": "derin_1440.mp4",
+ "yuz": [
+  970,
+  460
+ ],
+ "parcalar": [
+  {
+   "bas": 0,
+   "kare": 5659,
+   "tl": 0
+  }
+ ],
+ "altyazi": [
+  {
+   "m": "Birinci modülün ikinci bölümündeyiz",
+   "s": 0.16,
+   "e": 1.8
+  },
+  {
+   "m": "Biraz daha vurucu girmek istiyorum bu bölüme",
+   "s": 1.8,
+   "e": 3.74
+  },
+  {
+   "m": "Herkes alır diyen kimseye satamaz",
+   "s": 4.24,
+   "e": 6.56
+  },
+  {
+   "m": "Bunu kesinlikle aklınızdan çıkarmayın",
+   "s": 6.56,
+   "e": 8.5
+  },
+  {
+   "m": "Ürününüzün bir hedef kitlesi var",
+   "s": 8.94,
+   "e": 10.8
+  },
+  {
+   "m": "Mutlaka var",
+   "s": 10.8,
+   "e": 11.58
+  },
+  {
+   "m": "Evet, daha genel bir hedef kitleye",
+   "s": 11.96,
+   "e": 13.38
+  },
+  {
+   "m": "hitap ediyor olabilirsiniz",
+   "s": 13.38,
+   "e": 14.76
+  },
+  {
+   "m": "Ama",
+   "s": 14.76,
+   "e": 14.96
+  },
+  {
+   "m": "bu hedef kitle arasında sizin ürününüzü daha",
+   "s": 16.1,
+   "e": 18.88
+  },
+  {
+   "m": "çok kullanacak olan belirli bir kitle olacak",
+   "s": 18.88,
+   "e": 20.9
+  },
+  {
+   "m": "O kitleyi mutlaka tanımalıyız",
+   "s": 20.9,
+   "e": 22.44
+  },
+  {
+   "m": "Mutlaka net şekilde belirlemeliyiz",
+   "s": 22.8,
+   "e": 24.9
+  },
+  {
+   "m": "Çünkü biz içeriklerimizi, ürettiğimiz şeyleri",
+   "s": 24.9,
+   "e": 27.22
+  },
+  {
+   "m": "hatta web sitemizin dizaynını",
+   "s": 27.82,
+   "e": 29.34
+  },
+  {
+   "m": "dahi o kitleye göre yapacağız",
+   "s": 29.34,
+   "e": 31.46
+  },
+  {
+   "m": "Onlara hitap edeceğiz",
+   "s": 31.46,
+   "e": 32.5
+  },
+  {
+   "m": "Onların satın alım alışkanlıklarına",
+   "s": 32.88,
+   "e": 35.12
+  },
+  {
+   "m": "göre ilerliyor olacağız",
+   "s": 35.12,
+   "e": 36.58
+  },
+  {
+   "m": "Bunların hepsi bizim satış seviyemizde",
+   "s": 37.04,
+   "e": 39.14
+  },
+  {
+   "m": "satış sayımızda artış",
+   "s": 39.14,
+   "e": 40.66
+  },
+  {
+   "m": "yaşamamız için çok çok önemli",
+   "s": 40.66,
+   "e": 42.24
+  },
+  {
+   "m": "Müşteriniz kim, kaç yaşında",
+   "s": 42.24,
+   "e": 44.4
+  },
+  {
+   "m": "nelerle ilgileniyor",
+   "s": 44.4,
+   "e": 45.4
+  },
+  {
+   "m": "nerelerde takılıyor, en çok neyi satın alıyor?",
+   "s": 46.16,
+   "e": 48.9
+  },
+  {
+   "m": "Bunları iyi belirliyor olmamız lazım",
+   "s": 49.28,
+   "e": 51.4
+  },
+  {
+   "m": "Bu gibi soruları tespit etmek",
+   "s": 51.4,
+   "e": 53.1
+  },
+  {
+   "m": "ortaya çıkartmak ve hedef kitlenizi",
+   "s": 53.1,
+   "e": 54.9
+  },
+  {
+   "m": "daha net belirlemek için mutlaka",
+   "s": 54.9,
+   "e": 56.74
+  },
+  {
+   "m": "müşteri sorularını kullanmalısınız",
+   "s": 56.74,
+   "e": 58.76
+  },
+  {
+   "m": "Size müşteri soruları gelecek",
+   "s": 58.76,
+   "e": 60.1
+  },
+  {
+   "m": "ve bunları en çok gelenlerini not alıp",
+   "s": 60.86,
+   "e": 63.3
+  },
+  {
+   "m": "onların cevaplarını ortaya çıkarmanız şart",
+   "s": 63.3,
+   "e": 65.78
+  },
+  {
+   "m": "Size soru gelmiş olmaya başlamamış olsanız dahi",
+   "s": 65.78,
+   "e": 68.76
+  },
+  {
+   "m": "rekabet içerisinde olduğunuz benzer firmaların",
+   "s": 69.16,
+   "e": 71.86
+  },
+  {
+   "m": "benzer markaların sosyal medya yorumlarına",
+   "s": 71.86,
+   "e": 74.38
+  },
+  {
+   "m": "Google yorumlarına ya da bunun dışında",
+   "s": 74.38,
+   "e": 76.68
+  },
+  {
+   "m": "ulaşabildiğiniz tüm verilere",
+   "s": 76.68,
+   "e": 78.52
+  },
+  {
+   "m": "ulaşarak kendinize bir soru listesi",
+   "s": 78.52,
+   "e": 80.92
+  },
+  {
+   "m": "ve bir cevap listesi hazırlayın",
+   "s": 80.92,
+   "e": 82.5
+  },
+  {
+   "m": "Hedef kitleyi netleştirmek her zaman çok önemli",
+   "s": 82.5,
+   "e": 85.14
+  },
+  {
+   "m": "Aynı zamanda bu soruların hepsi",
+   "s": 85.14,
+   "e": 86.66
+  },
+  {
+   "m": "birer içerik fikri olacak",
+   "s": 87.04,
+   "e": 88.58
+  },
+  {
+   "m": "Yani, siz ön vitrininiz dediğimiz Instagram",
+   "s": 88.58,
+   "e": 91.64
+  },
+  {
+   "m": "profilinde gelen soruların tamamına cevap",
+   "s": 91.64,
+   "e": 94.38
+  },
+  {
+   "m": "verdiğinizde çok daha rahat",
+   "s": 94.38,
+   "e": 95.84
+  },
+  {
+   "m": "satışa gidebileceğiniz",
+   "s": 95.84,
+   "e": 96.76
+  },
+  {
+   "m": "bir Instagram profiline sahip olacaksınız",
+   "s": 96.76,
+   "e": 98.76
+  },
+  {
+   "m": "Bu noktada sorulara cevap verdiğiniz",
+   "s": 98.76,
+   "e": 100.62
+  },
+  {
+   "m": "paylaşımlar yapmak bizim için çok değerli",
+   "s": 100.62,
+   "e": 103.14
+  },
+  {
+   "m": "Şunu da söyleyeyim: Her içerik izlenmez",
+   "s": 103.14,
+   "e": 105.64
+  },
+  {
+   "m": "Her içerik izlenmek zorunda da değildir",
+   "s": 105.64,
+   "e": 107.48
+  },
+  {
+   "m": "Bazı içerikleriniz olacak",
+   "s": 107.84,
+   "e": 109.18
+  },
+  {
+   "m": "bin kişi bile izlemeyecek",
+   "s": 109.18,
+   "e": 110.26
+  },
+  {
+   "m": "ama size satış getirecek",
+   "s": 110.26,
+   "e": 112.42
+  },
+  {
+   "m": "Çünkü her zaman daha fazla kişiye",
+   "s": 112.42,
+   "e": 114.02
+  },
+  {
+   "m": "ulaşmak bizim için asıl hedef değil",
+   "s": 114.02,
+   "e": 116.3
+  },
+  {
+   "m": "Hatta çoğu zaman bu değil",
+   "s": 116.68,
+   "e": 118.38
+  },
+  {
+   "m": "Bizim için çoğu zaman hedef",
+   "s": 118.38,
+   "e": 119.72
+  },
+  {
+   "m": "hedef kitlemize ulaşabilmek",
+   "s": 120.1,
+   "e": 121.9
+  },
+  {
+   "m": "Hedef kitlemize ulaşıp",
+   "s": 121.9,
+   "e": 123.12
+  },
+  {
+   "m": "satış gerçekleştirebilmek",
+   "s": 123.5,
+   "e": 125.26
+  },
+  {
+   "m": "Arkadaşlar, burada hedefimiz para kazanmak",
+   "s": 125.26,
+   "e": 127.1
+  },
+  {
+   "m": "Dolayısıyla bizim öyle daha fazla",
+   "s": 127.1,
+   "e": 129.18
+  },
+  {
+   "m": "kişi izlesin, daha fazla kişiye",
+   "s": 129.18,
+   "e": 130.699
+  },
+  {
+   "m": "ulaşalım gibi derdimiz olmamalı",
+   "s": 130.699,
+   "e": 132.28
+  },
+  {
+   "m": "Bizim satış yapmak gibi bir derdimiz olmalı",
+   "s": 132.7,
+   "e": 134.9
+  },
+  {
+   "m": "Ulaştığımız insan beş insansa ikisine satış",
+   "s": 135.3,
+   "e": 138.02
+  },
+  {
+   "m": "yapabiliyor muyuz ona bakmamız lazım",
+   "s": 138.02,
+   "e": 140.4
+  },
+  {
+   "m": "Yoksa 100 bin insana ulaşıp",
+   "s": 140.4,
+   "e": 141.96
+  },
+  {
+   "m": "hiç satış yapamamanın",
+   "s": 141.96,
+   "e": 143.06
+  },
+  {
+   "m": "bizim için hiçbir değeri, hiçbir kıymeti yok",
+   "s": 143.42,
+   "e": 145.26
+  },
+  {
+   "m": "Evet, ilk ödevimiz bu videoyla birlikte geliyor",
+   "s": 145.26,
+   "e": 147.74
+  },
+  {
+   "m": "Ödevlerim kısmına girip",
+   "s": 148.14,
+   "e": 149.6
+  },
+  {
+   "m": "ödevlerinize ulaşabilirsiniz",
+   "s": 149.6,
+   "e": 151.02
+  },
+  {
+   "m": "İlk ödeviniz ürün ve müşteri kartını doldurmak",
+   "s": 151.44,
+   "e": 154.46
+  },
+  {
+   "m": "Bu kartları doldurduktan sonra",
+   "s": 154.46,
+   "e": 155.84
+  },
+  {
+   "m": "da müşterinizin üç sorusunu yazmak",
+   "s": 155.84,
+   "e": 158.54
+  },
+  {
+   "m": "Cevaplarınıza bakacağız ve",
+   "s": 158.54,
+   "e": 160.0
+  },
+  {
+   "m": "gerçekten iyi analiz edilmiş mi yoksa",
+   "s": 160.66,
+   "e": 163.0
+  },
+  {
+   "m": "çok basit sorular mı yazılmış?",
+   "s": 163.0,
+   "e": 164.52
+  },
+  {
+   "m": "Bunları değerlendireceğiz",
+   "s": 164.52,
+   "e": 165.76
+  },
+  {
+   "m": "ve buna göre puanlar vereceğiz",
+   "s": 165.76,
+   "e": 167.5
+  },
+  {
+   "m": "Birinci modülü tamamladık",
+   "s": 167.5,
+   "e": 168.82
+  },
+  {
+   "m": "ikinci modüle geçiyoruz",
+   "s": 168.82,
+   "e": 170.02
+  },
+  {
+   "m": "İkinci modülün ilk videosunda Instagram'da",
+   "s": 170.42,
+   "e": 172.94
+  },
+  {
+   "m": "doğru bir hesap, profesyonel bir hesap",
+   "s": 172.94,
+   "e": 175.38
+  },
+  {
+   "m": "nasıl kurulur buna bakıyor olacağız",
+   "s": 175.38,
+   "e": 177.62
+  },
+  {
+   "m": "Artık daha uygulamalı olan eğitimlere geçiyoruz",
+   "s": 177.62,
+   "e": 180.34
+  },
+  {
+   "m": "Doğrudan Instagram üzerinden",
+   "s": 180.7,
+   "e": 181.98
+  },
+  {
+   "m": "bir hesap açarak ilerleyeceğiz",
+   "s": 181.98,
+   "e": 183.52
+  },
+  {
+   "m": "Size bir örnek hesap açacağım ve bunu doğru",
+   "s": 183.92,
+   "e": 186.06
+  },
+  {
+   "m": "şekilde nasıl kurarsınız bundan bahsedeceğim",
+   "s": 186.06,
+   "e": 188.58
+  }
+ ],
+ "olaylar": [
+  {
+   "tip": "altbant",
+   "ad": "Berkay Işık",
+   "unvan": "Etkileşim Sihirbazı",
+   "s": 0.16,
+   "son": 3.54
+  },
+  {
+   "tip": "liste",
+   "taraf": "sag",
+   "baslik": "Herkes alır diyen kimseye satamaz",
+   "ogeler": [
+    {
+     "metin": "Ürününün mutlaka bir hedef kitlesi var",
+     "s": 8.84
+    }
+   ],
+   "s": 4.14,
+   "son": 12.18
+  },
+  {
+   "tip": "liste",
+   "taraf": "sol",
+   "baslik": "Hedef kitleye göre",
+   "tikli": true,
+   "ogeler": [
+    {
+     "metin": "İçeriklerin",
+     "s": 25.28
+    },
+    {
+     "metin": "Web sitenin tasarımı",
+     "s": 28.68
+    },
+    {
+     "metin": "Satın alma alışkanlıklarına göre ilerleyiş",
+     "s": 33.96
+    }
+   ],
+   "s": 24.7,
+   "son": 37.18
+  },
+  {
+   "tip": "liste",
+   "taraf": "sag",
+   "baslik": "Müşterin kim?",
+   "ogeler": [
+    {
+     "metin": "Kaç yaşında?",
+     "s": 43.4
+    },
+    {
+     "metin": "Nelerle ilgileniyor?",
+     "s": 44.3
+    },
+    {
+     "metin": "Nerelerde takılıyor?",
+     "s": 46.06
+    },
+    {
+     "metin": "En çok neyi satın alıyor?",
+     "s": 48.0
+    }
+   ],
+   "s": 42.04,
+   "son": 51.76
+  },
+  {
+   "tip": "akis",
+   "taraf": "sol",
+   "baslik": "Soru ve cevap listesi",
+   "ogeler": [
+    {
+     "metin": "Gelen soruları not al",
+     "alt": "en çok sorulanları",
+     "s": 62.68
+    },
+    {
+     "metin": "Soru yoksa rakiplere bak",
+     "alt": "sosyal medya ve Google yorumları",
+     "s": 70.66
+    },
+    {
+     "metin": "Listeyi hazırla",
+     "alt": "her soruya bir cevap",
+     "s": 80.04
+    }
+   ],
+   "s": 58.56,
+   "son": 83.04
+  },
+  {
+   "tip": "liste",
+   "taraf": "sag",
+   "baslik": "Her soru bir içerik",
+   "ogeler": [
+    {
+     "metin": "Her soru bir içerik fikri",
+     "s": 87.32
+    },
+    {
+     "metin": "Ön vitrin: Instagram profilin",
+     "s": 89.6
+    },
+    {
+     "metin": "Soruları cevaplayan paylaşımlar",
+     "s": 99.42
+    }
+   ],
+   "s": 84.94,
+   "son": 103.46
+  },
+  {
+   "tip": "liste",
+   "taraf": "sol",
+   "baslik": "Her içerik izlenmez",
+   "ogeler": [
+    {
+     "metin": "Bin kişi izlemese de satış getirebilir",
+     "s": 109.08
+    },
+    {
+     "metin": "Amaç daha fazla kişi değil",
+     "s": 113.1
+    },
+    {
+     "metin": "Amaç hedef kitleye ulaşıp satmak",
+     "s": 121.8
+    }
+   ],
+   "s": 103.8,
+   "son": 125.54
+  },
+  {
+   "tip": "rakam",
+   "taraf": "sag",
+   "baslik": "Hedef satış, izlenme değil",
+   "ogeler": [
+    {
+     "metin": "5'te 2",
+     "alt": "ulaştığın 5 kişiden 2'sine satış",
+     "s": 135.2
+    }
+   ],
+   "s": 135.1,
+   "son": 145.4
+  },
+  {
+   "tip": "liste",
+   "taraf": "sol",
+   "baslik": "İlk ödevin",
+   "alt": "Ödevlerim",
+   "tikli": true,
+   "ogeler": [
+    {
+     "metin": "Ürün kartını doldur",
+     "s": 152.28
+    },
+    {
+     "metin": "Müşteri kartını doldur",
+     "s": 153.12
+    },
+    {
+     "metin": "Müşterinin 3 sorusunu yaz",
+     "s": 157.0
+    },
+    {
+     "metin": "Analizine göre puan alırsın",
+     "s": 166.34
+    }
+   ],
+   "s": 145.82,
+   "son": 167.98
+  },
+  {
+   "tip": "siradaki",
+   "taraf": "sag",
+   "kod2": "İB-2.1",
+   "baslik2": "Instagram profesyonel hesap",
+   "not": "Örnek hesabı birlikte kuruyoruz",
+   "s": 170.22,
+   "son": 188.633
+  }
+ ],
+ "temel": [
+  {
+   "t": 0.0,
+   "mod": "genis"
+  },
+  {
+   "t": 4.19,
+   "mod": "yakin"
+  },
+  {
+   "t": 24.85,
+   "mod": "genis"
+  },
+  {
+   "t": 65.73,
+   "mod": "yakin"
+  },
+  {
+   "t": 103.09,
+   "mod": "genis"
+  },
+  {
+   "t": 125.21,
+   "mod": "yakin"
+  },
+  {
+   "t": 145.21,
+   "mod": "genis"
+  }
+ ],
+ "kamera": [
+  {
+   "s": 3.79,
+   "e": 12.18,
+   "mod": "kisi_sol"
+  },
+  {
+   "s": 24.35,
+   "e": 37.18,
+   "mod": "kisi_sag"
+  },
+  {
+   "s": 41.69,
+   "e": 51.76,
+   "mod": "kisi_sol"
+  },
+  {
+   "s": 58.21,
+   "e": 83.04,
+   "mod": "kisi_sag"
+  },
+  {
+   "s": 84.59,
+   "e": 103.46,
+   "mod": "kisi_sol"
+  },
+  {
+   "s": 103.45,
+   "e": 125.54,
+   "mod": "kisi_sag"
+  },
+  {
+   "s": 134.75,
+   "e": 145.4,
+   "mod": "kisi_sol"
+  },
+  {
+   "s": 145.47,
+   "e": 167.98,
+   "mod": "kisi_sag"
+  },
+  {
+   "s": 169.87,
+   "e": 188.633,
+   "mod": "kisi_sol"
+  }
+ ],
+ "toplamKare": 5659,
+ "muzik": null,
+ "muzikSes": 0.05
+}
