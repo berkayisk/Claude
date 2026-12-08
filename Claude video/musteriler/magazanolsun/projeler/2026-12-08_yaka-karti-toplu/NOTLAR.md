@@ -8,3 +8,4 @@
 - Tek kişi düzeltme: `python3 kart.py <no>` → `node onizle.js <NN>` / `node pdf.js <NN>` → `./baski.sh` (hepsini yeniden çevirir).
 - 45. kişi Ayşe Zehra Mavili (sohbetten foto + link; telefon verilmedi → telefon satırı kaldırıldı, şerit boş). Başörtüsünde YuNet yüz kutusu küçük ölçüyor → kisiler.json `olcek_carpan: 0.78`. Kaynak 563x845 (~170 ppi). Zip adları 45_kisi.
 - Murat Ünlü: gönderilen foto önceden dekupe edilmiş ve sağ yanak/kulak kesik gelmiş → `yanak.py` (saç bitimi→çene arası doğal yanak eğrisi, ten pikselli inpaint, alfa tamamlama) + gürültü azaltma (palet basamakları); kisiler.json `dekupe`, `olcek_carpan 0.88`, `x_kaydir 55` (gövde ortalama). kart.py artık `dekupe` ve `x_kaydir` alanlarını okur.
+- Murat Ünlü (kullanıcı "olmadı"): yanak onarımı geri alındı; kullanıcının yeniden gönderdiği görsel (formdakiyle piksel piksel aynı) kendi alfasıyla, hiç işlenmeden kullanıldı (`dekupe: 02_MURAT_UNLU_gonderilen.png`, ölçek 0.88, x +55).
