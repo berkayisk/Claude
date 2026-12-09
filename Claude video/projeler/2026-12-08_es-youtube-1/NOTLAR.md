@@ -16,3 +16,4 @@
   profil / sohbet / havuz / takvim — stok görüntü yok), son ("TAMAMI YOUTUBE'DA" son 2.8 sn).
 - Planlayıcı çakışmaları çözer: üst kart kancadan sonra başlar, panel/broll gelince biter; kapanıştan önce her şey biter.
 - Ses ham, sadece parça birleşimlerinde 2 karelik yumuşatma. Altyazı 3 kelimelik gruplar, aktif kelime sarı; "eee"ler çıkarılmış.
+- Render sonrası ses -26 LUFS çıktı → `araclar/loudnorm2.py` ile -14 LUFS / -1.5 dBTP (ham renderlar ciktilar/ham/). ElevenLabs STT ile birleşimler kontrol edildi.
