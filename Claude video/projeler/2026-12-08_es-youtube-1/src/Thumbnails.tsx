@@ -11,3 +11,13 @@ export const ThumbB = () => (
 export const ThumbC = () => (
   <ThumbnailTek kisi={k} ust="BÖLÜM 1" satirlar={[{ metin: "SİPARİŞ", boyut: 190 }, { metin: "GELMİYORSA", boyut: 150, kutu: true }, { metin: "BUNU İZLE", boyut: 150, renk: "#FFC247" }]} emoji="👀" emojiPoz={{ x: 760, y: 760, boyut: 170 }} />
 );
+
+// Arka plan / süs seçenekleri (aynı yazı: İLK SİPARİŞE 7 ADIM)
+import { ThumbnailSahne } from "../../../bilesenler/ThumbnailSahne";
+const f = staticFile("thumb_arka.jpg");
+const yazi = [{ metin: "İLK SİPARİŞE", boyut: 120 }, { metin: "7 ADIM", boyut: 240, kutu: true }];
+export const ThumbD = () => <ThumbnailSahne kisi={k} foto={f} ust="BÖLÜM 1" satirlar={yazi} arka="bulanik" sus="noktalar" />;
+export const ThumbE = () => <ThumbnailSahne kisi={k} ust="BÖLÜM 1" satirlar={yazi} arka="lacivert" sus="merdiven" />;
+export const ThumbF = () => <ThumbnailSahne kisi={k} foto={f} ust="BÖLÜM 1" satirlar={yazi} arka="bulanik" sus="yol" />;
+export const ThumbG = () => <ThumbnailSahne kisi={k} ust="BÖLÜM 1" satirlar={yazi} arka="jenerik" sus="telefon" vurgu="#E6245E" />;
+export const ThumbH = () => <ThumbnailSahne kisi={k} foto={f} ust="BÖLÜM 1" satirlar={yazi} arka="bulanik" sus="telefon" />;
