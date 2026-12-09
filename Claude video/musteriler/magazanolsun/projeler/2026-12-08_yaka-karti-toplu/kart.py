@@ -20,6 +20,7 @@ rapor = []
 sec = sys.argv[1:]
 for k in K:
     if sec and str(k['no']) not in sec: continue
+    if not k.get('foto') and not k.get('dekupe'): print('foto yok, atlandı:', k['no']); continue
     if 'r_sonum' in dir(): del r_sonum
     src = k.get('dekupe') or f"kisisel/dekupe/{k['slug']}.png"
     f, top, (w, h) = yuz(src)
