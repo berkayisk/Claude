@@ -21,3 +21,8 @@ export const ThumbE = () => <ThumbnailSahne kisi={k} ust="BÖLÜM 1" satirlar={y
 export const ThumbF = () => <ThumbnailSahne kisi={k} foto={f} ust="BÖLÜM 1" satirlar={yazi} arka="bulanik" sus="yol" />;
 export const ThumbG = () => <ThumbnailSahne kisi={k} ust="BÖLÜM 1" satirlar={yazi} arka="jenerik" sus="telefon" vurgu="#E6245E" />;
 export const ThumbH = () => <ThumbnailSahne kisi={k} foto={f} ust="BÖLÜM 1" satirlar={yazi} arka="bulanik" sus="telefon" />;
+
+// Seçilenler (2026-12-09): F zemini × 2 yazı, H zemini × "Sipariş gelmiyorsa bunu izle"
+export const Thumb1 = () => <ThumbnailSahne kisi={k} foto={f} ust="BÖLÜM 1" satirlar={yazi} arka="bulanik" sus="yol" />;
+export const Thumb2 = () => <ThumbnailSahne kisi={k} foto={f} ust="BÖLÜM 1" satirlar={[{ metin: "TAKİPÇİ VAR", boyut: 120 }, { metin: "SİPARİŞ", boyut: 170, kutu: true }, { metin: "YOK MU?", boyut: 130 }]} arka="bulanik" sus="yol" />;
+export const Thumb3 = () => <ThumbnailSahne kisi={k} foto={f} ust="BÖLÜM 1" satirlar={[{ metin: "SİPARİŞ", boyut: 150 }, { metin: "GELMİYORSA", boyut: 120, kutu: true }, { metin: "BUNU İZLE", boyut: 120, renk: "#FFC247" }]} arka="bulanik" sus="telefon" />;

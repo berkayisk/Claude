@@ -1,5 +1,5 @@
 import { Composition, Still } from "remotion";
-import { ThumbA, ThumbB, ThumbC, ThumbD, ThumbE, ThumbF, ThumbG, ThumbH } from "./Thumbnails";
+import { ThumbA, ThumbB, ThumbC, ThumbD, ThumbE, ThumbF, ThumbG, ThumbH, Thumb1, Thumb2, Thumb3 } from "./Thumbnails";
 import veri from "./ders.json";
 import { Ders, DersVeri, KanalVideo, kanalToplamKare } from "../../../bilesenler/Ders";
 const v = veri as unknown as DersVeri;
@@ -17,5 +17,8 @@ export const RemotionRoot: React.FC = () => (
     <Still id="Thumb-F" component={ThumbF} width={1920} height={1080} />
     <Still id="Thumb-G" component={ThumbG} width={1920} height={1080} />
     <Still id="Thumb-H" component={ThumbH} width={1920} height={1080} />
+    <Still id="Secilen-1" component={Thumb1} width={1920} height={1080} />
+    <Still id="Secilen-2" component={Thumb2} width={1920} height={1080} />
+    <Still id="Secilen-3" component={Thumb3} width={1920} height={1080} />
   </>
 );

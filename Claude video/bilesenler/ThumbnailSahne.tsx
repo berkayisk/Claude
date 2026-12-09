@@ -93,7 +93,7 @@ const Telefon: React.FC<{ v: string }> = ({ v }) => {
     { e: "✅", m: "Sipariş onaylandı", a: "Kargoya hazır" },
   ];
   return (
-    <div style={{ position: "absolute", left: 110, top: 630, width: 440, height: 640, borderRadius: 54, background: "#0a0a0f", padding: 14, transform: "rotate(-9deg)", boxShadow: "18px 22px 0 rgba(0,0,0,0.55)" }}>
+    <div style={{ position: "absolute", left: 110, top: 690, width: 440, height: 640, borderRadius: 54, background: "#0a0a0f", padding: 14, transform: "rotate(-9deg)", boxShadow: "18px 22px 0 rgba(0,0,0,0.55)" }}>
       <div style={{ width: "100%", height: "100%", borderRadius: 42, background: "linear-gradient(180deg, #f6f3ea 0%, #e9e4d6 100%)", padding: "54px 16px", display: "flex", flexDirection: "column", gap: 14 }}>
         {bild.map((b, i) => (
           <div key={i} style={{ background: "#fff", borderRadius: 20, padding: "14px 16px", display: "flex", gap: 12, alignItems: "center", boxShadow: "0 6px 14px rgba(0,0,0,0.18)", borderLeft: i === 0 ? `8px solid ${v}` : "8px solid transparent" }}>

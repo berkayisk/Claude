@@ -5,6 +5,12 @@
 2. Takipçin Var Ama Sipariş Yok mu? İlk Siparişe Giden 7 Adım
 3. Stoksuz Satış Yapıyorsun Ama Sipariş Gelmiyor mu? Bu 7 Adımı Kontrol Et
 
+## Thumbnail (ciktilar/, 1280x720)
+- Thumbnail-1: bulanık mekân + 1–7 yol, "İLK SİPARİŞE 7 ADIM" → başlık 1 ile
+- Thumbnail-2: bulanık mekân + 1–7 yol, "TAKİPÇİ VAR SİPARİŞ YOK MU?" → başlık 2 ile
+- Thumbnail-3: bulanık mekân + telefon bildirimleri, "SİPARİŞ GELMİYORSA BUNU İZLE" → başlık 3 ile
+- YouTube "Test ve karşılaştır" ile üçü birlikte denenebilir.
+
 ## Açıklama
 Stoksuz satış yapıyorsun, paylaşım yapıyorsun ama sipariş gelmiyor mu? Sorun her zaman üründe değil. Bu videoda sosyal medyadan ilk siparişe giden 7 adımı tek tek konuşuyoruz: ürün seçiminden profile, içerikten mesajlara ve müşteri havuzuna kadar.
 
