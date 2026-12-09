@@ -26,3 +26,12 @@ export const ThumbH = () => <ThumbnailSahne kisi={k} foto={f} ust="BÖLÜM 1" sa
 export const Thumb1 = () => <ThumbnailSahne kisi={k} foto={f} ust="BÖLÜM 1" satirlar={yazi} arka="bulanik" sus="yol" />;
 export const Thumb2 = () => <ThumbnailSahne kisi={k} foto={f} ust="BÖLÜM 1" satirlar={[{ metin: "TAKİPÇİ VAR", boyut: 120 }, { metin: "SİPARİŞ", boyut: 170, kutu: true }, { metin: "YOK MU?", boyut: 130 }]} arka="bulanik" sus="yol" />;
 export const Thumb3 = () => <ThumbnailSahne kisi={k} foto={f} ust="BÖLÜM 1" satirlar={[{ metin: "SİPARİŞ", boyut: 150 }, { metin: "GELMİYORSA", boyut: 120, kutu: true }, { metin: "BUNU İZLE", boyut: 120, renk: "#FFC247" }]} arka="bulanik" sus="telefon" />;
+
+// Reels kapakları (2026-12-09): YouTube thumbnail fotoğrafı, dikey
+import { ReelsKapak } from "../../../bilesenler/ReelsKapak";
+const rk = { kisi: k, foto: f, ust: "SIFIRDAN SATIŞA" };
+export const Kapak1 = () => <ReelsKapak {...rk} satirlar={[{ metin: "HERKES SATIYOR", boyut: 130 }, { metin: "DİYE SATMA!", boyut: 175, kutu: true }]} emoji="📦" />;
+export const Kapak2 = () => <ReelsKapak {...rk} satirlar={[{ metin: "PROFİLİN", boyut: 140 }, { metin: "SENİN VİTRİNİN", boyut: 140, kutu: true }]} emoji="🛍️" />;
+export const Kapak3 = () => <ReelsKapak {...rk} satirlar={[{ metin: "HER İÇERİK", boyut: 150 }, { metin: "SATIŞ GETİRMEZ", boyut: 140, kutu: true }]} emoji="🎬" />;
+export const Kapak4 = () => <ReelsKapak {...rk} satirlar={[{ metin: "MÜŞTERİYE", boyut: 150 }, { metin: "BÖYLE YAZ", boyut: 190, kutu: true }]} emoji="💬" />;
+export const Kapak5 = () => <ReelsKapak {...rk} satirlar={[{ metin: "ALMADI DİYE", boyut: 150 }, { metin: "VAZGEÇME", boyut: 200, kutu: true }]} emoji="🔁" />;
