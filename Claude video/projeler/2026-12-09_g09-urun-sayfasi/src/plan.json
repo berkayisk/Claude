@@ -1,0 +1,61 @@
+{
+ "vo": [
+  {
+   "k": "n1",
+   "metin": "Müşteri ürün sayfana girince ilk nereye bakıyor? Açıklamaya değil.",
+   "bas": 0.12,
+   "son": 3.822
+  },
+  {
+   "k": "n2",
+   "metin": "1: fotoğraflar.",
+   "bas": 4.022,
+   "son": 5.034
+  },
+  {
+   "k": "n3",
+   "metin": "Kullanıcıların %56'sı ilk iş görsellere bakıyor. Boyutu ve detayı göster.",
+   "bas": 5.134,
+   "son": 9.819
+  },
+  {
+   "k": "n4",
+   "metin": "2: yorumlar.",
+   "bas": 10.019,
+   "son": 11.168
+  },
+  {
+   "k": "n5",
+   "metin": "Alışverişçilerin neredeyse tamamı yorum okuyor. Yorum yoksa neredeyse yarısı almıyor.",
+   "bas": 11.268,
+   "son": 16.131
+  },
+  {
+   "k": "n6",
+   "metin": "3: toplam fiyat.",
+   "bas": 16.331,
+   "son": 17.59
+  },
+  {
+   "k": "n7",
+   "metin": "Sürpriz kargo ücreti, sepeti terk etmenin 1 numaralı sebebi. Kargoyu sayfada yaz.",
+   "bas": 17.69,
+   "son": 22.773
+  },
+  {
+   "k": "n8",
+   "metin": "Senin sayfanda en zayıf halka hangisi? Yorumlara yaz.",
+   "bas": 23.023,
+   "son": 25.85
+  },
+  {
+   "k": "n9",
+   "metin": "E-ticaretin perde arkası için, beni de takip et.",
+   "bas": 26.05,
+   "son": 28.733
+  }
+ ],
+ "bitis": 29.43,
+ "ses": "ses.wav",
+ "takipTik": 28.17
+}

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<style>
+@font-face { font-family: P; font-weight: 600; src: url(../girdiler/fonts/Poppins-SemiBold.ttf); }
+@font-face { font-family: P; font-weight: 700; src: url(../girdiler/fonts/Poppins-Bold.ttf); }
+@font-face { font-family: P; font-weight: 800; src: url(../girdiler/fonts/Poppins-ExtraBold.ttf); }
+@font-face { font-family: P; font-weight: 900; src: url(../girdiler/fonts/Poppins-Black.ttf); }
+/* @eticaretteperdearkasi paleti: gece laciverti + turuncu + krem */
+:root { --zemin:#141a2e; --kart:#1f2740; --tur:#FF8A1F; --krem:#FFF6E8; --yesil:#2ED47A; --kirmizi:#FF5A5A; --soluk:#9fb3cc; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+section { width: 1080px; height: 1350px; position: relative; overflow: hidden; font-family: P, sans-serif; color: white;
+  background: radial-gradient(ellipse at 50% 15%, #26315a 0%, var(--zemin) 70%); padding: 120px 110px 150px;
+  display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+section.tur { background: linear-gradient(160deg, #ff9a3c 0%, var(--tur) 55%, #e8650a 100%); color: #141a2e; }
+.alt { position: absolute; left: 110px; right: 110px; bottom: 60px; display: flex; justify-content: space-between; font-weight: 700; font-size: 30px; opacity: .75; }
+.no { background: rgba(255,255,255,.12); border-radius: 999px; padding: 4px 20px; }
+.tur .no { background: rgba(20,26,46,.12); }
+.rozet { display: inline-block; background: var(--tur); color: #141a2e; font-weight: 900; font-size: 34px; letter-spacing: 2px; border-radius: 999px; padding: 10px 30px; }
+h1 { font-weight: 900; font-size: 112px; line-height: 1.0; letter-spacing: -2px; }
+h2 { font-weight: 900; font-size: 96px; line-height: 1.03; letter-spacing: -1px; margin-top: 30px; }
+p { font-weight: 600; font-size: 48px; line-height: 1.35; margin-top: 34px; }
+.vurgu { color: var(--tur); }
+.num { position: absolute; right: 60px; top: 30px; font-weight: 900; font-size: 380px; line-height: 1; color: rgba(255,138,31,.12); }
+.ipucu { width: 100%; margin-top: 40px; background: var(--kart); border-left: 12px solid var(--tur); border-radius: 22px; padding: 30px 34px; font-weight: 700; font-size: 42px; line-height: 1.3; }
+.ipucu b { color: var(--tur); }
+.kaynak { margin-top: 26px; font-weight: 600; font-size: 28px; color: var(--soluk); }
+.liste { width: 100%; margin-top: 30px; }
+.liste div { display: flex; align-items: center; gap: 22px; font-weight: 800; font-size: 44px; padding: 14px 0; border-bottom: 3px solid rgba(20,26,46,.15); }
+.liste span { flex: none; width: 64px; height: 64px; border-radius: 32px; background: #141a2e; color: var(--tur); display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 36px; }
+
+table { width: 100%; border-collapse: separate; border-spacing: 10px; margin-top: 40px; }
+th { font-weight: 800; font-size: 34px; color: var(--soluk); padding: 6px; }
+th.k { color: var(--tur); }
+td { background: var(--kart); border-radius: 18px; text-align: center; font-weight: 900; font-size: 50px; height: 118px; }
+td.y { background: rgba(46,212,122,.18); color: var(--yesil); }
+td.s { background: rgba(255,194,71,.18); color: #FFC247; }
+td.k { background: rgba(255,90,90,.18); color: var(--kirmizi); font-size: 34px; }
+td.bas { background: none; color: var(--tur); font-size: 40px; }
+.formul { width: 100%; margin-top: 40px; background: var(--krem); color: #141a2e; border-radius: 26px; padding: 34px; text-align: center; font-weight: 900; font-size: 54px; line-height: 1.25; }
+.lejant { display: flex; gap: 26px; margin-top: 26px; font-weight: 700; font-size: 30px; }
+.lejant span { display: inline-block; width: 26px; height: 26px; border-radius: 8px; vertical-align: -4px; margin-right: 8px; }
+
+.adim { font-weight: 900; font-size: 40px; color: var(--tur); letter-spacing: 3px; }
+p b { color: var(--tur); }
+</style></head><body>
+<section>
+  <div class="rozet">KAYDET 📌</div>
+  <h1 style="margin-top:50px;">TERK EDİLEN<br>SEPETİ GERİ<br>KAZANMANIN<br><span class="vurgu">5 YOLU</span></h1>
+  <p>Her 10 sepetten 7'si yarım kalıyor.<br>Bir kısmını geri alabilirsin.</p>
+  <div class="alt"><span>@eticaretteperdearkasi</span><span class="no">1/7 →</span></div></section>
+<section>
+  <div class="num">1</div>
+  <div class="adim">YOL 1</div>
+  <h2>İlk hatırlatma<br><span class='vurgu'>1 saat içinde</span></h2>
+  <p style="font-size:44px;">Müşteri sepeti bıraktıktan sonra ilk mesajı <b>sıcakken</b> gönder. Ertesi gün çoğu çoktan unutmuş olur.</p>
+  <div class="ipucu">E-posta, SMS ya da WhatsApp: sadece ticari ileti izni veren müşteriye (İYS).</div>
+  <div class="alt"><span>@eticaretteperdearkasi</span><span class="no">2/7</span></div></section>
+<section>
+  <div class="num">2</div>
+  <div class="adim">YOL 2</div>
+  <h2>Tek değil<br><span class='vurgu'>3 mesaj</span></h2>
+  <p style="font-size:44px;">1 saat, 24 saat, 48 saat. Omnisend verisinde 3 mesajlık seri, tek mesaja göre <b>yaklaşık %69 daha fazla</b> sipariş getirdi.</p>
+  <div class="ipucu">Her mesaj farklı bir şey söylesin: hatırlat → ikna et → son şans.</div>
+  <div class="alt"><span>@eticaretteperdearkasi</span><span class="no">3/7</span></div></section>
+<section>
+  <div class="num">3</div>
+  <div class="adim">YOL 3</div>
+  <h2>Ürünü göster,<br><span class='vurgu'>yolu kısalt</span></h2>
+  <p style="font-size:44px;">Mesajda ürünün fotoğrafı, adı ve fiyatı olsun. Düğme müşteriyi <b>dolu sepete</b> geri götürsün.</p>
+  <div class="ipucu">Tekrar ürün aratmak zorunda kalan müşteri ikinci kez kaybolur.</div>
+  <div class="alt"><span>@eticaretteperdearkasi</span><span class="no">4/7</span></div></section>
+<section>
+  <div class="num">4</div>
+  <div class="adim">YOL 4</div>
+  <h2>Asıl itirazı<br><span class='vurgu'>cevapla</span></h2>
+  <p style="font-size:44px;">Sepet terkinin bir numaralı sebebi <b>sürpriz ek ücretler</b>. İkinci mesajda kargo ücretini, teslim gününü ve iade şartını açıkça yaz.</p>
+  <div class="ipucu">“Kargo ücretsiz · Perşembe kapında · 14 gün iade” gibi.</div>
+  <div class="alt"><span>@eticaretteperdearkasi</span><span class="no">5/7</span></div></section>
+<section>
+  <div class="num">5</div>
+  <div class="adim">YOL 5</div>
+  <h2>İndirimi<br><span class='vurgu'>sona sakla</span></h2>
+  <p style="font-size:44px;">İlk mesajda indirim verirsen müşteri sepeti <b>bilerek bırakmayı</b> öğrenir. Küçük bir teşviki üçüncü mesaja koy.</p>
+  <div class="ipucu">Önce güven ver, kupon en son gelsin.</div>
+  <div class="alt"><span>@eticaretteperdearkasi</span><span class="no">6/7</span></div></section>
+<section class="tur">
+  <h2 style="margin-top:0; color:#141a2e;">HATIRLATMA<br>SERİN HAZIR MI?</h2>
+  <div class="liste">
+    <div><span>1</span>1 saat: “Sepetinde unuttun”</div>
+    <div><span>2</span>24 saat: kargo, teslim, iade</div>
+    <div><span>3</span>48 saat: son şans + küçük teşvik</div>
+  </div>
+  <p style="font-weight:900; font-size:46px; margin-top:28px;">Sen terk edilen sepete<br>mesaj atıyor musun?<br>Yorumlara yaz 💬</p>
+  <div class="kaynak" style="color:#141a2e; opacity:.7;">Kaynak: Baymard Institute (sepet terki %70,22) · Omnisend (3 mesajlık seri)</div>
+  <div class="alt" style="color:#141a2e;"><span>@eticaretteperdearkasi</span><span class="no">7/7</span></div></section>
+</body></html>
