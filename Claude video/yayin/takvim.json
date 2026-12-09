@@ -124,12 +124,14 @@
    "tarih": "2026-12-09",
    "reels": "Müşteri ürün sayfasında neye bakıyor?",
    "karusel": "Terk edilen sepeti geri kazanmanın 5 yolu",
-   "durum": "uretildi",
+   "durum": "paylasildi",
    "proje": "projeler/2026-12-09_g09-urun-sayfasi",
    "klasor": "yayin/2026-12-09",
    "karusel_media_id": "18080522951468324",
    "ai_etiketi": true,
-   "not_": "Karusel kullanıcı isteğiyle öğlen paylaşıldı (12.1x); Reels onayı bekleniyor"
+   "not_": "Karusel öğlen kullanıcı isteğiyle; Reels onay 18.00 sonrası geldi, ~18.05 paylaşıldı",
+   "reels_media_id": "18104070920451075",
+   "reels_yorum_id": "17981562699172665"
   },
   {
    "gun": 10,
