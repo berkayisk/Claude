@@ -1,0 +1,64 @@
+{
+ "yuz": [965, 460],
+ "reels": [
+  {
+   "id": "Reels-1-Urun",
+   "kanca": ["HERKES SATIYOR", "DİYE SATMA"],
+   "parcalar": [[22.4, 30.4], [30.9, 33.0], [58.5, 59.9], [72.0, 77.6], [83.2, 95.9]],
+   "olaylar": [
+    {"tip": "panel", "s": 30.9, "son": 33.0, "ust": "Neden çalışmaz?", "buyuk": "HERKES SATIYOR"},
+    {"tip": "kart", "s": 58.5, "son": 95.6, "ust": "Doğru ürün", "baslik": "3 KRİTER", "ogeler": [
+      {"metin": "Niş ürün", "s": 58.5}, {"metin": "Anlatılabilir", "s": 73.3}, {"metin": "Tekrar alınabilir", "s": 84.4}]},
+    {"tip": "broll", "s": 87.9, "son": 95.6, "ekran": "havuz", "baslik": "Müşteri havuzu"}
+   ]
+  },
+  {
+   "id": "Reels-2-Profil",
+   "kanca": ["PROFİLİN", "SENİN VİTRİNİN"],
+   "parcalar": [[101.4, 105.4], [105.8, 127.7], [133.8, 141.2]],
+   "olaylar": [
+    {"tip": "broll", "s": 106.0, "son": 115.0, "ekran": "profil", "baslik": "İlk gördüğü yer"},
+    {"tip": "panel", "s": 115.3, "son": 127.5, "ust": "Vitrinin 6 parçası", "ogeler": [
+      {"metin": "Profil fotoğrafı", "s": 117.6}, {"metin": "Kullanıcı adı", "s": 119.0}, {"metin": "İsim", "s": 120.5},
+      {"metin": "Öne çıkanlar", "s": 121.3}, {"metin": "Biyografi", "s": 123.0}, {"metin": "Sabitlenenler", "s": 124.9}]},
+    {"tip": "kart", "s": 133.8, "son": 141.0, "ust": "En göz alıcı nokta", "baslik": "ÖNE ÇIKANLAR + SABİTLENENLER"}
+   ]
+  },
+  {
+   "id": "Reels-3-Icerik",
+   "kanca": ["HER İÇERİK", "SATIŞ GETİRMEZ"],
+   "parcalar": [[295.5, 310.5], [318.3, 325.5], [333.1, 346.9]],
+   "olaylar": [
+    {"tip": "panel", "s": 300.2, "son": 310.3, "ust": "Her içerik getirmez", "ogeler": [
+      {"metin": "Satış", "s": 300.9}, {"metin": "Takipçi", "s": 302.6}, {"metin": "İzlenme", "s": 304.8}, {"metin": "Etkileşim", "s": 306.4}]},
+    {"tip": "kart", "s": 318.4, "son": 325.4, "ust": "Not al", "baslik": "HER AMACA AYRI İÇERİK", "ogeler": [
+      {"metin": "İzlenme için ayrı", "s": 318.4}, {"metin": "Satış için ayrı", "s": 322.0}]},
+    {"tip": "rakam", "s": 333.1, "son": 337.6, "ust": "İlk", "buyuk": "30–60 GÜN", "alt": "her gün paylaş"},
+    {"tip": "broll", "s": 337.7, "son": 346.8, "ekran": "takvim", "baslik": "Süreklilik"}
+   ]
+  },
+  {
+   "id": "Reels-4-Mesaj",
+   "kanca": ["EN ÇOK BURADA", "TAKILIYORSUN"],
+   "parcalar": [[445.2, 456.2], [464.6, 478.6]],
+   "olaylar": [
+    {"tip": "kart", "s": 449.4, "son": 455.9, "ust": "Satış görüşmesi gibi değil", "baslik": "SAMİMİ VE DOĞAL"},
+    {"tip": "panel", "s": 464.6, "son": 467.3, "ust": "Kural", "buyuk": "SORU SOR"},
+    {"tip": "broll", "s": 467.4, "son": 478.5, "ekran": "sohbet", "baslik": "Sorularla ihtiyacı bul", "mesajlar": [
+      {"kim": "m", "metin": "Merhaba, fiyat nedir?", "s": 467.6}, {"kim": "b", "metin": "Merhaba! Kendiniz için mi, hediye mi bakıyorsunuz?", "s": 468.9},
+      {"kim": "m", "metin": "Hediye, annem için", "s": 471.5}, {"kim": "b", "metin": "Harika, en çok sevilen 2 modeli göndereyim 🙌", "s": 473.4}]}
+   ]
+  },
+  {
+   "id": "Reels-5-Havuz",
+   "kanca": ["ALMADI DİYE", "VAZGEÇME"],
+   "parcalar": [[515.2, 539.0]],
+   "olaylar": [
+    {"tip": "kart", "s": 515.2, "son": 519.2, "ust": "Mutlaka", "baslik": "MÜŞTERİ HAVUZU KUR"},
+    {"tip": "panel", "s": 519.4, "son": 531.6, "ust": "Neden almadı?", "ogeler": [
+      {"metin": "O an karar veremedi", "s": 525.7}, {"metin": "Zamana ihtiyacı var", "s": 527.1}, {"metin": "Satın alma duygusu tetiklenmedi", "s": 528.6}]},
+    {"tip": "broll", "s": 531.9, "son": 538.9, "ekran": "havuz", "baslik": "Doğru zamanda yeniden yaz"}
+   ]
+  }
+ ]
+}

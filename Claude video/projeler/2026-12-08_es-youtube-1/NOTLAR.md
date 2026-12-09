@@ -7,3 +7,12 @@
 - Kompozisyon `YouTube` = `KanalVideo`: jenerik 15.26 sn'de ("yedi adımı inceleyeceğiz" sonrası) + bitiş ekranı (9.5 sn). Alt bantta sadece isim.
 - Niş ürün videosu bağlantısını kullanıcı YouTube'da kendisi ekliyor.
 - Çıktı: `ciktilar/YouTube-1.mp4` 1080p, 576.3 sn, 388 MB.
+
+## Reels (YouTube 1'den 5 dikey kesit) — 2026-12-09
+- Plan: `calisma/reels_ayar.json` (kaynak saniyeleriyle parçalar + olaylar) → `python3 araclar/reels_plan.py projeler/2026-12-08_es-youtube-1` → `src/reels.json`.
+- Şablon: `bilesenler/DersReels.tsx` (1080x1920). Kompozisyonlar Reels-1-Urun … Reels-5-Havuz (Root.tsx).
+- Kamera: parça başında sert, cümle başlarında 0.7 sn yumuşak zoom (1.0–1.34) + sağa/sola kaydırma (±90–120 px); üst kart açıkken kişi aşağı iner.
+- Olaylar: kanca (ilk 3.4 sn büyük başlık), kart/rakam (üstte), panel (bulanık ekran önünde yazı/liste), broll (bulanık zemin + kodla çizilmiş telefon ekranı:
+  profil / sohbet / havuz / takvim — stok görüntü yok), son ("TAMAMI YOUTUBE'DA" son 2.8 sn).
+- Planlayıcı çakışmaları çözer: üst kart kancadan sonra başlar, panel/broll gelince biter; kapanıştan önce her şey biter.
+- Ses ham, sadece parça birleşimlerinde 2 karelik yumuşatma. Altyazı 3 kelimelik gruplar, aktif kelime sarı; "eee"ler çıkarılmış.
