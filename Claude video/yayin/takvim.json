@@ -138,9 +138,13 @@
    "tarih": "2026-12-10",
    "reels": "Gymshark: garajdan dev markaya",
    "karusel": null,
-   "durum": "uretildi",
+   "durum": "paylasildi",
    "proje": "projeler/2026-12-10_g10-gymshark",
-   "klasor": "yayin/2026-12-10"
+   "klasor": "yayin/2026-12-10",
+   "reels_media_id": "17981797886929152",
+   "reels_yorum_id": "18042359804894419",
+   "ai_etiketi": true,
+   "not_": "Onay 18.00 sonrası geldi"
   },
   {
    "gun": 11,
