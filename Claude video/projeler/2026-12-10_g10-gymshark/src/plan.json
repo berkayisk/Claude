@@ -1,0 +1,61 @@
+{
+ "vo": [
+  {
+   "k": "n1",
+   "metin": "Garajda başladı, 8 yılda 1 milyar sterlinlik marka oldu.",
+   "bas": 0.12,
+   "son": 3.356
+  },
+  {
+   "k": "n2",
+   "metin": "2012'de pizza kuryesi bir öğrenci, Gymshark'ı kurdu.",
+   "bas": 3.556,
+   "son": 6.831
+  },
+  {
+   "k": "n3",
+   "metin": "Ailesinin garajında, dikiş ve baskı makinesiyle ilk ürünleri üretti.",
+   "bas": 6.931,
+   "son": 10.355
+  },
+  {
+   "k": "n4",
+   "metin": "Reklam parası yoktu. Kıyafetleri fitness YouTuber'larına gönderdi.",
+   "bas": 10.555,
+   "son": 14.177
+  },
+  {
+   "k": "n5",
+   "metin": "Günde 300 sterlinlik satış, 30 dakikada 30 bin sterline çıktı.",
+   "bas": 14.277,
+   "son": 17.771
+  },
+  {
+   "k": "n6",
+   "metin": "2020'de değeri 1 milyar sterlini geçti.",
+   "bas": 17.971,
+   "son": 20.344
+  },
+  {
+   "k": "n7",
+   "metin": "Ders şu: büyük bütçe değil, doğru topluluk.",
+   "bas": 20.444,
+   "son": 22.955
+  },
+  {
+   "k": "n8",
+   "metin": "Sen ürününü ilk kime gönderirdin? Yorumlara yaz.",
+   "bas": 23.205,
+   "son": 26.005
+  },
+  {
+   "k": "n9",
+   "metin": "E-ticaretin perde arkası için, beni de takip et.",
+   "bas": 26.205,
+   "son": 28.89
+  }
+ ],
+ "bitis": 29.59,
+ "ses": "ses.wav",
+ "takipTik": 28.34
+}
