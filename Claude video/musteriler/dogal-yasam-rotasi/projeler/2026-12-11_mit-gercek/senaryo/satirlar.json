@@ -1,0 +1,12 @@
+[
+ {"k":"s01","metin":"Sedef ve egzama hakkında dört iddia. Kaçını bileceksin?"},
+ {"k":"m1s","metin":"Bir: Sedef bulaşıcıdır.","sonra":1.4},
+ {"k":"m1c","metin":"Mit! Sedef bulaşmaz. Bağışıklık sistemiyle ilişkili bir durumdur."},
+ {"k":"m2s","metin":"İki: Stres, sedefi alevlendirebilir.","sonra":1.4},
+ {"k":"m2c","metin":"Gerçek! Stres, sedefi tetikleyebilen etkenlerden biri."},
+ {"k":"m3s","metin":"Üç: Sıcak duş egzamaya iyi gelir.","sonra":1.4},
+ {"k":"m3c","metin":"Mit! Sıcak su cildi kurutabilir. Ilık ve kısa duş öneriliyor."},
+ {"k":"m4s","metin":"Dört: Sedef tırnakları da etkileyebilir.","sonra":1.4},
+ {"k":"m4c","metin":"Gerçek! Sedefi olanların yaklaşık yarısında tırnak bulguları görülebiliyor."},
+ {"k":"s99","metin":"Kaçını bildin? Yorumlara yaz."}
+]

@@ -1,0 +1,72 @@
+{
+ "s01": [
+  "Sedef ve egzama hakkında dört iddia. Kaçını bileceksin?",
+  3.31,
+  1.0,
+  -0.3,
+  "Sedef ve egzama hakkında 4 iddia. Kaçını bileceksin?"
+ ],
+ "m1s": [
+  "Bir: Sedef bulaşıcıdır.",
+  1.85,
+  1.0,
+  -0.01,
+  "1- Sedef bulaşıcıdır."
+ ],
+ "m1c": [
+  "Mit! Sedef bulaşmaz. Bağışıklık sistemiyle ilişkili bir durumdur.",
+  4.03,
+  1.0,
+  -0.06,
+  "Mit, Sedef bulaşmaz, bağışıklık sistemiyle ilişkili bir durumdur."
+ ],
+ "m2s": [
+  "İki: Stres, sedefi alevlendirebilir.",
+  2.32,
+  1.0,
+  -0.08,
+  "2- Stres sedefi alevlendirebilir."
+ ],
+ "m2c": [
+  "Gerçek! Stres, sedefi tetikleyebilen etkenlerden biri.",
+  3.76,
+  1.0,
+  -0.02,
+  "Gerçek. Stres, sedefi tetikleyebilen etkenlerden biri."
+ ],
+ "m3s": [
+  "Üç: Sıcak duş egzamaya iyi gelir.",
+  2.3,
+  1.0,
+  -0.05,
+  "3- Sıcak duş egzamaya iyi gelir."
+ ],
+ "m3c": [
+  "Mit! Sıcak su cildi kurutabilir. Ilık ve kısa duş öneriliyor.",
+  3.99,
+  1.0,
+  -0.12,
+  "Mit, sıcak su cildi kurutabilir.  Ilık ve kısa duş öneriliyor."
+ ],
+ "m4s": [
+  "Dört: Sedef tırnakları da etkileyebilir.",
+  2.26,
+  1.0,
+  -0.01,
+  "4. Sedef tırnakları da etkileyebilir."
+ ],
+ "m4c": [
+  "Gerçek! Sedefi olanların yaklaşık yarısında tırnak bulguları görülebiliyor.",
+  4.24,
+  1.0,
+  -0.05,
+  "Gerçek. Sedefi olanların yaklaşık yarısında tırnak bulguları görülebiliyor."
+ ],
+ "s99": [
+  "Kaçını bildin? Yorumlara yaz.",
+  1.76,
+  1.0,
+  -0.02,
+  "Kaçını bildin? Yorumlara yaz."
+ ]
+}
