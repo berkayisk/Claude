@@ -1,0 +1,11 @@
+[
+ {"k": "n1", "metin": "Üstü çizili fiyat satışı artırır. Ama yanlış kullanırsan ceza yersin."},
+ {"k": "n2", "metin": "Kural bir: eski fiyat gerçek olsun."},
+ {"k": "n3", "metin": "Artık indirimden önceki fiyat, son on günde uyguladığın en düşük fiyat olmalı."},
+ {"k": "n4", "metin": "Kural iki: önce zam, sonra indirim yapma."},
+ {"k": "n5", "metin": "Fiyatı şişirip yüzde elli indirim yazmak aldatıcı reklamdır."},
+ {"k": "n6", "metin": "Kural üç: indirimi açıkça göster."},
+ {"k": "n7", "metin": "Eski fiyat, yeni fiyat ve indirim oranı aynı yerde, net görünsün."},
+ {"k": "n8", "metin": "Sen üstü çizili fiyat kullanıyor musun? Yorumlara yaz."},
+ {"k": "n9", "metin": "E-ticaretin perde arkası için, beni de takip et."}
+]

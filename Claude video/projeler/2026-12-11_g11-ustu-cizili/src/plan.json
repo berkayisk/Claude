@@ -1,0 +1,61 @@
+{
+ "vo": [
+  {
+   "k": "n1",
+   "metin": "Üstü çizili fiyat satışı artırır. Ama yanlış kullanırsan ceza yersin.",
+   "bas": 0.12,
+   "son": 4.19
+  },
+  {
+   "k": "n2",
+   "metin": "Kural 1: eski fiyat gerçek olsun.",
+   "bas": 4.39,
+   "son": 6.337
+  },
+  {
+   "k": "n3",
+   "metin": "Artık indirimden önceki fiyat, son 10 günde uyguladığın en düşük fiyat olmalı.",
+   "bas": 6.437,
+   "son": 10.629
+  },
+  {
+   "k": "n4",
+   "metin": "Kural 2: önce zam, sonra indirim yapma.",
+   "bas": 10.829,
+   "son": 12.974
+  },
+  {
+   "k": "n5",
+   "metin": "Fiyatı şişirip %50 indirim yazmak aldatıcı reklamdır.",
+   "bas": 13.074,
+   "son": 16.136
+  },
+  {
+   "k": "n6",
+   "metin": "Kural 3: indirimi açıkça göster.",
+   "bas": 16.336,
+   "son": 18.487
+  },
+  {
+   "k": "n7",
+   "metin": "Eski fiyat, yeni fiyat ve indirim oranı aynı yerde, net görünsün.",
+   "bas": 18.587,
+   "son": 22.256
+  },
+  {
+   "k": "n8",
+   "metin": "Sen üstü çizili fiyat kullanıyor musun? Yorumlara yaz.",
+   "bas": 22.506,
+   "son": 25.258
+  },
+  {
+   "k": "n9",
+   "metin": "E-ticaretin perde arkası için, beni de takip et.",
+   "bas": 25.458,
+   "son": 28.141
+  }
+ ],
+ "bitis": 28.84,
+ "ses": "ses.wav",
+ "takipTik": 27.58
+}

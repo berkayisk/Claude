@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<style>
+@font-face { font-family: P; font-weight: 600; src: url(../girdiler/fonts/Poppins-SemiBold.ttf); }
+@font-face { font-family: P; font-weight: 700; src: url(../girdiler/fonts/Poppins-Bold.ttf); }
+@font-face { font-family: P; font-weight: 800; src: url(../girdiler/fonts/Poppins-ExtraBold.ttf); }
+@font-face { font-family: P; font-weight: 900; src: url(../girdiler/fonts/Poppins-Black.ttf); }
+/* @eticaretteperdearkasi paleti: gece laciverti + turuncu + krem */
+:root { --zemin:#141a2e; --kart:#1f2740; --tur:#FF8A1F; --krem:#FFF6E8; --yesil:#2ED47A; --kirmizi:#FF5A5A; --soluk:#9fb3cc; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+section { width: 1080px; height: 1350px; position: relative; overflow: hidden; font-family: P, sans-serif; color: white;
+  background: radial-gradient(ellipse at 50% 15%, #26315a 0%, var(--zemin) 70%); padding: 120px 110px 150px;
+  display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+section.tur { background: linear-gradient(160deg, #ff9a3c 0%, var(--tur) 55%, #e8650a 100%); color: #141a2e; }
+.alt { position: absolute; left: 110px; right: 110px; bottom: 60px; display: flex; justify-content: space-between; font-weight: 700; font-size: 30px; opacity: .75; }
+.no { background: rgba(255,255,255,.12); border-radius: 999px; padding: 4px 20px; }
+.tur .no { background: rgba(20,26,46,.12); }
+.rozet { display: inline-block; background: var(--tur); color: #141a2e; font-weight: 900; font-size: 34px; letter-spacing: 2px; border-radius: 999px; padding: 10px 30px; }
+h1 { font-weight: 900; font-size: 112px; line-height: 1.0; letter-spacing: -2px; }
+h2 { font-weight: 900; font-size: 96px; line-height: 1.03; letter-spacing: -1px; margin-top: 30px; }
+p { font-weight: 600; font-size: 48px; line-height: 1.35; margin-top: 34px; }
+.vurgu { color: var(--tur); }
+.num { position: absolute; right: 60px; top: 30px; font-weight: 900; font-size: 380px; line-height: 1; color: rgba(255,138,31,.12); }
+.ipucu { width: 100%; margin-top: 40px; background: var(--kart); border-left: 12px solid var(--tur); border-radius: 22px; padding: 30px 34px; font-weight: 700; font-size: 42px; line-height: 1.3; }
+.ipucu b { color: var(--tur); }
+.kaynak { margin-top: 26px; font-weight: 600; font-size: 28px; color: var(--soluk); }
+.liste { width: 100%; margin-top: 30px; }
+.liste div { display: flex; align-items: center; gap: 22px; font-weight: 800; font-size: 44px; padding: 14px 0; border-bottom: 3px solid rgba(20,26,46,.15); }
+.liste span { flex: none; width: 64px; height: 64px; border-radius: 32px; background: #141a2e; color: var(--tur); display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 36px; }
+
+table { width: 100%; border-collapse: separate; border-spacing: 10px; margin-top: 40px; }
+th { font-weight: 800; font-size: 34px; color: var(--soluk); padding: 6px; }
+th.k { color: var(--tur); }
+td { background: var(--kart); border-radius: 18px; text-align: center; font-weight: 900; font-size: 50px; height: 118px; }
+td.y { background: rgba(46,212,122,.18); color: var(--yesil); }
+td.s { background: rgba(255,194,71,.18); color: #FFC247; }
+td.k { background: rgba(255,90,90,.18); color: var(--kirmizi); font-size: 34px; }
+td.bas { background: none; color: var(--tur); font-size: 40px; }
+.formul { width: 100%; margin-top: 40px; background: var(--krem); color: #141a2e; border-radius: 26px; padding: 34px; text-align: center; font-weight: 900; font-size: 54px; line-height: 1.25; }
+.lejant { display: flex; gap: 26px; margin-top: 26px; font-weight: 700; font-size: 30px; }
+.lejant span { display: inline-block; width: 26px; height: 26px; border-radius: 8px; vertical-align: -4px; margin-right: 8px; }
+
+.adim { font-weight: 900; font-size: 40px; color: var(--tur); letter-spacing: 3px; }
+p b { color: var(--tur); }
+.kutu { width: 100%; box-sizing: border-box; border-radius: 26px; padding: 28px 34px; margin-top: 26px; }
+.kutu .et { font-weight: 900; font-size: 32px; letter-spacing: 3px; }
+.kutu .m { font-weight: 700; font-size: 44px; line-height: 1.3; margin-top: 8px; }
+.oz { background: var(--kart); color: var(--soluk); }
+.oz .et { color: var(--kirmizi); }
+.fy { background: var(--krem); color: #141a2e; }
+.fy .et { color: #0f9d58; }
+.fy .m { font-weight: 800; }
+.urun { font-size: 120px; line-height: 1; }
+</style></head><body>
+<section>
+  <div class="rozet">KAYDET 📌</div>
+  <h1 style="margin-top:50px;">ÖZELLİK<br>DEĞİL<br><span class="vurgu">FAYDA</span></h1>
+  <p>Ürün açıklamasını satışa çeviren<br>5 önce / sonra örneği.</p>
+  <div class="alt"><span>@eticaretteperdearkasi</span><span class="no">1/8 →</span></div></section>
+<section>
+  <div class="adim">FARK NE?</div>
+  <h2>Müşteri ürünü değil,<br><span class='vurgu'>sonucu</span> satın alır.</h2>
+  <div class="kutu oz"><div class="et">ÖZELLİK</div><div class="m">Ürün <b style="color:var(--krem)">ne</b>?</div></div>
+  <div class="kutu fy"><div class="et">FAYDA</div><div class="m">Müşterinin hayatında <b style="color:#e8650a">ne değişir</b>?</div></div>
+  <div class="alt"><span>@eticaretteperdearkasi</span><span class="no">2/8</span></div></section>
+<section>
+  <div class="num">1</div>
+  <div class="urun">☕</div>
+  <div class="adim" style="margin-top:20px;">ÖRNEK 1 · TERMOS</div>
+  <div class="kutu oz"><div class="et">✗ ÖZELLİK</div><div class="m">Paslanmaz çelik, çift cidarlı, 500 ml.</div></div>
+  <div class="kutu fy"><div class="et">✓ FAYDA</div><div class="m">Sabah koyduğun kahve öğlen hâlâ sıcak.</div></div>
+  <div class="alt"><span>@eticaretteperdearkasi</span><span class="no">3/8</span></div></section>
+<section>
+  <div class="num">2</div>
+  <div class="urun">🔋</div>
+  <div class="adim" style="margin-top:20px;">ÖRNEK 2 · POWERBANK</div>
+  <div class="kutu oz"><div class="et">✗ ÖZELLİK</div><div class="m">10.000 mAh kapasite.</div></div>
+  <div class="kutu fy"><div class="et">✓ FAYDA</div><div class="m">Telefonunu iki kez tam şarj eder; uzun günde prizi aramazsın.</div></div>
+  <div class="alt"><span>@eticaretteperdearkasi</span><span class="no">4/8</span></div></section>
+<section>
+  <div class="num">3</div>
+  <div class="urun">👟</div>
+  <div class="adim" style="margin-top:20px;">ÖRNEK 3 · SPOR AYAKKABI</div>
+  <div class="kutu oz"><div class="et">✗ ÖZELLİK</div><div class="m">Memory foam taban.</div></div>
+  <div class="kutu fy"><div class="et">✓ FAYDA</div><div class="m">Bütün gün ayaktasın, akşam ayağın ağrımıyor.</div></div>
+  <div class="alt"><span>@eticaretteperdearkasi</span><span class="no">5/8</span></div></section>
+<section>
+  <div class="num">4</div>
+  <div class="urun">🛏️</div>
+  <div class="adim" style="margin-top:20px;">ÖRNEK 4 · NEVRESIM</div>
+  <div class="kutu oz"><div class="et">✗ ÖZELLİK</div><div class="m">%100 pamuk, 200 tel.</div></div>
+  <div class="kutu fy"><div class="et">✓ FAYDA</div><div class="m">Nefes alır; yazın terletmez, yıkadıkça yumuşar.</div></div>
+  <div class="alt"><span>@eticaretteperdearkasi</span><span class="no">6/8</span></div></section>
+<section>
+  <div class="num">5</div>
+  <div class="urun">🎒</div>
+  <div class="adim" style="margin-top:20px;">ÖRNEK 5 · SIRT ÇANTASI</div>
+  <div class="kutu oz"><div class="et">✗ ÖZELLİK</div><div class="m">Su itici kumaş, 15,6" laptop bölmesi.</div></div>
+  <div class="kutu fy"><div class="et">✓ FAYDA</div><div class="m">Yağmurda laptopun kuru kalır, sırtın rahat eder.</div></div>
+  <div class="alt"><span>@eticaretteperdearkasi</span><span class="no">7/8</span></div></section>
+<section class="tur">
+  <h2 style="margin-top:0; color:#141a2e;">FORMÜL</h2>
+  <div class="formul" style="margin-top:30px;">Özellik + <span style="color:#e8650a">“yani”</span> + fayda</div>
+  <p style="font-weight:700; font-size:40px; margin-top:30px;">“10.000 mAh, <b style="color:#141a2e">yani</b> telefonun iki kez dolar.”<br>Açıklamandaki her özelliğin yanına bir “yani” ekle.</p>
+  <p style="font-weight:900; font-size:46px; margin-top:28px;">Senin ürününün en büyük faydası ne?<br>Yorumlara yaz 💬</p>
+  <div class="alt" style="color:#141a2e;"><span>@eticaretteperdearkasi</span><span class="no">8/8</span></div></section>
+</body></html>
