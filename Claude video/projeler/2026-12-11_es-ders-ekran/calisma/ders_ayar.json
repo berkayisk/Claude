@@ -1,0 +1,648 @@
+{
+ "kod": "İB-2.1",
+ "baslik": "Instagram hesabını kur",
+ "seri": "İlk Basamak",
+ "video": "derin_1440.mp4",
+ "yuz": [
+  997,
+  505
+ ],
+ "ses": "calisma/ham.wav",
+ "kesme": false,
+ "altyazi_karakter": 48,
+ "duzelt": {},
+ "ilk_plan": "genis",
+ "kamera": [
+  {
+   "ifade": "Neden bir profesyonel",
+   "mod": "yakin"
+  },
+  {
+   "ifade": "Şimdi gelin birlikte",
+   "mod": "genis"
+  },
+  {
+   "ifade": "Ya, bunlar baktığınızda",
+   "mod": "yakin"
+  },
+  {
+   "ifade": "Profil resmini şimdilik",
+   "mod": "genis"
+  },
+  {
+   "ifade": "Evet, bu videoda yapmamız",
+   "mod": "yakin"
+  }
+ ],
+ "olaylar": [
+  {
+   "tip": "altbant",
+   "ifade": "Hepinize merhabalar",
+   "bitis": "birlikte adım adım kuruyor",
+   "once": 0,
+   "sonra": -0.2,
+   "ad": "Berkay Işık",
+   "unvan": "Etkileşim Sihirbazı"
+  },
+  {
+   "tip": "liste",
+   "ifade": "Önce Instagram hesabınızı",
+   "bitis": "kuruyor olacağız",
+   "taraf": "sag",
+   "once": 0.2,
+   "sonra": 0.8,
+   "baslik": "Bu modülde kuracağımız hesaplar",
+   "tikli": true,
+   "ogeler": [
+    {
+     "metin": "Instagram",
+     "ifade": "Instagram hesabınızı"
+    },
+    {
+     "metin": "Facebook",
+     "ifade": "Facebook hesabınızı"
+    },
+    {
+     "metin": "Meta Business",
+     "ifade": "Meta Business"
+    },
+    {
+     "metin": "WhatsApp Business",
+     "ifade": "WhatsApp Business"
+    }
+   ]
+  },
+  {
+   "tip": "liste",
+   "ifade": "Neden bir profesyonel",
+   "bitis": "çok çok değerli",
+   "taraf": "sag",
+   "once": 0.2,
+   "sonra": 0.6,
+   "baslik": "Neden profesyonel hesap?",
+   "ogeler": [
+    {
+     "metin": "İstatistikler",
+     "ifade": "İstatistikler"
+    },
+    {
+     "metin": "İletişim butonları",
+     "ifade": "iletişim butonları"
+    },
+    {
+     "metin": "Kategori",
+     "ifade": "kategori"
+    }
+   ]
+  },
+  {
+   "tip": "liste",
+   "ifade": "Hatta bunları yapmamanız",
+   "bitis": "Bunlardan uzak duralım",
+   "taraf": "sag",
+   "once": 0,
+   "sonra": 0.4,
+   "baslik": "İlk günlerde bunlardan uzak dur",
+   "ogeler": [
+    {
+     "metin": "Rastgele takip"
+    },
+    {
+     "metin": "Tanıdıklarına önermek"
+    },
+    {
+     "metin": "\"GT yapar mısın?\"",
+     "ifade": "GT yapar"
+    },
+    {
+     "metin": "Hedef: kendi kitleni bulmak",
+     "ifade": "Bizim kendi kitlemizi"
+    }
+   ]
+  },
+  {
+   "tip": "akis",
+   "ifade": "Bunu ilerleyen aşamalarda",
+   "bitis": "net şekilde göreceksiniz",
+   "taraf": "sag",
+   "once": 0,
+   "sonra": -0.1,
+   "baslik": "Meta Business için gerekenler",
+   "ogeler": [
+    {
+     "metin": "Facebook hesabı",
+     "alt": "önce kişisel hesap",
+     "ifade": "Facebook hesabımız olmalı"
+    },
+    {
+     "metin": "Facebook sayfası",
+     "alt": "markanın sayfası",
+     "ifade": "Facebook sayfamız"
+    },
+    {
+     "metin": "Instagram'ı sayfaya bağla",
+     "alt": "reklamlar için şart",
+     "ifade": "Facebook sayfamızda bu"
+    }
+   ]
+  },
+  {
+   "tip": "siradaki",
+   "ifade": "Artık bundan sonraki videoda",
+   "bitis": "bir sonraki eğitime geç",
+   "taraf": "sag",
+   "once": 0.2,
+   "sonra": 0.5,
+   "kod2": "İB-2.2",
+   "baslik2": "Doğru profil",
+   "not": "Biyografi, profil fotoğrafı, öne çıkanlar"
+  }
+ ],
+ "ekran": {
+  "parcalar": [
+   {
+    "a": 56.0,
+    "b": 95.9,
+    "video": "ekran1_h.mp4",
+    "x": 9.5,
+    "y": 49.4,
+    "mod": "yan"
+   },
+   {
+    "a": 95.9,
+    "b": 129.8,
+    "video": "ekran1_h.mp4",
+    "x": 54.0,
+    "y": 93.4,
+    "mod": "yan"
+   },
+   {
+    "a": 137.1,
+    "b": 140.6,
+    "video": "ekran2_h.mp4",
+    "x": 24.6,
+    "y": 28.1,
+    "mod": "yan"
+   },
+   {
+    "a": 158.2,
+    "b": 167.0,
+    "video": "ekran2_h.mp4",
+    "x": 44.6,
+    "y": 53.4,
+    "mod": "yan"
+   },
+   {
+    "a": 167.0,
+    "b": 173.5,
+    "video": "ekran2_h.mp4",
+    "x": 55.0,
+    "y": 68.5,
+    "mod": "yan"
+   },
+   {
+    "a": 173.5,
+    "b": 177.8,
+    "video": "ekran2_h.mp4",
+    "x": 73.0,
+    "y": 77.3,
+    "mod": "yan"
+   },
+   {
+    "a": 177.8,
+    "b": 184.6,
+    "video": "ekran2_h.mp4",
+    "x": 77.3,
+    "y": 84.1,
+    "mod": "tam"
+   },
+   {
+    "a": 184.6,
+    "b": 199.3,
+    "video": "ekran2_h.mp4",
+    "x": 84.1,
+    "y": 98.8,
+    "mod": "yan"
+   },
+   {
+    "a": 199.3,
+    "b": 222.8,
+    "video": "ekran2_h.mp4",
+    "x": 103.5,
+    "y": 126.9,
+    "mod": "yan"
+   },
+   {
+    "a": 222.8,
+    "b": 225.4,
+    "video": "ekran2_h.mp4",
+    "x": 126.9,
+    "y": 127.7,
+    "mod": "yan"
+   },
+   {
+    "a": 225.4,
+    "b": 236.4,
+    "video": "ekran2_h.mp4",
+    "x": 127.9,
+    "y": 140.6,
+    "mod": "yan"
+   },
+   {
+    "a": 275.7,
+    "b": 281.4,
+    "video": "ekran2_h.mp4",
+    "x": 187.0,
+    "y": 193.8,
+    "mod": "yan"
+   },
+   {
+    "a": 281.4,
+    "b": 300.4,
+    "video": "ekran2_h.mp4",
+    "x": 200.0,
+    "y": 216.4,
+    "mod": "yan"
+   },
+   {
+    "a": 300.4,
+    "b": 313.0,
+    "video": "ekran2_h.mp4",
+    "x": 216.4,
+    "y": 234.0,
+    "mod": "yan"
+   },
+   {
+    "a": 313.0,
+    "b": 320.6,
+    "video": "ekran2_h.mp4",
+    "x": 234.0,
+    "y": 242.4,
+    "mod": "yan"
+   },
+   {
+    "a": 320.6,
+    "b": 330.6,
+    "video": "ekran2_h.mp4",
+    "x": 242.4,
+    "y": 257.5,
+    "mod": "yan"
+   },
+   {
+    "a": 330.6,
+    "b": 338.0,
+    "video": "ekran2_h.mp4",
+    "x": 257.5,
+    "y": 264.5,
+    "mod": "yan"
+   },
+   {
+    "a": 338.0,
+    "b": 339.4,
+    "video": "ekran2_h.mp4",
+    "x": 264.5,
+    "y": 266.0,
+    "mod": "yan"
+   },
+   {
+    "a": 339.4,
+    "b": 343.1,
+    "video": "ekran2_h.mp4",
+    "x": 268.1,
+    "y": 270.0,
+    "mod": "yan"
+   },
+   {
+    "a": 343.1,
+    "b": 346.4,
+    "video": "ekran2_h.mp4",
+    "x": 270.0,
+    "y": 280.0,
+    "mod": "yan"
+   },
+   {
+    "a": 346.4,
+    "b": 357.5,
+    "video": "ekran2_h.mp4",
+    "x": 280.0,
+    "y": 295.3,
+    "mod": "yan"
+   },
+   {
+    "a": 357.5,
+    "b": 359.9,
+    "video": "ekran2_h.mp4",
+    "x": 295.3,
+    "y": 297.7,
+    "mod": "yan"
+   },
+   {
+    "a": 359.9,
+    "b": 365.1,
+    "video": "ekran2_h.mp4",
+    "x": 297.7,
+    "y": 303.3,
+    "mod": "tam"
+   },
+   {
+    "a": 365.1,
+    "b": 366.4,
+    "video": "ekran2_h.mp4",
+    "x": 303.3,
+    "y": 304.6,
+    "mod": "yan"
+   },
+   {
+    "a": 391.2,
+    "b": 393.5,
+    "video": "ekran2_h.mp4",
+    "x": 330.2,
+    "y": 332.4,
+    "mod": "yan"
+   },
+   {
+    "a": 393.5,
+    "b": 419.0,
+    "video": "ekran2_h.mp4",
+    "x": 332.4,
+    "y": 366.6,
+    "mod": "yan"
+   },
+   {
+    "a": 419.0,
+    "b": 426.2,
+    "video": "ekran2_h.mp4",
+    "x": 366.6,
+    "y": 376.0,
+    "mod": "yan"
+   },
+   {
+    "a": 426.2,
+    "b": 433.0,
+    "video": "ekran2_h.mp4",
+    "x": 376.0,
+    "y": 382.5,
+    "mod": "yan"
+   },
+   {
+    "a": 433.0,
+    "b": 437.0,
+    "video": "ekran2_h.mp4",
+    "x": 382.5,
+    "y": 388.5,
+    "mod": "yan"
+   },
+   {
+    "a": 437.0,
+    "b": 441.4,
+    "video": "ekran2_h.mp4",
+    "x": 388.5,
+    "y": 395.0,
+    "mod": "yan"
+   },
+   {
+    "a": 441.4,
+    "b": 448.6,
+    "video": "ekran2_h.mp4",
+    "x": 395.0,
+    "y": 403.0,
+    "mod": "yan"
+   },
+   {
+    "a": 448.6,
+    "b": 452.3,
+    "video": "ekran2_h.mp4",
+    "x": 403.0,
+    "y": 405.5,
+    "mod": "yan"
+   },
+   {
+    "a": 452.3,
+    "b": 455.2,
+    "video": "ekran2_h.mp4",
+    "x": 405.5,
+    "y": 418.5,
+    "mod": "yan"
+   }
+  ],
+  "oklar": [
+   {
+    "s": 84.1,
+    "son": 92.0,
+    "x": 400,
+    "y": 935,
+    "yon": "alt"
+   },
+   {
+    "s": 95.9,
+    "son": 100.0,
+    "x": 400,
+    "y": 935,
+    "yon": "alt"
+   },
+   {
+    "s": 128.4,
+    "son": 129.8,
+    "x": 585,
+    "y": 1150,
+    "yon": "alt"
+   },
+   {
+    "s": 137.1,
+    "son": 139.0,
+    "x": 585,
+    "y": 1550,
+    "yon": "alt"
+   },
+   {
+    "s": 158.2,
+    "son": 160.6,
+    "x": 680,
+    "y": 2364,
+    "yon": "sag"
+   },
+   {
+    "s": 169.5,
+    "son": 173.4,
+    "x": 400,
+    "y": 460,
+    "yon": "alt"
+   },
+   {
+    "s": 199.3,
+    "son": 203.5,
+    "x": 400,
+    "y": 460,
+    "yon": "alt"
+   },
+   {
+    "s": 222.9,
+    "son": 225.3,
+    "x": 740,
+    "y": 1455,
+    "yon": "sag"
+   },
+   {
+    "s": 284.7,
+    "son": 287.9,
+    "x": 930,
+    "y": 410,
+    "yon": "sag"
+   },
+   {
+    "s": 288.2,
+    "son": 291.4,
+    "x": 540,
+    "y": 275,
+    "yon": "alt"
+   },
+   {
+    "s": 300.4,
+    "son": 302.9,
+    "x": 1050,
+    "y": 250,
+    "yon": "alt"
+   },
+   {
+    "s": 310.2,
+    "son": 313.0,
+    "x": 720,
+    "y": 1656,
+    "yon": "sag"
+   },
+   {
+    "s": 315.0,
+    "son": 317.0,
+    "x": 1020,
+    "y": 545,
+    "yon": "alt"
+   },
+   {
+    "s": 317.0,
+    "son": 320.6,
+    "x": 680,
+    "y": 654,
+    "yon": "sag"
+   },
+   {
+    "s": 326.1,
+    "son": 328.3,
+    "x": 580,
+    "y": 1518,
+    "yon": "sag"
+   },
+   {
+    "s": 328.3,
+    "son": 330.5,
+    "x": 560,
+    "y": 1275,
+    "yon": "sag"
+   },
+   {
+    "s": 330.6,
+    "son": 331.4,
+    "x": 585,
+    "y": 2380,
+    "yon": "alt"
+   },
+   {
+    "s": 332.2,
+    "son": 337.9,
+    "x": 300,
+    "y": 290,
+    "yon": "alt"
+   },
+   {
+    "s": 339.5,
+    "son": 343.1,
+    "x": 330,
+    "y": 390,
+    "yon": "sag"
+   },
+   {
+    "s": 349.7,
+    "son": 355.7,
+    "x": 300,
+    "y": 780,
+    "yon": "sag"
+   },
+   {
+    "s": 391.2,
+    "son": 393.0,
+    "x": 585,
+    "y": 2350,
+    "yon": "alt"
+   },
+   {
+    "s": 396.7,
+    "son": 399.2,
+    "x": 830,
+    "y": 900,
+    "yon": "sag"
+   },
+   {
+    "s": 405.4,
+    "son": 408.0,
+    "x": 700,
+    "y": 1011,
+    "yon": "sag"
+   },
+   {
+    "s": 417.1,
+    "son": 419.0,
+    "x": 1056,
+    "y": 260,
+    "yon": "alt"
+   },
+   {
+    "s": 422.6,
+    "son": 425.9,
+    "x": 700,
+    "y": 935,
+    "yon": "sag"
+   },
+   {
+    "s": 431.5,
+    "son": 436.0,
+    "x": 905,
+    "y": 549,
+    "yon": "sol"
+   },
+   {
+    "s": 441.4,
+    "son": 443.2,
+    "x": 240,
+    "y": 1425,
+    "yon": "sag"
+   },
+   {
+    "s": 449.2,
+    "son": 450.0,
+    "x": 438,
+    "y": 400,
+    "yon": "alt"
+   },
+   {
+    "s": 450.0,
+    "son": 450.8,
+    "x": 729,
+    "y": 400,
+    "yon": "alt"
+   },
+   {
+    "s": 450.8,
+    "son": 452.3,
+    "x": 1020,
+    "y": 400,
+    "yon": "alt"
+   },
+   {
+    "s": 365.1,
+    "son": 366.4,
+    "x": 585,
+    "y": 2250,
+    "yon": "alt"
+   }
+  ]
+ }
+}

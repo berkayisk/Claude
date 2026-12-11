@@ -7,6 +7,7 @@ import "@fontsource/inter/700.css";
 import "@fontsource/inter/900.css";
 import { HaritaPanel, HaritaVeri } from "./HaritaPanel";
 import { AboneOl, InstagramEtiketi } from "./AboneOl";
+import { EkranKaydi, EkranVeri, ekranDurum, ekranBloklari } from "./EkranKaydi";
 import "@fontsource/poppins/800.css";
 
 // Merdiven eğitim dersi şablonu (Etkileşim Sihirbazı) — referans: projeler/2026-12-03_es-ib-0-1
@@ -33,7 +34,8 @@ export type DersVeri = {
   temel: { t: number; mod: string }[];
   kamera: { s: number; e: number; mod: string }[];
   toplamKare: number; muzik?: string; muzikSes?: number;
-  jenerikT?: number; // YouTube: jeneriğin videoya gireceği an (kaynak sn); yoksa en başta
+  jenerikT?: number;
+  ekran?: EkranVeri; // telefon ekran kaydı (EkranKaydi.tsx): yan / tam ekran parçalar + oklar // YouTube: jeneriğin videoya gireceği an (kaynak sn); yoksa en başta
   // Sıfırdan Satışa kanal öğeleri (YouTube): Abone Ol butonu + Instagram etiketi
   kanal?: {
     aboneOl?: { s: number; sure: number; x?: number; y?: number; k?: number; o?: number }[];
@@ -384,7 +386,8 @@ export const Ders: React.FC<{ v: DersVeri; harita?: HaritaVeri }> = ({ v, harita
   const son = v.toplamKare;
   const ac = interpolate(f, [0, 20], [0, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
   const kapa = interpolate(f, [son - 26, son - 1], [1, 0], { ...clamp, easing: Easing.in(Easing.cubic) });
-  const genelBlur = (1 - ac) * 10 + pg * 18 + bg * 22;
+  const ek = ekranDurum(v.ekran, t);
+  const genelBlur = (1 - ac) * 10 + pg * 18 + bg * 22 + ek.tam * ek.gor * 22;
 
   return (
     <AbsoluteFill lang="tr" style={{ background: "#000" }}>
@@ -418,6 +421,7 @@ export const Ders: React.FC<{ v: DersVeri; harita?: HaritaVeri }> = ({ v, harita
           );
           return null;
         })}
+        {v.ekran && <EkranKaydi e={v.ekran} f={f} />}
         <Altyazi v={v} f={f} />
         {(v.kanal?.aboneOl ?? []).map((a, n) => (
           <Sequence key={`ab${n}`} from={Math.round(a.s * FPS)} durationInFrames={Math.round(a.sure * FPS)}>
@@ -437,6 +441,9 @@ export const Ders: React.FC<{ v: DersVeri; harita?: HaritaVeri }> = ({ v, harita
       {v.muzik && <Audio src={staticFile(v.muzik)} volume={(fr) => (v.muzikSes ?? 0.04) * interpolate(fr, [0, 30, son - 45, son], [0, 1, 1, 0], clamp)} />}
       <Sequence from={3} durationInFrames={30}><Audio src={staticFile("sfx/giris.wav")} volume={0.2} /></Sequence>
       <Sequence from={Math.max(0, son - 46)} durationInFrames={46}><Audio src={staticFile("sfx/cikis.wav")} volume={0.12} /></Sequence>
+      {v.ekran && ekranBloklari(v.ekran).map((b, n) => (
+        <Sequence key={`ek${n}`} from={Math.max(0, Math.round((b.a + 0.05) * FPS))} durationInFrames={30}><Audio src={staticFile("sfx/panel.wav")} volume={0.1} /></Sequence>
+      ))}
       {v.olaylar.map((o, n) => {
         const kare = Math.round((o.tip === "altbant" ? o.s + 0.6 : o.s + 0.25) * FPS);
         const ses = o.tip === "panel" || o.tip === "broll" ? "sfx/panel.wav" : "sfx/kart.wav";

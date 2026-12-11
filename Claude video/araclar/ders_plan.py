@@ -192,12 +192,26 @@ def temel_mod(t):
 for o in olaylar:
     if o.get("taraf") in ("sag", "sol"):
         kamera.append({"s": round(o["s"] - 0.35, 3), "e": o["son"], "mod": "kisi_sol" if o["taraf"] == "sag" else "kisi_sag"})
+# ---------- ekran kaydı (kesmesiz derslerde kaynak sn = ders sn) ----------
+EKRAN = AYAR.get("ekran")
+if EKRAN:
+    EKRAN = json.loads(json.dumps(EKRAN))
+    for x in EKRAN["parcalar"]:
+        x["a"] = round(kaynak2tl(x["a"]), 3); x["b"] = round(kaynak2tl(x["b"]), 3)
+    for o in EKRAN.get("oklar", []):
+        o["s"] = round(kaynak2tl(o["s"]), 3); o["son"] = round(kaynak2tl(o["son"]), 3)
+    # yan modda kamera kişiyi sola alır (telefon sağda)
+    p = sorted(EKRAN["parcalar"], key=lambda x: x["a"]); bloklar = []
+    for x in p:
+        if bloklar and x["a"] - bloklar[-1][1] < 0.05: bloklar[-1][1] = x["b"]
+        else: bloklar.append([x["a"], x["b"]])
+    for a_, b_ in bloklar: kamera.append({"s": round(a_ - 0.35, 3), "e": round(b_ + 0.2, 3), "mod": "kisi_sol"})
 veri = {
     "kod": AYAR["kod"], "baslik": AYAR["baslik"], "seri": AYAR["seri"], "etiket": AYAR.get("etiket"),
     "video": AYAR.get("video", "derin_1440.mp4"), "yuz": AYAR.get("yuz", [940, 480]),
     "parcalar": parcalar, "altyazi": altyazi, "olaylar": olaylar,
     "temel": temel, "kamera": kamera, "toplamKare": TOPLAM,
-    "kanal": AYAR.get("kanal"), "jenerikT": AYAR.get("jenerik_t"), "muzik": AYAR.get("muzik"), "muzikSes": AYAR.get("muzik_ses", 0.05),
+    "kanal": AYAR.get("kanal"), "jenerikT": AYAR.get("jenerik_t"), "muzik": AYAR.get("muzik"), "muzikSes": AYAR.get("muzik_ses", 0.05), "ekran": EKRAN,
 }
 json.dump(veri, open(f"{P}/src/ders.json", "w"), ensure_ascii=False, indent=1)
 kesilen = SURE - TOPLAM / FPS
