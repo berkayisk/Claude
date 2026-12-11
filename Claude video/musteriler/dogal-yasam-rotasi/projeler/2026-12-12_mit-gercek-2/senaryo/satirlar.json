@@ -1,0 +1,12 @@
+[
+ {"k":"s01","metin":"Cilt hakkında dört iddia daha. Bu sefer kaçını bileceksin?"},
+ {"k":"m1s","metin":"Bir: Kepek kuru saç derisinden olur.","sonra":1.4},
+ {"k":"m1c","metin":"Mit! Kepek çoğu zaman yağlı saç derisinde görülür ve bir mayayla ilişkilidir."},
+ {"k":"m2s","metin":"İki: Egzama sadece çocuklarda olur.","sonra":1.4},
+ {"k":"m2c","metin":"Mit! Yetişkinlerde de görülür. Bir araştırmada yetişkinlerin yaklaşık yüzde yedisinde bulundu."},
+ {"k":"m3s","metin":"Üç: Sedef kışın artabilir.","sonra":1.4},
+ {"k":"m3c","metin":"Gerçek! Soğuk ve kuru hava ile az güneş, birçok kişide sedefi artırabiliyor."},
+ {"k":"m4s","metin":"Dört: Kaşımak kaşıntıyı geçirir.","sonra":1.4},
+ {"k":"m4c","metin":"Mit! Kaşımak cildi tahriş eder ve kaşıntıyı daha da artırabilir."},
+ {"k":"s99","metin":"Kaçını bildin? Yorumlara yaz."}
+]

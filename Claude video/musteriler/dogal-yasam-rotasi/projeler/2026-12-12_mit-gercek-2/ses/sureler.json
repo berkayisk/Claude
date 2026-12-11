@@ -1,0 +1,72 @@
+{
+ "s01": [
+  "Cilt hakkında dört iddia daha. Bu sefer kaçını bileceksin?",
+  3.43,
+  1.0,
+  -0.15,
+  "Cilt hakkında 4 iddia daha. Bu sefer kaçını bileceksin?"
+ ],
+ "m1s": [
+  "Bir: Kepek kuru saç derisinden olur.",
+  2.07,
+  1.0,
+  -0.05,
+  "1. Kepek kuru saç derisinden olur."
+ ],
+ "m1c": [
+  "Mit! Kepek çoğu zaman yağlı saç derisinde görülür ve bir mayayla ilişkilidir.",
+  4.78,
+  1.0,
+  -0.03,
+  "Mit, kepek çoğu zaman yağlı saç derisinde görülür ve bir mayayla ilişkilidir."
+ ],
+ "m2s": [
+  "İki: Egzama sadece çocuklarda olur.",
+  2.37,
+  1.0,
+  -0.03,
+  "2. Egzama sadece çocuklarda olur."
+ ],
+ "m2c": [
+  "Mit! Yetişkinlerde de görülür. Bir araştırmada yetişkinlerin yaklaşık yüzde yedisinde bulundu.",
+  5.57,
+  1.0,
+  -0.01,
+  "MİT yetişkinlerde de görülür. Bir araştırmada yetişkinlerin yaklaşık %7'sinde bulundu."
+ ],
+ "m3s": [
+  "Üç: Sedef kışın artabilir.",
+  2.01,
+  1.0,
+  -0.01,
+  "3. Sedef kışın artabilir."
+ ],
+ "m3c": [
+  "Gerçek! Soğuk ve kuru hava ile az güneş, birçok kişide sedefi artırabiliyor.",
+  4.34,
+  1.0,
+  -0.26,
+  "Gerçek. Soğuk ve kuru hava ile az güneş birçok kişi de sedefi artırabiliyor."
+ ],
+ "m4s": [
+  "Dört: Kaşımak kaşıntıyı geçirir.",
+  2.02,
+  1.0,
+  -0.11,
+  "4. Kaşımak kaşıntıyı geçirir."
+ ],
+ "m4c": [
+  "Mit! Kaşımak cildi tahriş eder ve kaşıntıyı daha da artırabilir.",
+  3.64,
+  1.0,
+  -0.1,
+  "Mit, kaşımak cildi tahriş eder ve kaşıntıyı daha da artırabilir."
+ ],
+ "s99": [
+  "Kaçını bildin? Yorumlara yaz.",
+  1.8,
+  1.0,
+  -0.0,
+  "Kaçını bildin? Yorumlara yaz."
+ ]
+}
