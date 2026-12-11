@@ -151,12 +151,14 @@
    "tarih": "2026-12-11",
    "reels": "Üstü çizili fiyat: dürüst nasıl kullanılır?",
    "karusel": "Özellik değil fayda: açıklama örnekleri",
-   "durum": "uretildi",
+   "durum": "paylasildi",
    "proje": "projeler/2026-12-11_g11-ustu-cizili",
    "klasor": "yayin/2026-12-11",
    "karusel_media_id": "18186927046428459",
    "karusel_durum": "paylasildi",
-   "ai_etiketi": true
+   "ai_etiketi": true,
+   "reels_media_id": "18114886265234089",
+   "reels_yorum_id": "18158080924464165"
   },
   {
    "gun": 12,
