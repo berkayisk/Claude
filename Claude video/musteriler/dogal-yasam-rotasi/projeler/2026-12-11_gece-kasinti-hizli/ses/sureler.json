@@ -1,0 +1,51 @@
+{
+ "s01": [
+  "Geceleri kaşıntın artıyor değil mi?",
+  1.91,
+  1.0,
+  -0.03,
+  "Geceleri kaşıntın artıyor değil mi?"
+ ],
+ "s02": [
+  "Bu senin hayal gücün değil.",
+  1.4,
+  1.0,
+  -0.0,
+  "Bu senin hayal gücün değil."
+ ],
+ "s03": [
+  "İki yüz kırk bir kişilik bir araştırmada kaşıntı, akşam sekizle gece yarısı arasında zirve yaptı.",
+  5.01,
+  0.994,
+  -0.06,
+  "241 kişilik bir araştırmada kaşıntı akşam 8 ile gece yarısı arasında zirve yaptı."
+ ],
+ "s05": [
+  "İkinci sebep: ısı. Uykuda cildin ısınıyor, kaşıntı artabiliyor.",
+  4.18,
+  1.0,
+  -0.02,
+  "İkinci sebep, ısı. Uykuda cildin ısınıyor, kaşıntı artabiliyor."
+ ],
+ "s06": [
+  "Ve egzaması olanların yaklaşık yüzde kırk üçünde uyku sorunu görülüyor.",
+  4.1,
+  1.0,
+  -0.02,
+  "Ve egzaması olanların yaklaşık %43'ünde uyku sorunu görülüyor."
+ ],
+ "s07": [
+  "Senin kaşıntın gece mi gündüz mü artıyor? Yorumlara yaz.",
+  3.49,
+  1.0,
+  -0.05,
+  "Senin kaşıntın gece mi gündüz mü artıyor? Yorumlara yaz."
+ ],
+ "s04": [
+  "Birinci sebep: kortizol. Vücudunun iltihap freni geceleri en düşükte.",
+  4.64,
+  1.0,
+  -0.23,
+  "Birinci sebep, kortizol, vücudunun iltihap freni geceleri en düşükte."
+ ]
+}

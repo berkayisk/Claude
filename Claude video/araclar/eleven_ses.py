@@ -4,7 +4,7 @@ Kullanım:
   python3 araclar/eleven_ses.py satirlar.json cikti/ --ses <voice_id> [--model eleven_multilingual_v2] [--deneme 4]
 satirlar.json: [{"k":"s01","metin":"...", "dosya":"hazir.mp3"(ops: hazır kayıt, üretme), "model":"eleven_v3"(ops), "yazim":"..."(ops: seslendirmeye giden yazım)}]
 - Anahtar ağ vekili tarafından eklenir (api.elevenlabs.io); kodda anahtar yok.
-- Süreklilik için previous_text / next_text gönderilir.
+- Süreklilik için previous_text / next_text gönderilir. Konuşma hızı: ELEVEN_HIZ=1.08 (ortam değişkeni).
 - Çıktı: cikti/<k>.wav (48 kHz mono, baş/son sessizliği kırpılmış) + cikti/sureler.json {k: [metin, süre, whisper_skor, min_gop, whisper]}
 """
 import sys, os, json, re, difflib, subprocess, urllib.request, numpy as np, soundfile as sf
@@ -34,8 +34,11 @@ def esit(a, b):
     """kelime dizilerini birleştirip karşılaştır (Whisper 'kişide'yi 'kişi de' yazabiliyor)"""
     return difflib.SequenceMatcher(None, "".join(a), "".join(b)).ratio()
 
+HIZ = float(os.environ.get("ELEVEN_HIZ", "1.0"))  # konuşma hızı (0.7–1.2), ElevenLabs voice_settings.speed
+
 def uret(metin, ses, model, onceki, sonraki, seed):
     govde = {"text": metin, "model_id": model, "language_code": "tr", "seed": seed}
+    if HIZ != 1.0: govde["voice_settings"] = {"speed": HIZ}
     if model != "eleven_v3":
         if onceki: govde["previous_text"] = onceki
         if sonraki: govde["next_text"] = sonraki
