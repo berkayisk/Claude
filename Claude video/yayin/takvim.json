@@ -176,9 +176,11 @@
   {
    "gun": 13,
    "tarih": "2026-12-13",
-   "reels": "5 yorum satışı ne kadar değiştirir?",
-   "karusel": "Yorum toplamanın 5 yolu",
-   "durum": "plan"
+   "reels": "Sıfırdan 5 yoruma: satın alma ihtimali %270 artıyor",
+   "karusel": null,
+   "durum": "plan",
+   "reels_eski": "5 yorum satışı ne kadar değiştirir?",
+   "karusel_eski": "Yorum toplamanın 5 yolu"
   },
   {
    "gun": 14,
@@ -190,9 +192,11 @@
   {
    "gun": 15,
    "tarih": "2026-12-15",
-   "reels": "\"Son 3 ürün\": kıtlığı dürüst kullanmak",
-   "karusel": "İadeyi azaltmanın 6 yolu",
-   "durum": "plan"
+   "reels": "Booking 'son 1 oda kaldı' dedi, devlet soruşturdu: kıtlığı dürüst kullan",
+   "karusel": null,
+   "durum": "plan",
+   "reels_eski": "\"Son 3 ürün\": kıtlığı dürüst kullanmak",
+   "karusel_eski": "İadeyi azaltmanın 6 yolu"
   },
   {
    "gun": 16,
@@ -204,9 +208,11 @@
   {
    "gun": 17,
    "tarih": "2026-12-17",
-   "reels": "E-ticarette iade oranları ve gerçek maliyeti",
-   "karusel": "Müşteriyi mutlu eden 5 kargo detayı",
-   "durum": "plan"
+   "reels": "ASOS çok iade edeni engelledi: iadenin gerçek maliyeti",
+   "karusel": null,
+   "durum": "plan",
+   "reels_eski": "E-ticarette iade oranları ve gerçek maliyeti",
+   "karusel_eski": "Müşteriyi mutlu eden 5 kargo detayı"
   },
   {
    "gun": 18,
@@ -218,9 +224,11 @@
   {
    "gun": 19,
    "tarih": "2026-12-19",
-   "reels": "Paket satış: sepet tutarını büyütmek",
-   "karusel": "Fiyat belirlerken 4 hata",
-   "durum": "plan"
+   "reels": "Amazon'un 'birlikte alınanlar' kutusu: paket satışla sepeti büyütmek",
+   "karusel": null,
+   "durum": "plan",
+   "reels_eski": "Paket satış: sepet tutarını büyütmek",
+   "karusel_eski": "Fiyat belirlerken 4 hata"
   },
   {
    "gun": 20,
@@ -232,9 +240,11 @@
   {
    "gun": 21,
    "tarih": "2026-12-21",
-   "reels": "Müşteri edinme maliyeti: basit hesap",
-   "karusel": "Satıcı için 7 içerik fikri",
-   "durum": "plan"
+   "reels": "Allbirds: müşteri edinme maliyeti büyümeyi yedi",
+   "karusel": null,
+   "durum": "plan",
+   "reels_eski": "Müşteri edinme maliyeti: basit hesap",
+   "karusel_eski": "Satıcı için 7 içerik fikri"
   },
   {
    "gun": 22,
@@ -246,9 +256,11 @@
   {
    "gun": 23,
    "tarih": "2026-12-23",
-   "reels": "Mobil alışveriş: mağazanı telefonda test et",
-   "karusel": "Influencer iş birliği: 6 adım",
-   "durum": "plan"
+   "reels": "Amazon: sayfa 0,1 sn yavaşlayınca satış düştü — mağazanı telefonda test et",
+   "karusel": null,
+   "durum": "plan",
+   "reels_eski": "Mobil alışveriş: mağazanı telefonda test et",
+   "karusel_eski": "Influencer iş birliği: 6 adım"
   },
   {
    "gun": 24,
@@ -260,9 +272,11 @@
   {
    "gun": 25,
    "tarih": "2026-12-25",
-   "reels": "Ürün açıklaması: tek cümle farkı",
-   "karusel": "Müşteri mesajı cevap şablonları",
-   "durum": "plan"
+   "reels": "J. Peterman: ceketi tek cümlelik hikâyeyle satmak",
+   "karusel": null,
+   "durum": "plan",
+   "reels_eski": "Ürün açıklaması: tek cümle farkı",
+   "karusel_eski": "Müşteri mesajı cevap şablonları"
   },
   {
    "gun": 26,
@@ -274,9 +288,11 @@
   {
    "gun": 27,
    "tarih": "2026-12-27",
-   "reels": "Kargo süresi beklentisi ve satışa etkisi",
-   "karusel": "Türkiye'nin yıllık satış takvimi",
-   "durum": "plan"
+   "reels": "Amazon Prime: 2 günde kargo sözü alışkanlığı nasıl değiştirdi",
+   "karusel": null,
+   "durum": "plan",
+   "reels_eski": "Kargo süresi beklentisi ve satışa etkisi",
+   "karusel_eski": "Türkiye'nin yıllık satış takvimi"
   },
   {
    "gun": 28,
@@ -289,8 +305,9 @@
    "gun": 29,
    "tarih": "2026-12-29",
    "reels": "Yılın en büyük e-ticaret dersi",
-   "karusel": "2026'dan satıcıya 10 ders",
-   "durum": "plan"
+   "karusel": null,
+   "durum": "plan",
+   "karusel_eski": "2026'dan satıcıya 10 ders"
   },
   {
    "gun": 30,
@@ -300,5 +317,6 @@
    "durum": "plan"
   }
  ],
- "not": "Takvim 1 gün öne kaydı (kullanıcı kararı 2026-12-01): gün 1 = 1 Aralık. 31 Aralık boş (gün 30 = 30 Aralık). Klasör adı varsayılan yayin/<tarih>/, gün 1 istisna: yayin/2026-12-02/."
+ "not": "Takvim 1 gün öne kaydı (kullanıcı kararı 2026-12-01): gün 1 = 1 Aralık. 31 Aralık boş (gün 30 = 30 Aralık). Klasör adı varsayılan yayin/<tarih>/, gün 1 istisna: yayin/2026-12-02/.",
+ "karar_2026_12_12": "Analiz sonrası (kullanıcı 'Yap'): karuseller durduruldu (erişim ~13 vs Reels ~1.040), tüm Reels marka hikâyesi/rakam kancası, 20–25 sn, takip çağrısı ortada, A/B tipi kolay soru."
 }

@@ -1,5 +1,17 @@
 # @eticaretteperdearkasi — 30 günlük yayın (1–30 Aralık 2026; takvim 1 gün öne kaydı)
 
+## ⚠ GÜNCEL KURALLAR (analiz, kullanıcı onayı 2026-12-12) — aşağıdaki eski kuralların ÖNÜNE geçer
+Veri (30 gün): Reels ort. erişim ~1.040 (%95 takip etmeyen), karusel ort. ~13; 20 takipçi (dönüşüm %0,13).
+İlk 3 sn geçme oranı ≤%40 olan Reels ~1.150–1.500 erişim; ≥%48 olanlar 180–600. En iyiler: marka hikâyesi + para/rakam kancası
+(Spanx, REI, Dollar Shave Club, Zappos, Warby Parker) ve merak sorusu (99,99, 10 sepetten 7'si). En kötüler: ders/ipucu açılışı.
+1. **Karusel YOK** (takipçi 500–1.000 olana kadar). Her gün sadece Reels.
+2. **Her Reels marka hikâyesi ya da şaşırtıcı rakamla açılır.** İlk cümle: rakam + çelişki ("X şunu yaptı, Y oldu"). İpucu konuları da
+   bir markanın hikâyesi üzerinden anlatılır. "Sen şunu yapıyorsun..." / "N hata" / "N yol" diye açılış YAPMA.
+3. **Süre 20–25 sn** (≈7 satır, HIZ 1.25). Sonuç (rakam/değerleme) ilk yarıda görünür.
+4. **Takip çağrısı ortada**, gerekçeyle: "Her gün bir markanın satış sırrı için takip et" (~%40–50 noktasında kısa satır + Takip rozeti);
+   sondaki çağrı kalabilir ama kısa.
+5. **Soru A/B ya da tek kelime**: "Sen olsan: A mı B mi? Yorumlara yaz." (açık uçlu soru yorum getirmedi).
+
 Kullanıcı kararı (2026-12-01): her gün 18.00 (İstanbul) paylaşım; tek günler Reels + karusel, çift günler sadece Reels
 (ızgara: Reels · Karusel · Reels). Her gün 15.00'a kadar hazır → kullanıcıya onaya gönder → onay gelirse 18.00'da paylaş.
 Onay yoksa PAYLAŞMA, kullanıcıya bildir. Takvim: `takvim.json` (durum: plan → uretildi → onaylandi → paylasildi / atlandi).
