@@ -1,0 +1,61 @@
+{
+ "vo": [
+  {
+   "k": "n1",
+   "metin": "Okurlarına tek bir soru sordu. Cevaplar, en sevilen ürününe dönüştü.",
+   "bas": 0.12,
+   "son": 3.796
+  },
+  {
+   "k": "n2",
+   "metin": "Emily Weiss, 2010'da Into The Gloss adlı bir güzellik blogu açtı.",
+   "bas": 3.996,
+   "son": 8.067
+  },
+  {
+   "k": "n3",
+   "metin": "2014'te bu kitleyle Glossier'i kurdu.",
+   "bas": 8.167,
+   "son": 10.574
+  },
+  {
+   "k": "n4",
+   "metin": "Sonra sordu: Hayalinizdeki yüz temizleyici nasıl olmalı?",
+   "bas": 10.774,
+   "son": 13.684
+  },
+  {
+   "k": "n5",
+   "metin": "Binlerce cevap geldi. Cevaplar, ilk temizleyici Milky Jelly'nin yol haritası oldu.",
+   "bas": 13.784,
+   "son": 18.683
+  },
+  {
+   "k": "n6",
+   "metin": "2019'da değeri 1,2 milyar dolara ulaştı.",
+   "bas": 18.883,
+   "son": 22.047
+  },
+  {
+   "k": "n7",
+   "metin": "Ders şu: ürünü tahmin etme, müşterine sor.",
+   "bas": 22.147,
+   "son": 24.773
+  },
+  {
+   "k": "n8",
+   "metin": "Sen müşterine en son ne sordun? Yorumlara yaz.",
+   "bas": 25.023,
+   "son": 27.978
+  },
+  {
+   "k": "n9",
+   "metin": "E-ticaretin perde arkası için, beni de takip et.",
+   "bas": 28.178,
+   "son": 30.887
+  }
+ ],
+ "bitis": 31.59,
+ "ses": "ses.wav",
+ "takipTik": 30.34
+}
