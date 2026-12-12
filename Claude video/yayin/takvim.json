@@ -165,10 +165,13 @@
    "tarih": "2026-12-12",
    "reels": "Glossier: müşteri yorumundan ürün çıkarmak",
    "karusel": null,
-   "durum": "onaylandi",
+   "durum": "paylasildi",
    "proje": "projeler/2026-12-12_g12-glossier",
    "klasor": "yayin/2026-12-12",
-   "not_": "Kullanıcı onayı 14:32; 18.00 görevinde paylaşılacak"
+   "not_": "Kullanıcı onayı 14:32; 18.00 görevinde paylaşılacak",
+   "reels_media_id": "17923173504467327",
+   "reels_yorum_id": "17946931107128297",
+   "ai_etiketi": true
   },
   {
    "gun": 13,
