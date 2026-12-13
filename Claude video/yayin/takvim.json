@@ -178,11 +178,14 @@
    "tarih": "2026-12-13",
    "reels": "Sıfırdan 5 yoruma: satın alma ihtimali %270 artıyor",
    "karusel": null,
-   "durum": "onaylandi",
+   "durum": "paylasildi",
    "reels_eski": "5 yorum satışı ne kadar değiştirir?",
    "karusel_eski": "Yorum toplamanın 5 yolu",
    "proje": "projeler/2026-12-13_g13-bes-yorum",
-   "klasor": "yayin/2026-12-13"
+   "klasor": "yayin/2026-12-13",
+   "reels_media_id": "18355414534248357",
+   "reels_yorum_id": "18115555139626606",
+   "ai_etiketi": true
   },
   {
    "gun": 14,
