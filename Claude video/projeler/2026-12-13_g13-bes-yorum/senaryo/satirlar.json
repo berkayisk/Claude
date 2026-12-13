@@ -1,0 +1,34 @@
+[
+ {
+  "k": "n1",
+  "metin": "Ürüne beş yorum geldi, satın alma ihtimali %270 arttı.",
+  "yazim": "Ürüne beş yorum geldi, satın alma ihtimali yüzde iki yüz yetmiş arttı."
+ },
+ {
+  "k": "n2",
+  "metin": "Northwestern Üniversitesi üç mağazanın verisine baktı.",
+  "yazim": "Nortvestırn Üniversitesi üç mağazanın verisine baktı.",
+  "ipucu": "Northwestern"
+ },
+ {
+  "k": "n3",
+  "metin": "Etkinin çoğu ilk beş yorumda. Pahalı üründe daha da büyük."
+ },
+ {
+  "k": "n4",
+  "metin": "Her gün bir satış sırrı için takip et."
+ },
+ {
+  "k": "n5",
+  "metin": "Şaşırtıcı olan: 4,7 üstü puanlar, 4,5 civarından daha az satıyor.",
+  "yazim": "Şaşırtıcı olan: dört virgül yedi üstü puanlar, dört buçuk civarından daha az satıyor."
+ },
+ {
+  "k": "n6",
+  "metin": "Yani ilk hedefin yüz yorum değil, gerçek beş yorum."
+ },
+ {
+  "k": "n7",
+  "metin": "Sen olsan: beş yıldız mı, dört buçuk mu? Yorumlara yaz."
+ }
+]

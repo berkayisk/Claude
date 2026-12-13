@@ -178,9 +178,11 @@
    "tarih": "2026-12-13",
    "reels": "Sıfırdan 5 yoruma: satın alma ihtimali %270 artıyor",
    "karusel": null,
-   "durum": "plan",
+   "durum": "uretildi",
    "reels_eski": "5 yorum satışı ne kadar değiştirir?",
-   "karusel_eski": "Yorum toplamanın 5 yolu"
+   "karusel_eski": "Yorum toplamanın 5 yolu",
+   "proje": "projeler/2026-12-13_g13-bes-yorum",
+   "klasor": "yayin/2026-12-13"
   },
   {
    "gun": 14,

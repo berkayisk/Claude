@@ -1,0 +1,49 @@
+{
+ "vo": [
+  {
+   "k": "n1",
+   "metin": "Ürüne beş yorum geldi, satın alma ihtimali %270 arttı.",
+   "bas": 0.12,
+   "son": 4.011
+  },
+  {
+   "k": "n2",
+   "metin": "Northwestern Üniversitesi üç mağazanın verisine baktı.",
+   "bas": 4.211,
+   "son": 6.961
+  },
+  {
+   "k": "n3",
+   "metin": "Etkinin çoğu ilk beş yorumda. Pahalı üründe daha da büyük.",
+   "bas": 7.061,
+   "son": 10.258
+  },
+  {
+   "k": "n4",
+   "metin": "Her gün bir satış sırrı için takip et.",
+   "bas": 10.458,
+   "son": 12.471
+  },
+  {
+   "k": "n5",
+   "metin": "Şaşırtıcı olan: 4,7 üstü puanlar, 4,5 civarından daha az satıyor.",
+   "bas": 12.571,
+   "son": 17.787
+  },
+  {
+   "k": "n6",
+   "metin": "Yani ilk hedefin yüz yorum değil, gerçek beş yorum.",
+   "bas": 17.987,
+   "son": 21.235
+  },
+  {
+   "k": "n7",
+   "metin": "Sen olsan: beş yıldız mı, dört buçuk mu? Yorumlara yaz.",
+   "bas": 21.335,
+   "son": 24.939
+  }
+ ],
+ "bitis": 25.64,
+ "ses": "ses.wav",
+ "takipTik": 11.94
+}
