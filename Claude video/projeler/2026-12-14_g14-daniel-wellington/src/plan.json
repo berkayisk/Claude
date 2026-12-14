@@ -1,0 +1,49 @@
+{
+ "vo": [
+  {
+   "k": "n1",
+   "metin": "15 bin dolarla saat markası kurdu. 5 yıl sonra kârı 111 milyon dolar.",
+   "bas": 0.12,
+   "son": 5.01
+  },
+  {
+   "k": "n2",
+   "metin": "2011'de Filip Tysander, Daniel Wellington'ı kurdu.",
+   "bas": 5.21,
+   "son": 8.382
+  },
+  {
+   "k": "n3",
+   "metin": "Reklam yerine, saatlerini binlerce Instagram fenomenine gönderdi.",
+   "bas": 8.482,
+   "son": 11.89
+  },
+  {
+   "k": "n4",
+   "metin": "Her gün bir satış sırrı için takip et.",
+   "bas": 12.09,
+   "son": 14.109
+  },
+  {
+   "k": "n5",
+   "metin": "Her paylaşımda bir indirim kodu vardı. Takipçi saati gördü, almak için de sebep buldu.",
+   "bas": 14.209,
+   "son": 18.623
+  },
+  {
+   "k": "n6",
+   "metin": "2016'da satış 230 milyon dolara ulaştı.",
+   "bas": 18.823,
+   "son": 21.742
+  },
+  {
+   "k": "n7",
+   "metin": "Sen olsan: reklam mı, fenomen mi? Yorumlara yaz.",
+   "bas": 21.842,
+   "son": 24.611
+  }
+ ],
+ "bitis": 25.31,
+ "ses": "ses.wav",
+ "takipTik": 13.57
+}
