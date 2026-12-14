@@ -17,3 +17,6 @@ Reels-1: kargo-bant 36.9–40.6 (dikey, tam ekran); Reels-2: beyaz-tisort 85.0�
 
 ## Reels dinamik düzen (kullanıcı isteği)
 R1: kanca → yuvarlak küçük ekran → tam+kart → kargo stok tam → yarım (DAĞ GİBİ MALİYET) → panel. R2: kanca → tam+kart + atlet kutu → anim_kar (kâr sütunları, %60 daha az) → yarım (ZARARIN İÇİNDE). R3: kanca → tam+kart (3 SORU) → yarım (İÇERİKLER) → kare küçük ekran → rakam.
+
+## Reels v3 (kullanıcı isteği)
+Tek kesintisiz kesit: R1 11.72–45.06, R2 82.18–114.68, R3 111.56–161.50. Altyazı sabit (y 1330). R3: icerik-cekimi kutu B-roll 147.3–150.45.

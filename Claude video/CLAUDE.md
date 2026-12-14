@@ -81,6 +81,8 @@ projeler/<proje>/
   `kucuk` (bulanık arka + kare ya da `sekil: "yuvarlak"` kutuda konuşmacı + altında yazı), `yarim` (üst yarı yazı, alt yarı konuşmacı),
   konuşmacısız: `stok` (tam ekran B-roll; `kutu: true` = bulanık konuşmacı önünde kutu) ve animasyon B-roll (`anim_kar` gibi kodla çizilmiş grafik), `panel`.
   Her Reels'te hepsi şart değil; 3–4 farklı düzen yeter, aynı düzen art arda uzun sürmesin. Örnek: `projeler/2026-12-14_yt-ucuz-satmak/calisma/reels_ayar.json`.
+- **Uzun videodan çıkan Reels (2026-12-14 kararı):** videodan TEK, kesintisiz bir kesit al (`parcalar` tek parça); ortadan bölüm atlayıp birleştirme YOK,
+  nefes boşluklarını da kesme. Akıcı ve net olsun. Altyazı her düzende SABİT (DersReels `ALTYAZI_Y = 1330`, Instagram güvenli alanı); düzenler altyazının üstüne yerleşir.
 - Video konuşma bitince biter; sona sessiz kuyruk ekleme. Kapanış kartı son cümlede başlar, `son: tl + 0.5` ile son karede sönmez.
 - Yüzü yukarıda olan çekimlerde veri `kartY: 1060, altyaziY: 1440` ile kartlar göğüs hizasına alınır (ağız/yüz kapanmaz).
 

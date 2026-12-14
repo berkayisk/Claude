@@ -19,6 +19,8 @@ const ANTON = "'Anton', sans-serif";
 const INTER = "'Inter', sans-serif";
 const SARI = "#FFE600";
 const KART = "rgba(12,14,20,0.86)";
+// altyazı her düzende SABİT: Instagram güvenli alanı içinde alt kısım (alttaki açıklama/butonların üstü)
+const ALTYAZI_Y = 1330;
 const clamp = { extrapolateLeft: "clamp" as const, extrapolateRight: "clamp" as const };
 const yumusak = Easing.bezier(0.45, 0, 0.2, 1);
 
@@ -314,7 +316,7 @@ const Altyazi: React.FC<{ v: ReelVeri; f: number; y: number }> = ({ v, f, y }) =
   const g = gruplar[gIdx];
   const pop = spring({ frame: f - (g.s - 0.05) * FPS, fps: FPS, config: { damping: 14, mass: 0.4 }, durationInFrames: 8 });
   return (
-    <div style={{ position: "absolute", top: y, width: W, display: "flex", justifyContent: "center", padding: "0 60px", boxSizing: "border-box" }}>
+    <div style={{ position: "absolute", top: y, width: W, display: "flex", justifyContent: "center", padding: "0 130px", boxSizing: "border-box" }}>
       <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "4px 18px", transform: `scale(${0.85 + 0.15 * pop})` }}>
         {g.w.map((w, i) => {
           const ak = t >= w.s - 0.03;
@@ -334,16 +336,16 @@ const Kucuk: React.FC<{ o: Olay; f: number; kaynak: (tx: number, ty: number, z: 
   const g = Math.min(interpolate(f, [o.s * FPS, o.s * FPS + 10], [0, 1], clamp), interpolate(f, [o.son * FPS - 8, o.son * FPS], [1, 0], clamp));
   const sp = spring({ frame: f - o.s * FPS, fps: FPS, config: { damping: 16, mass: 0.7 } });
   const yuv = (o as any).sekil === "yuvarlak";
-  const BW = yuv ? 620 : 640, BH = yuv ? 620 : 760, z = 0.75 * (1 + (f - o.s * FPS) * 0.0003);
+  const BW = yuv ? 600 : 620, BH = yuv ? 600 : 700, z = 0.75 * (1 + (f - o.s * FPS) * 0.0003);
   const fx = yuz[0] * (KW / 1920) * z, fy = yuz[1] * (KH / 1080) * z;
   const og = o.ogeler ?? [];
   return (
     <AbsoluteFill style={{ opacity: g }}>
-      <div style={{ position: "absolute", left: (W - BW) / 2, top: yuv ? 290 : 200, width: BW, height: BH, borderRadius: yuv ? "50%" : 34, overflow: "hidden", border: `6px solid ${yuv ? SARI : "rgba(255,255,255,0.9)"}`,
+      <div style={{ position: "absolute", left: (W - BW) / 2, top: yuv ? 210 : 170, width: BW, height: BH, borderRadius: yuv ? "50%" : 34, overflow: "hidden", border: `6px solid ${yuv ? SARI : "rgba(255,255,255,0.9)"}`,
         boxShadow: "0 30px 80px rgba(0,0,0,0.55)", transform: `scale(${0.86 + 0.14 * sp})` }}>
         {kaynak(BW / 2 - fx, BH * (yuv ? 0.5 : 0.4) - fy, z)}
       </div>
-      <div style={{ position: "absolute", top: 1010, left: 70, right: 70, textAlign: "center", transform: `translateY(${(1 - sp) * 30}px)` }}>
+      <div style={{ position: "absolute", top: yuv ? 850 : 900, left: 70, right: 70, textAlign: "center", transform: `translateY(${(1 - sp) * 30}px)` }}>
         {o.ust && <div style={{ fontFamily: INTER, fontWeight: 800, fontSize: 32, letterSpacing: 4, color: SARI, textTransform: "uppercase", marginBottom: 8 }}>{o.ust}</div>}
         {o.baslik && <div style={{ fontFamily: ANTON, fontSize: 92, lineHeight: 1.12, color: "#fff", textTransform: "uppercase", textShadow: "0 8px 30px rgba(0,0,0,0.5)" }}>{o.baslik}</div>}
         <div style={{ display: "flex", flexDirection: "column", alignItems: "center", marginTop: 22, gap: 16 }}>
@@ -366,13 +368,13 @@ const Kucuk: React.FC<{ o: Olay; f: number; kaynak: (tx: number, ty: number, z: 
 const Yarim: React.FC<{ o: Olay; f: number; kaynak: (tx: number, ty: number, z: number) => React.ReactNode; yuz: [number, number] }> = ({ o, f, kaynak, yuz }) => {
   const sp = spring({ frame: f - o.s * FPS, fps: FPS, config: { damping: 18, mass: 0.8 } });
   const cik = interpolate(f, [o.son * FPS - 8, o.son * FPS], [1, 0], clamp);
-  const HY = H / 2, z = 0.88;
+  const HY = H / 2, z = 1.0;
   const fx = yuz[0] * (KW / 1920) * z, fy = yuz[1] * (KH / 1080) * z;
   const og = o.ogeler ?? [];
   return (
     <AbsoluteFill style={{ opacity: cik }}>
       <div style={{ position: "absolute", left: 0, top: HY, width: W, height: HY, overflow: "hidden", transform: `translateY(${(1 - sp) * HY}px)` }}>
-        {kaynak(W / 2 - fx, HY * 0.42 - fy, z)}
+        {kaynak(W / 2 - fx, HY * 0.22 - fy, z)}
       </div>
       <div style={{ position: "absolute", left: 0, top: 0, width: W, height: HY, background: "linear-gradient(160deg, #15171d 0%, #0b0c10 100%)", transform: `translateY(${(1 - sp) * -HY}px)`,
         display: "flex", flexDirection: "column", justifyContent: "center", alignItems: "center", padding: "120px 70px 40px", boxSizing: "border-box" }}>
@@ -400,7 +402,7 @@ const AnimKar: React.FC<{ o: Olay; f: number }> = ({ o, f }) => {
   const g = Math.min(interpolate(f, [o.s * FPS, o.s * FPS + 10], [0, 1], clamp), interpolate(f, [o.son * FPS - 8, o.son * FPS], [1, 0], clamp));
   const kol: { etiket: string; fiyat: number; maliyet: number; s: number; renk?: string }[] = (o as any).kolonlar ?? [];
   const enb = Math.max(...kol.map((k) => k.fiyat));
-  const PX = 760 / enb;
+  const PX = 470 / enb;
   const sonS = (o as any).sonuc_s as number | undefined;
   const sg = sonS !== undefined ? ogeGor(f, sonS) : 0;
   return (
@@ -409,7 +411,7 @@ const AnimKar: React.FC<{ o: Olay; f: number }> = ({ o, f }) => {
         {o.ust && <div style={{ fontFamily: INTER, fontWeight: 800, fontSize: 32, letterSpacing: 4, color: SARI, textTransform: "uppercase" }}>{o.ust}</div>}
         {o.baslik && <div style={{ fontFamily: ANTON, fontSize: 96, color: "#fff", textTransform: "uppercase" }}>{o.baslik}</div>}
       </div>
-      <div style={{ position: "absolute", left: 0, right: 0, bottom: 520, display: "flex", justifyContent: "center", gap: 120, alignItems: "flex-end" }}>
+      <div style={{ position: "absolute", left: 0, right: 0, bottom: 820, display: "flex", justifyContent: "center", gap: 120, alignItems: "flex-end" }}>
         {kol.map((k, i) => {
           const m = spring({ frame: f - k.s * FPS, fps: FPS, config: { damping: 18, mass: 0.8 } });
           const p = spring({ frame: f - (k.s + 0.6) * FPS, fps: FPS, config: { damping: 14, mass: 0.7 } });
@@ -427,7 +429,7 @@ const AnimKar: React.FC<{ o: Olay; f: number }> = ({ o, f }) => {
           );
         })}
       </div>
-      {(o as any).sonuc && <div style={{ position: "absolute", left: 70, right: 70, bottom: 340, textAlign: "center", opacity: sg, transform: `scale(${0.85 + 0.15 * sg})`,
+      {(o as any).sonuc && <div style={{ position: "absolute", left: 70, right: 70, top: 1205, textAlign: "center", opacity: sg, transform: `scale(${0.85 + 0.15 * sg})`,
         fontFamily: INTER, fontWeight: 900, fontSize: 50, color: "#111", background: SARI, borderRadius: 20, padding: "18px 26px" }}>{(o as any).sonuc}</div>}
     </AbsoluteFill>
   );
@@ -513,7 +515,7 @@ export const DersReels: React.FC<{ d: ReelsDosya; v: ReelVeri }> = ({ d, v }) =>
     </div>
   );
   const yarim = aktif("yarim"), anim = aktif("anim_kar");
-  const altyaziY = yarim ? 1720 : anim ? 1700 : panel || broll ? 1580 : kucuk ? 1640 : 1300;
+  const altyaziY = ALTYAZI_Y; void yarim; void anim; void kucuk; void broll;
 
   return (
     <AbsoluteFill lang="tr" style={{ background: "#000", overflow: "hidden" }}>
