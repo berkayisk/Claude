@@ -1,5 +1,10 @@
 # @eticaretteperdearkasi — 30 günlük yayın (1–30 Aralık 2026; takvim 1 gün öne kaydı)
 
+## ⚠ KALICI ONAY (kullanıcı, 2026-12-14): "onay yazmamı beklemeden her akşam 6'da paylaş"
+- 18.00 görevi: bugünün durumu "uretildi" veya "onaylandi" ise ONAY BEKLEMEDEN paylaş (AI etiketi yine zorunlu).
+- 12.30 görevi: dosyaları yine SendUserFile ile gönder ama onay İSTEME; "18.00'de otomatik paylaşılacak, değişiklik istersen yaz" de.
+- Kullanıcı bir günü durdurursa/değişiklik isterse durum "beklet" yap → o gün paylaşma.
+
 ## ⚠ GÜNCEL KURALLAR (analiz, kullanıcı onayı 2026-12-12) — aşağıdaki eski kuralların ÖNÜNE geçer
 Veri (30 gün): Reels ort. erişim ~1.040 (%95 takip etmeyen), karusel ort. ~13; 20 takipçi (dönüşüm %0,13).
 İlk 3 sn geçme oranı ≤%40 olan Reels ~1.150–1.500 erişim; ≥%48 olanlar 180–600. En iyiler: marka hikâyesi + para/rakam kancası

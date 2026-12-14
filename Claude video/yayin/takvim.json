@@ -192,9 +192,12 @@
    "tarih": "2026-12-14",
    "reels": "Daniel Wellington: bedava saatle büyümek",
    "karusel": null,
-   "durum": "uretildi",
+   "durum": "paylasildi",
    "proje": "projeler/2026-12-14_g14-daniel-wellington",
-   "klasor": "yayin/2026-12-14"
+   "klasor": "yayin/2026-12-14",
+   "reels_media_id": "18180400462458571",
+   "reels_yorum_id": "18003535410018616",
+   "ai_etiketi": true
   },
   {
    "gun": 15,
@@ -325,5 +328,6 @@
   }
  ],
  "not": "Takvim 1 gün öne kaydı (kullanıcı kararı 2026-12-01): gün 1 = 1 Aralık. 31 Aralık boş (gün 30 = 30 Aralık). Klasör adı varsayılan yayin/<tarih>/, gün 1 istisna: yayin/2026-12-02/.",
- "karar_2026_12_12": "Analiz sonrası (kullanıcı 'Yap'): karuseller durduruldu (erişim ~13 vs Reels ~1.040), tüm Reels marka hikâyesi/rakam kancası, 20–25 sn, takip çağrısı ortada, A/B tipi kolay soru."
+ "karar_2026_12_12": "Analiz sonrası (kullanıcı 'Yap'): karuseller durduruldu (erişim ~13 vs Reels ~1.040), tüm Reels marka hikâyesi/rakam kancası, 20–25 sn, takip çağrısı ortada, A/B tipi kolay soru.",
+ "karar_2026_12_14": "Kullanıcı: 'onay yazmamı beklemeden her akşam 6'da paylaş' — kalıcı onay. Üretilen (uretildi) içerik 18.00'de onay beklemeden paylaşılır."
 }
