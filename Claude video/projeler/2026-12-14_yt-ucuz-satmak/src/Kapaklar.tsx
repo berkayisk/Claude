@@ -33,3 +33,11 @@ export const Kapak3 = () => (
   <Kapak oran="dikey" duzen="rakam" kisi={kisi("02")} arka={arka("02")} renk={YESIL} ust="Değeri anlatınca"
     rakam={{ eski: "500 ₺", yeni: "1.500 ₺", not: "Ucuza satma" }} />
 );
+export const Kapak4 = () => (
+  <Kapak oran="dikey" duzen="kelime" kisi={kisi("11")} arka={arka("11")} renk="#2EC5FF"
+    satirlar={[{ metin: "Kendi sitende de", boyut: 130 }, { metin: "gider bitmez", vurgu: true, boyut: 150 }]} emoji="🧾" />
+);
+export const Kapak5 = () => (
+  <Kapak oran="dikey" duzen="kelime" kisi={kisi("04")} arka={arka("04")} renk="#FF3B30"
+    satirlar={[{ metin: "Fiyat kırmayı", boyut: 150 }, { metin: "BIRAK", vurgu: true, boyut: 230 }]} emoji="✋" />
+);

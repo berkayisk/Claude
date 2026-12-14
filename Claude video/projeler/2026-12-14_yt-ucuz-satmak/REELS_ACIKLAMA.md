@@ -72,3 +72,45 @@ Senin ürünün hangi problemi çözüyor? Tek cümleyle yaz 👇
 **İlk yorum (sabitle):** Ürünün hangi problemi çözüyor? Tek cümleyle yaz 👇
 
 **Kısa versiyon (TikTok / Shorts):** Ucuza satma, değeri anlat. Bu 3 soruyla ürününü anlat. #eticaret #ürünanlatımı
+
+---
+
+## Reels 4 — Site · "Kendi siten mi var? Gider bitmez"
+
+Pazar yerinden çıkıp kendi sitenden satınca komisyondan kurtulduğunu mu sanıyorsun?
+
+Altyapı komisyonu, yazılımcı bedeli, kargo, ödeme altyapısı… Kendi sitende de giderler bitmiyor.
+
+Bu yüzden ürünü ucuzlatıp değerini düşürerek varacağın bir yer yok. Ürününe güveniyorsan, doğru seçip doğru anlatıyorsan yapman gereken tek şey var: değeri karşı tarafa aktarmak.
+
+Senin sitende en çok hangi gider canını yakıyor? 👇
+
+📌 Fiyat belirlerken unutmamak için kaydet.
+▶️ Videonun tamamı YouTube'da, link biyografide.
+
+#eticaret #eticaretsitesi #kargo #ödemealtyapısı #sosyalmedyadasatış #sıfırdansatışa #girişimcilik #satış
+
+**İlk yorum (sabitle):** Kendi sitende en çok hangi gider canını yakıyor? 👇
+
+**Kısa versiyon (TikTok / Shorts):** Kendi sitende de giderler bitmez. Fiyat kırarak varacağın yer yok. #eticaret #girişimcilik
+
+---
+
+## Reels 5 — Emek · "Fiyat kırmayı bırak"
+
+Satış fiyatın, bütün maliyetlerinin üstüne sana ciddi bir kâr bırakmalı.
+
+Çünkü bu işe emek, zaman, para harcıyorsun. Fiyat kırarak kazanamazsın; kazancın temeli değeri artırmak.
+
+Lütfen fiyat kırma işini bırak. Kendin için bırak. Sürdürülebilir değil, asla da olmayacak. Günün sonunda "ah keşke" dememek için bugünden ürünün değerini nasıl artıracağına bak.
+
+Sen en son ne zaman fiyat kırdın? 👇
+
+📌 Fiyat kırmak istediğinde hatırlamak için kaydet.
+▶️ Videonun tamamı YouTube'da, link biyografide.
+
+#eticaret #fiyatkırmak #emek #kârmarjı #sosyalmedyadasatış #sıfırdansatışa #girişimcilik #instagramdasatış
+
+**İlk yorum (sabitle):** Sen en son ne zaman fiyat kırdın, sonuç ne oldu? 👇
+
+**Kısa versiyon (TikTok / Shorts):** Emeğini, zamanını, paranı ucuza satma. Fiyat kırmayı bırak. #eticaret #girişimcilik
