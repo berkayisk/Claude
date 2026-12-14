@@ -177,6 +177,13 @@ olaylar.sort(key=lambda o: o["s"])
 for a, b in zip(olaylar, olaylar[1:]):
     if b["s"] < a["son"] + 0.35: a["son"] = round(max(a["s"] + 1.0, b["s"] - 0.35), 3)
 
+# ---------- B-roll (kaynak saniye; kart çakışma kuralına girmez, kartlar üstte kalır) ----------
+for b in AYAR.get("broll", []):
+    b = dict(b); b["tip"] = "broll"
+    b["s"] = round(kaynak2tl(b["s"]), 3); b["son"] = round(kaynak2tl(b["son"]), 3)
+    olaylar.append(b)
+olaylar.sort(key=lambda o: o["s"])
+
 # ---------- kamera ----------
 # temel planlar ifadelere bağlı; yan kart olan olaylarda kamera kartın karşı tarafına kayar
 temel = [{"t": 0.0, "mod": AYAR.get("ilk_plan", "genis")}]

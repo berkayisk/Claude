@@ -344,6 +344,29 @@ const BrollKutu: React.FC<{ o: Olay; f: number; g: number }> = ({ o, f, g }) => 
   const dikey = o.dikey !== false;
   const kh = dikey ? 900 : 640, kw = dikey ? Math.round(900 * 9 / 16) : Math.round(640 * 16 / 9);
   const sc = (0.9 + 0.1 * sp) * (1 + (f - o.s * FPS) * 0.0004);
+  const klip = (stil: React.CSSProperties) => (
+    <Sequence from={Math.round(o.s * FPS) - 15} durationInFrames={Math.round((o.son - o.s) * FPS) + 30} layout="none">
+      <OffthreadVideo src={staticFile(o.video)} startFrom={Math.round((o.bas ?? 0) * FPS)} muted style={{ width: "100%", height: "100%", objectFit: "cover", ...stil }} />
+    </Sequence>
+  );
+  if (o.tam) {
+    // tam ekran ara görüntü (kartlar ve altyazı üstte kalır); dikey kaynakta bulanık dolgu + solda keskin kare
+    const z = 1.04 + (f - o.s * FPS) * 0.0005;
+    return (
+      <AbsoluteFill style={{ opacity: g, background: "#000" }}>
+        {dikey ? (
+          <>
+            <AbsoluteFill style={{ transform: "scale(1.15)" }}>{klip({ filter: "blur(36px) brightness(0.55)" })}</AbsoluteFill>
+            <div style={{ position: "absolute", left: 260, top: 70, height: H - 140, width: Math.round((H - 140) * 9 / 16), borderRadius: 22, overflow: "hidden",
+              boxShadow: "0 30px 80px rgba(0,0,0,0.6)", transform: `scale(${z})` }}>{klip({})}</div>
+          </>
+        ) : (
+          <AbsoluteFill style={{ transform: `scale(${z})` }}>{klip({ objectPosition: o.konum ?? "50% 50%" })}</AbsoluteFill>
+        )}
+        <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0) 70%, rgba(0,0,0,0.35) 100%)" }} />
+      </AbsoluteFill>
+    );
+  }
   return (
     <>
       <AbsoluteFill style={{ background: `rgba(8,10,14,${0.45 * g})` }} />
@@ -445,6 +468,7 @@ export const Ders: React.FC<{ v: DersVeri; harita?: HaritaVeri }> = ({ v, harita
         <Sequence key={`ek${n}`} from={Math.max(0, Math.round((b.a + 0.05) * FPS))} durationInFrames={30}><Audio src={staticFile("sfx/panel.wav")} volume={0.1} /></Sequence>
       ))}
       {v.olaylar.map((o, n) => {
+        if (o.tip === "broll" && o.tam) return null;  // tam ekran ara görüntüde efekt sesi yok
         const kare = Math.round((o.tip === "altbant" ? o.s + 0.6 : o.s + 0.25) * FPS);
         const ses = o.tip === "panel" || o.tip === "broll" ? "sfx/panel.wav" : "sfx/kart.wav";
         return (

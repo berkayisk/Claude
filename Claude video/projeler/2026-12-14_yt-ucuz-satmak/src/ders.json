@@ -738,6 +738,16 @@
    "son": 44.89
   },
   {
+   "s": 36.9,
+   "son": 40.6,
+   "video": "broll/kargo-bant.mp4",
+   "bas": 0.6,
+   "dikey": true,
+   "tam": true,
+   "kaynak": "Mixkit 42137",
+   "tip": "broll"
+  },
+  {
    "tip": "liste",
    "taraf": "sag",
    "baslik": "Kendi sitende de",
@@ -788,6 +798,16 @@
    "son": 110.44
   },
   {
+   "s": 85.0,
+   "son": 89.2,
+   "video": "broll/beyaz-tisort.mp4",
+   "bas": 2.0,
+   "dikey": false,
+   "tam": true,
+   "kaynak": "Mixkit 45045",
+   "tip": "broll"
+  },
+  {
    "tip": "liste",
    "taraf": "sag",
    "baslik": "Fiyatı kırma, değeri anlat",
@@ -830,6 +850,16 @@
    "son": 149.74
   },
   {
+   "s": 136.1,
+   "son": 140.6,
+   "video": "broll/icerik-cekimi.mp4",
+   "bas": 0.0,
+   "dikey": false,
+   "tam": true,
+   "kaynak": "Mixkit 50410",
+   "tip": "broll"
+  },
+  {
    "tip": "rakam",
    "taraf": "sag",
    "baslik": "Değeri anlatınca",
@@ -863,6 +893,16 @@
    ],
    "s": 182.42,
    "son": 201.7
+  },
+  {
+   "s": 194.0,
+   "son": 198.2,
+   "video": "broll/terzi-emek.mp4",
+   "bas": 2.0,
+   "dikey": false,
+   "tam": true,
+   "kaynak": "Mixkit 12525",
+   "tip": "broll"
   }
  ],
  "temel": [
