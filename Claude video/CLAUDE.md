@@ -32,6 +32,7 @@ Bu klasör sadece kodla video üretmek içindir (Remotion + FFmpeg).
   yeni oturumda yoksa kullanıcıdan iste, sonra projenin girdiler/ klasörüne kopyala.
 
 ## Senaryo
+- Kapak / thumbnail işleri `/youtube-kapak` yeteneğiyle (gerçek kareden, her videoda farklı düzen, küçük boyut testi; geçmiş `marka/sifirdan-satisa/kapak_gecmisi.json`).
 - Senaryo/metin işleri `/senarist` yeteneğiyle (`/home/user/Claude/.claude/skills/senarist/SKILL.md`); dizi kitapları `seriler/<dizi>/SERI.md`.
 
 ## Kanal stili (sadece Sıfırdan Satışa projeleri)

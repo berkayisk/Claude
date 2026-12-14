@@ -15,7 +15,7 @@ export const RemotionRoot: React.FC = () => (
     {R.reels.map((r) => (
       <Composition key={r.id} id={r.id} component={() => <DersReels d={R} v={r} />} durationInFrames={r.toplamKare} fps={30} width={1080} height={1920} />
     ))}
-    {[Thumb1, Thumb2, Thumb3].map((K, i) => <Still key={`t${i}`} id={`Thumbnail-${i + 1}`} component={K} width={1280} height={720} />)}
+    {[Thumb1, Thumb2, Thumb3].map((K, i) => <Still key={`t${i}`} id={`Thumbnail-${i + 1}`} component={K} width={1920} height={1080} />)}
     {[Kapak1, Kapak2, Kapak3].map((K, i) => <Still key={`k${i}`} id={`Kapak-${i + 1}`} component={K} width={1080} height={1920} />)}
   </>
 );

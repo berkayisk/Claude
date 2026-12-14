@@ -1,23 +1,35 @@
 import { staticFile } from "remotion";
-import { ThumbnailTek } from "../../../bilesenler/Thumbnail";
-import { ReelsKapak } from "../../../bilesenler/ReelsKapak";
+import { Kapak } from "../../../bilesenler/Kapak";
 
-const k = staticFile("thumb_kisi.png");
-const f = staticFile("thumb_arka.jpg");
+// youtube-kapak skill'i ile (2026-12-14). Kareler: kapak_kare/ temas sayfasından 11 (parmak, uyarı), 04 (eller, "dur"), 02 (gülümseme)
+const kisi = (n: string) => staticFile(`kapak_kisi_${n}.png`);
+const arka = (n: string) => staticFile(`kapak_arka_${n}.jpg`);
+const SARI = "#FFD400", YESIL = "#2BD46A", TURUNCU = "#FF8A00";
 
-// YouTube thumbnail (1280x720): 3 seçenek, "Test ve karşılaştır" ile denenebilir
+// YouTube: 3 farklı düzen ("Test ve karşılaştır" için)
 export const Thumb1 = () => (
-  <ThumbnailTek kisi={k} ust="E-TİCARET" satirlar={[{ metin: "UCUZA SATMAK", boyut: 130 }, { metin: "SENİ BATIRIR", boyut: 165, kutu: true }]} emoji="📉" emojiPoz={{ x: 720, y: 740, boyut: 190, donme: -10 }} />
+  <Kapak oran="yatay" duzen="rakam" kisi={kisi("11")} arka={arka("11")} renk={SARI} ust="Aynı ürün"
+    rakam={{ eski: "500 ₺", yeni: "350 ₺", not: "Zarar!" }} emoji="📉" />
 );
 export const Thumb2 = () => (
-  <ThumbnailTek kisi={k} ust="E-TİCARET" satirlar={[{ metin: "FİYAT", boyut: 200 }, { metin: "KIRMAYI", boyut: 160, kutu: true }, { metin: "BIRAK!", boyut: 160, renk: "#FFC247" }]} emoji="🏷️" emojiPoz={{ x: 740, y: 760, boyut: 180, donme: 12 }} />
+  <Kapak oran="yatay" duzen="kelime" kisi={kisi("04")} arka={arka("04")} renk={SARI}
+    satirlar={[{ metin: "Ucuza satan", boyut: 200 }, { metin: "batar!", vurgu: true, boyut: 330 }]} emoji="💸" />
 );
 export const Thumb3 = () => (
-  <ThumbnailTek kisi={k} ust="E-TİCARET" satirlar={[{ metin: "350'YE SATAN", boyut: 130 }, { metin: "ZARAR EDER", boyut: 165, kutu: true }]} emoji="💸" emojiPoz={{ x: 730, y: 750, boyut: 190, donme: -8 }} />
+  <Kapak oran="yatay" duzen="karsi" kisi={kisi("02")} renk={SARI} ust="Aynı atlet"
+    sol={{ baslik: "350 ₺", alt: "Zarar", iyi: false }} sag={{ baslik: "500 ₺", alt: "Kâr", iyi: true }} kisiYukseklik={880} />
 );
 
-// Reels kapakları (1080x1920)
-const rk = { kisi: k, foto: f, ust: "SIFIRDAN SATIŞA" };
-export const Kapak1 = () => <ReelsKapak {...rk} satirlar={[{ metin: "FİYAT KIRMAK", boyut: 140 }, { metin: "SENİ BATIRIR", boyut: 150, kutu: true }]} emoji="📦" />;
-export const Kapak2 = () => <ReelsKapak {...rk} satirlar={[{ metin: "AYNI ÜRÜN", boyut: 150 }, { metin: "KİM KAZANIR?", boyut: 150, kutu: true }]} emoji="👕" />;
-export const Kapak3 = () => <ReelsKapak {...rk} satirlar={[{ metin: "UCUZA SATMA", boyut: 140 }, { metin: "DEĞERİ ANLAT", boyut: 150, kutu: true }]} emoji="💎" />;
+// Reels kapakları (dikey; yazı ortadaki 3:4 alanda, profil ızgarası kırpsa da okunur)
+export const Kapak1 = () => (
+  <Kapak oran="dikey" duzen="kelime" kisi={kisi("04")} arka={arka("04")} renk={TURUNCU}
+    satirlar={[{ metin: "Fiyat kırmak", boyut: 150 }, { metin: "seni batırır", vurgu: true, boyut: 150 }]} emoji="📦" />
+);
+export const Kapak2 = () => (
+  <Kapak oran="dikey" duzen="karsi" kisi={kisi("11")} renk={SARI} ust="Aynı atlet"
+    sol={{ baslik: "350 ₺", alt: "Zarar", iyi: false }} sag={{ baslik: "500 ₺", alt: "Kâr", iyi: true }} kisiYukseklik={1100} />
+);
+export const Kapak3 = () => (
+  <Kapak oran="dikey" duzen="rakam" kisi={kisi("02")} arka={arka("02")} renk={YESIL} ust="Değeri anlatınca"
+    rakam={{ eski: "500 ₺", yeni: "1.500 ₺", not: "Ucuza satma" }} />
+);
