@@ -5,6 +5,15 @@
 - 12.30 görevi: dosyaları yine SendUserFile ile gönder ama onay İSTEME; "18.00'de otomatik paylaşılacak, değişiklik istersen yaz" de.
 - Kullanıcı bir günü durdurursa/değişiklik isterse durum "beklet" yap → o gün paylaşma.
 
+## ⚠ İLK KARE KURALI (analiz 2, kullanıcı onayı 2026-12-14)
+Veri: 5 yorum Reels'inde "+%270" 2,2. sn'de geldi → %72 geçme, 47 erişim; üstü çizili fiyatta sonuç ilk karede → %39 geçme, 1.326 erişim.
+- **Kancanın en büyük rakamı/sonucu 0. karede, tam boy ekranda olsun** (ör. "$111M KÂR", "+%270"). Animasyon sadece hafif
+  (ölçek 0.9→1 ya da nabız); spring ile 0'dan büyüme, gecikmeli giriş, "önce/sonra" sırası YOK. Önce sonuç, sonra hikâye.
+- Kapaktaki büyük yazı ile ilk kare aynı mesajı versin. Ekranda ilk karede en az 2 güçlü öğe: rakam + bağlam (ör. "5 yılda").
+- Kontrol: render öncesi kare 0 ve kare 15'i (0,5 sn) mutlaka çıkar ve bak; ana rakam okunmuyorsa düzelt.
+- Biyografi bağlantısı (@sifirdansatisa) BİLİNÇLİ: hesabın amacı oraya trafik çekmek (kullanıcı 2026-12-14). Değiştirmeyi önerme.
+- En iyi 3 Reels kullanıcı tarafından sabitlendi (2026-12-14).
+
 ## ⚠ GÜNCEL KURALLAR (analiz, kullanıcı onayı 2026-12-12) — aşağıdaki eski kuralların ÖNÜNE geçer
 Veri (30 gün): Reels ort. erişim ~1.040 (%95 takip etmeyen), karusel ort. ~13; 20 takipçi (dönüşüm %0,13).
 İlk 3 sn geçme oranı ≤%40 olan Reels ~1.150–1.500 erişim; ≥%48 olanlar 180–600. En iyiler: marka hikâyesi + para/rakam kancası
