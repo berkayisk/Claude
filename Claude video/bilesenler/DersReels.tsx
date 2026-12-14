@@ -488,13 +488,13 @@ export const DersReels: React.FC<{ d: ReelsDosya; v: ReelVeri }> = ({ d, v }) =>
   let i = 0;
   for (let k = 0; k < kam.length; k++) if (kam[k].s <= t + 1e-6) i = k;
   const asagi = !!kart && kart.tip !== "kanca";
-  const hedef = (k: number, a: boolean) => (kart?.tip === "kanca" ? kamHesap(1.0, 0, d.yuz, false) : a ? kamHesap(Math.max(1.12, kam[k].z * 0.92), 0, d.yuz, true) : kamHesap(kam[k].z, kam[k].dx, d.yuz, false));
+  const hedef = (k: number, a: boolean) => (kart?.tip === "kanca" ? kamHesap(1.0, 0, d.yuz, false) : a ? kamHesap(Math.max(1.12, kam[k].z * 0.92), 0, d.yuz, true) : kamHesap(kam[k].z, 0, d.yuz, false));
   const simdi = hedef(i, asagi);
   const onceki = i > 0 ? hedef(i - 1, asagi) : simdi;
   const e = kam[i].sert ? 1 : interpolate(t, [kam[i].s, kam[i].s + 0.7], [0, 1], { ...clamp, easing: yumusak });
   // kart giriş/çıkışında yumuşak geçiş
   const kartGecis = kart && kart.tip !== "kanca" ? interpolate(t, [kart.s - 0.35, kart.s + 0.25], [0, 1], { ...clamp, easing: yumusak }) * interpolate(t, [kart.son - 0.3, kart.son], [1, 0], { ...clamp, easing: yumusak }) : 0;
-  const serbest = kamHesap(kam[i].z, kam[i].dx, d.yuz, false), serbestOnce = i > 0 ? kamHesap(kam[i - 1].z, kam[i - 1].dx, d.yuz, false) : serbest;
+  const serbest = kamHesap(kam[i].z, 0, d.yuz, false), serbestOnce = i > 0 ? kamHesap(kam[i - 1].z, 0, d.yuz, false) : serbest;
   const karisik = (a: Kam, b: Kam, x: number): Kam => ({ z: a.z + (b.z - a.z) * x, tx: a.tx + (b.tx - a.tx) * x, ty: a.ty + (b.ty - a.ty) * x });
   const serbestSimdi = karisik(serbestOnce, serbest, e);
   const kartKam = kamHesap(Math.max(1.12, kam[i].z * 0.92), 0, d.yuz, true);

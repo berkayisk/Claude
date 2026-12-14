@@ -80,7 +80,7 @@ def plan(r):
     #   ve önceki olay en az 1.2 sn önce bittiyse; iki zoom arası en az 6 sn
     # - kişiyi örten sahnelerin (stok, yarım, küçük, panel, broll, animasyon) arkasında gizli sert kadraj değişimi:
     #   kişi geri geldiğinde yeni kadrajda olur, ekranda zoom hareketi görünmez
-    desen = [{"z": 1.0, "dx": 0}, {"z": 1.2, "dx": 0}, {"z": 1.1, "dx": -70}, {"z": 1.24, "dx": 0}, {"z": 1.08, "dx": 70}]
+    desen = [{"z": 1.0, "dx": 0}, {"z": 1.2, "dx": 0}, {"z": 1.1, "dx": 0}, {"z": 1.24, "dx": 0}, {"z": 1.08, "dx": 0}]  # dx hep 0: konuşmacı yatayda hep ortada
     ortu = ("stok", "yarim", "kucuk", "panel", "broll", "anim_kar")
     mesgul = [(o["s"] - 2.5, o["son"] + 1.2) for o in olaylar]
     bos = lambda t: all(not (a <= t <= b) for a, b in mesgul)
