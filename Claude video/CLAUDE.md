@@ -84,6 +84,9 @@ projeler/<proje>/
   Her Reels'te hepsi şart değil; 3–4 farklı düzen yeter, aynı düzen art arda uzun sürmesin. Örnek: `projeler/2026-12-14_yt-ucuz-satmak/calisma/reels_ayar.json`.
 - **Uzun videodan çıkan Reels (2026-12-14 kararı):** videodan TEK, kesintisiz bir kesit al (`parcalar` tek parça); ortadan bölüm atlayıp birleştirme YOK,
   nefes boşluklarını da kesme. Akıcı ve net olsun. Altyazı her düzende SABİT (DersReels `ALTYAZI_Y = 1330`, Instagram güvenli alanı); düzenler altyazının üstüne yerleşir.
+- **Zoom / B-roll / kart / çift ekran ayrı seçeneklerdir, ÜST ÜSTE BİNMEZ (2026-12-14 kararı):** gereksiz zoom ve sağa-sola kaydırma yok.
+  Zoom seyrek (en az 6 sn arayla) ve yalnız boş anlarda: olay sürerken, olaydan 2.5 sn önce ya da olaydan hemen sonra (1.2 sn) zoom yok;
+  kadraj değişimi örten sahnelerin arkasında gizli yapılır (`reels_plan.py`). Kart ile stok B-roll aynı anda olmaz, kanca bitmeden B-roll girmez; sürekli kayan zoom yok.
 - Video konuşma bitince biter; sona sessiz kuyruk ekleme. Kapanış kartı son cümlede başlar, `son: tl + 0.5` ile son karede sönmez.
 - Yüzü yukarıda olan çekimlerde veri `kartY: 1060, altyaziY: 1440` ile kartlar göğüs hizasına alınır (ağız/yüz kapanmaz).
 

@@ -7,7 +7,7 @@ import "@fontsource/inter/800.css";
 import "@fontsource/inter/900.css";
 
 // Yatay ders / YouTube videosundan dikey Reels (1080x1920). Ders.tsx'in görsel dili: Anton + sarı, koyu kartlar.
-// Kamera: parça başlarında sert yakınlık değişimi (kesmeyi gizler), cümle başlarında yumuşak zoom + sağa/sola kaydırma.
+// Kamera: zoom yalnız boş anlarda (olay yokken, olaydan 2.5 sn önce değil), seyrek; örten sahnelerin arkasında gizli sert kadraj değişimi.
 // Olaylar: kanca (üst başlık), kart (üstte, kamera kişiyi aşağı alır), panel (bulanık ekran önünde yazı),
 // broll (bulanık ekran önünde kutu içinde kodla çizilmiş telefon ekranı; stok görüntü yok), rakam, son (kapanış kartı).
 // Veri: araclar/reels_plan.py -> src/reels.json. Ses ham (ses_kurgu.wav), sadece parçalar arasında kesilir.
@@ -500,7 +500,7 @@ export const DersReels: React.FC<{ d: ReelsDosya; v: ReelVeri }> = ({ d, v }) =>
   const kartKam = kamHesap(Math.max(1.12, kam[i].z * 0.92), 0, d.yuz, true);
   let c = kart?.tip === "kanca" ? karisik(kamHesap(1.0, 0, d.yuz, false), serbestSimdi, interpolate(t, [kart.son - 0.3, kart.son], [0, 1], clamp)) : karisik(serbestSimdi, kartKam, kartGecis);
   void simdi; void onceki;
-  const drift = 1 + Math.min(0.02, (t - kam[i].s) * 0.0015);
+  const drift = 1; // sürekli kayan zoom yok (zoom ayrı bir seçenek, başka olayla binmez)
   const z = c.z * drift;
   const tx = Math.min(0, Math.max(W - KW * z, c.tx - (drift - 1) * W / 2));
   const ty = Math.min(0, Math.max(H - KH * z, c.ty - (drift - 1) * H / 2));

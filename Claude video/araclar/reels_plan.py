@@ -69,25 +69,32 @@ def plan(r):
         if o["tip"] in ("kart", "rakam"):
             o["s"] = max(o["s"], olaylar[0]["son"] + 0.1)
             for b in olaylar:
-                if b["tip"] in ("panel", "broll", "kucuk", "yarim", "anim_kar") and o["s"] < b["s"] < o["son"]:
+                if b["tip"] in ("panel", "broll", "kucuk", "yarim", "anim_kar", "stok") and o["s"] < b["s"] < o["son"]:
                     o["son"] = round(b["s"], 3)
     olaylar = [o for o in olaylar if o["son"] - o["s"] > 0.8]
     olaylar.append({"tip": "son", "s": round(tl - 2.8, 3), "son": round(tl, 3), "baslik": r.get("son_baslik", "TAMAMI YOUTUBE'DA"), "alt": r.get("son_alt", "İlk siparişe giden 7 adım")})
     olaylar.sort(key=lambda o: o["s"])
 
-    # kamera: parça başlarında sert değişim, cümle başlarında (en az 2.4 sn arayla) yumuşak değişim
-    desen = [{"z": 1.0, "dx": 0}, {"z": 1.28, "dx": -120}, {"z": 1.16, "dx": 0}, {"z": 1.34, "dx": 120}, {"z": 1.22, "dx": 90}, {"z": 1.3, "dx": -90}]
+    # kamera (kural: zoom, B-roll, kart, çift ekran ayrı seçenekler; üst üste binmez):
+    # - görünür yumuşak zoom yalnız boş anlarda: hiçbir olay sürmüyorken, 2.5 sn içinde olay başlamayacaksa
+    #   ve önceki olay en az 1.2 sn önce bittiyse; iki zoom arası en az 6 sn
+    # - kişiyi örten sahnelerin (stok, yarım, küçük, panel, broll, animasyon) arkasında gizli sert kadraj değişimi:
+    #   kişi geri geldiğinde yeni kadrajda olur, ekranda zoom hareketi görünmez
+    desen = [{"z": 1.0, "dx": 0}, {"z": 1.2, "dx": 0}, {"z": 1.1, "dx": -70}, {"z": 1.24, "dx": 0}, {"z": 1.08, "dx": 70}]
+    ortu = ("stok", "yarim", "kucuk", "panel", "broll", "anim_kar")
+    mesgul = [(o["s"] - 2.5, o["son"] + 1.2) for o in olaylar]
+    bos = lambda t: all(not (a <= t <= b) for a, b in mesgul)
     sinir = [(p["tl"], True) for p in parcalar]
-    son_t = 0
+    sinir += [(round(o["s"] + 0.45, 3), True) for o in olaylar if o["tip"] in ortu and o["son"] - o["s"] > 1.0]
+    son_t = -99
     for n in range(1, len(kelimeler)):
         k = kelimeler[n]
-        if k["s"] - son_t >= 2.4 and re.search(r"[.?!,]$", kelimeler[n - 1]["m"]):
-            sinir.append((round(k["s"] - 0.05, 3), False)); son_t = k["s"]
+        t = round(k["s"] - 0.05, 3)
+        if t - son_t >= 6.0 and bos(t) and re.search(r"[.?!,]$", kelimeler[n - 1]["m"]):
+            sinir.append((t, False)); son_t = t
     sinir = sorted(set(sinir))
     kamera, i = [], 0
     for t, sert in sinir:
-        if kamera and t - kamera[-1]["s"] < 1.6 and not sert:
-            continue
         if kamera and abs(t - kamera[-1]["s"]) < 0.05:
             continue
         kamera.append({"s": t, "sert": sert, **desen[i % len(desen)]}); i += 1
