@@ -77,6 +77,10 @@ projeler/<proje>/
 - Kartlarda `backdrop-filter` KULLANMA (render'da titriyor) → düz yarı saydam zemin.
 - Ses efektleri: `marka/sfx/` (araclar/sfx_uret.py), grafik türüne göre giriş/çıkış.
 - Stok B-roll: Mixkit (ücretsiz, ticari/reklam kullanımı serbest, anahtar gerekmez; ortamda mixkit.co + assets.mixkit.co izinli). Arama: `https://mixkit.co/free-stock-video/<konu>/`, dosya: `https://assets.mixkit.co/videos/<id>/<id>-720.mp4` (sadece 720p yatay). Şablonda `broll_video` olayı: bulanık arka + keskin çerçeve (top, yukseklik ayarlanır). Dosyalar `girdiler/broll/`.
+- **Reels dinamik olmalı (2026-12-14 kararı):** sahne düzeni değişsin ama boğmasın. Seçenekler (DersReels.tsx olayları): tam ekran konuşmacı (+ üst `kart`/`rakam`),
+  `kucuk` (bulanık arka + kare ya da `sekil: "yuvarlak"` kutuda konuşmacı + altında yazı), `yarim` (üst yarı yazı, alt yarı konuşmacı),
+  konuşmacısız: `stok` (tam ekran B-roll; `kutu: true` = bulanık konuşmacı önünde kutu) ve animasyon B-roll (`anim_kar` gibi kodla çizilmiş grafik), `panel`.
+  Her Reels'te hepsi şart değil; 3–4 farklı düzen yeter, aynı düzen art arda uzun sürmesin. Örnek: `projeler/2026-12-14_yt-ucuz-satmak/calisma/reels_ayar.json`.
 - Video konuşma bitince biter; sona sessiz kuyruk ekleme. Kapanış kartı son cümlede başlar, `son: tl + 0.5` ile son karede sönmez.
 - Yüzü yukarıda olan çekimlerde veri `kartY: 1060, altyaziY: 1440` ile kartlar göğüs hizasına alınır (ağız/yüz kapanmaz).
 
