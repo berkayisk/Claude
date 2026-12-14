@@ -7,3 +7,6 @@ kartlar ve altyazı üstte kalır, efekt sesi yok; dikey kaynakta bulanık dolgu
 - 85.0–89.2 beyaz-tisort (Mixkit 45045, mağazada askıda beyaz tişörtler)
 - 136.1–140.6 icerik-cekimi (Mixkit 50410, ring ışık + telefonla ürün çekimi)
 - 194.0–198.2 terzi-emek (Mixkit 12525, dikiş makinesinde eller)
+
+## Reels B-roll
+Reels-1: kargo-bant 36.9–40.6 (dikey, tam ekran); Reels-2: beyaz-tisort 85.0–89.2 (bulanık dolgu + ortada kare). DersReels.tsx `stok` olayı: kartların altında, kartları kesmez, efekt sesi yok.

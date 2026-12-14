@@ -24,7 +24,7 @@ const yumusak = Easing.bezier(0.45, 0, 0.2, 1);
 
 type Oge = { metin: string; s?: number };
 type Mesaj = { kim: "m" | "b"; metin: string; s: number };
-type Olay = { tip: string; s: number; son: number; ust?: string; baslik?: string; buyuk?: string; alt?: string; ekran?: string; satirlar?: string[]; ogeler?: Oge[]; mesajlar?: Mesaj[] };
+type Olay = { tip: string; s: number; son: number; ust?: string; baslik?: string; buyuk?: string; alt?: string; ekran?: string; satirlar?: string[]; ogeler?: Oge[]; mesajlar?: Mesaj[]; video?: string };
 export type ReelVeri = {
   id: string; toplamKare: number;
   parcalar: { bas: number; son: number; kare: number; tl: number }[];
@@ -329,6 +329,32 @@ const Altyazi: React.FC<{ v: ReelVeri; f: number; y: number }> = ({ v, f, y }) =
   );
 };
 
+// tam ekran stok ara görüntü (kartların ALTINDA; kartları kesmez, efekt sesi yok).
+// dikey kaynak: tam ekran; yatay kaynak: bulanık dolgu + ortada kare kırpım (konum ile odak)
+const Stok: React.FC<{ o: Olay; f: number }> = ({ o, f }) => {
+  const g = Math.min(interpolate(f, [o.s * FPS, o.s * FPS + 9], [0, 1], clamp), interpolate(f, [o.son * FPS - 9, o.son * FPS], [1, 0], clamp));
+  const z = 1.03 + (f - o.s * FPS) * 0.0005;
+  const klip = (stil: React.CSSProperties) => (
+    <Sequence from={Math.round(o.s * FPS) - 15} durationInFrames={Math.round((o.son - o.s) * FPS) + 30} layout="none">
+      <OffthreadVideo src={staticFile(o.video)} startFrom={Math.round(((o as any).bas ?? 0) * FPS)} muted style={{ width: "100%", height: "100%", objectFit: "cover", ...stil }} />
+    </Sequence>
+  );
+  const dikey = (o as any).dikey !== false;
+  return (
+    <AbsoluteFill style={{ opacity: g, background: "#000" }}>
+      {dikey ? <AbsoluteFill style={{ transform: `scale(${z})` }}>{klip({})}</AbsoluteFill> : (
+        <>
+          <AbsoluteFill style={{ transform: "scale(1.2)" }}>{klip({ filter: "blur(34px) brightness(0.55)" })}</AbsoluteFill>
+          <div style={{ position: "absolute", left: 40, top: 620, width: W - 80, height: W - 80, borderRadius: 28, overflow: "hidden", boxShadow: "0 30px 80px rgba(0,0,0,0.6)", transform: `scale(${z})` }}>
+            {klip({ objectPosition: (o as any).konum ?? "50% 50%" })}
+          </div>
+        </>
+      )}
+      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0.25) 0%, rgba(0,0,0,0) 25%, rgba(0,0,0,0) 60%, rgba(0,0,0,0.35) 100%)" }} />
+    </AbsoluteFill>
+  );
+};
+
 // ---------------- ana bileşen ----------------
 export const DersReels: React.FC<{ d: ReelsDosya; v: ReelVeri }> = ({ d, v }) => {
   const f = useCurrentFrame();
@@ -377,6 +403,7 @@ export const DersReels: React.FC<{ d: ReelsDosya; v: ReelVeri }> = ({ d, v }) =>
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 60%, rgba(0,0,0,0.45) 100%)" }} />
       {bulanik > 0.02 && <AbsoluteFill style={{ background: `rgba(8,10,14,${0.45 * bulanik})` }} />}
 
+      {v.olaylar.map((o, n) => o.tip === "stok" && t >= o.s - 0.5 && t <= o.son + 0.5 ? <Stok key={`st${n}`} o={o} f={f} /> : null)}
       {v.olaylar.map((o, n) => {
         if (t < o.s - 0.4 || t > o.son + 0.4) return null;
         if (o.tip === "kanca") return <Kanca key={n} o={o} f={f} />;
@@ -400,7 +427,7 @@ export const DersReels: React.FC<{ d: ReelsDosya; v: ReelVeri }> = ({ d, v }) =>
       ))}
       <Sequence from={0} durationInFrames={30}><Audio src={staticFile("sfx/giris.wav")} volume={0.25} /></Sequence>
       {v.olaylar.map((o, n) => {
-        if (o.tip === "kanca") return null;
+        if (o.tip === "kanca" || o.tip === "stok") return null;
         const ses = o.tip === "panel" || o.tip === "broll" ? "sfx/panel.wav" : "sfx/kart.wav";
         return (
           <React.Fragment key={`s${n}`}>

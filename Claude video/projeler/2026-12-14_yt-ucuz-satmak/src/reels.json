@@ -3,7 +3,7 @@
   985,
   500
  ],
- "video": "asil.mp4",
+ "video": "derin_1440.mp4",
  "ses": "ham.wav",
  "profil": "berkay-isik-profil.png",
  "reels": [
@@ -363,6 +363,14 @@
      ]
     },
     {
+     "tip": "stok",
+     "s": 13.553,
+     "son": 17.253,
+     "video": "broll/kargo-bant.mp4",
+     "bas": 0.6,
+     "dikey": true
+    },
+    {
      "tip": "panel",
      "s": 21.98,
      "son": 24.933,
@@ -374,7 +382,7 @@
      "s": 25.133,
      "son": 27.933,
      "baslik": "TAMAMI YOUTUBE'DA",
-     "alt": "İlk siparişe giden 7 adım"
+     "alt": "Ucuza satmak seni neden batırır?"
     }
    ],
    "kamera": [
@@ -822,6 +830,15 @@
      ]
     },
     {
+     "tip": "stok",
+     "s": 2.92,
+     "son": 7.12,
+     "video": "broll/beyaz-tisort.mp4",
+     "bas": 2.0,
+     "dikey": false,
+     "konum": "62% 50%"
+    },
+    {
      "tip": "kart",
      "s": 3.5,
      "son": 22.92,
@@ -847,7 +864,7 @@
      "s": 29.933,
      "son": 32.733,
      "baslik": "TAMAMI YOUTUBE'DA",
-     "alt": "İlk siparişe giden 7 adım"
+     "alt": "Ucuza satmak seni neden batırır?"
     }
    ],
    "kamera": [
@@ -1415,7 +1432,7 @@
      "s": 35.267,
      "son": 38.067,
      "baslik": "TAMAMI YOUTUBE'DA",
-     "alt": "İlk siparişe giden 7 adım"
+     "alt": "Ucuza satmak seni neden batırır?"
     }
    ],
    "kamera": [
