@@ -342,6 +342,23 @@
      ]
     },
     {
+     "tip": "kucuk",
+     "s": 3.66,
+     "son": 7.94,
+     "ust": "Yaygın algı",
+     "baslik": "AZ KÂR, ÇOK SATIŞ",
+     "ogeler": [
+      {
+       "metin": "Daha çok satayım",
+       "s": 3.96
+      },
+      {
+       "metin": "Sürümden kazanayım",
+       "s": 7.14
+      }
+     ]
+    },
+    {
      "tip": "kart",
      "s": 8.033,
      "son": 21.653,
@@ -836,12 +853,13 @@
      "video": "broll/beyaz-tisort.mp4",
      "bas": 2.0,
      "dikey": false,
-     "konum": "62% 50%"
+     "konum": "62% 50%",
+     "kutu": true
     },
     {
      "tip": "kart",
      "s": 3.5,
-     "son": 22.92,
+     "son": 21.22,
      "ust": "Aynı atlet",
      "baslik": "KİM KAZANIR?",
      "ogeler": [
@@ -856,6 +874,23 @@
       {
        "metin": "Sen: 350 ₺",
        "s": 10.02
+      }
+     ]
+    },
+    {
+     "tip": "kucuk",
+     "s": 21.22,
+     "son": 29.12,
+     "ust": "Fiyatı kıran firma",
+     "baslik": "ZARARIN İÇİNDE",
+     "ogeler": [
+      {
+       "metin": "Az kâr değil",
+       "s": 21.86
+      },
+      {
+       "metin": "Tamamen zarar",
+       "s": 24.26
       }
      ]
     },
@@ -1416,6 +1451,23 @@
       {
        "metin": "Doğrudan katkısı",
        "s": 24.54
+      }
+     ]
+    },
+    {
+     "tip": "kucuk",
+     "s": 26.92,
+     "son": 33.4,
+     "ust": "Değeri anlatınca",
+     "baslik": "500'E SATIP ZARAR ETME",
+     "ogeler": [
+      {
+       "metin": "1.000 ₺'lik ürün",
+       "s": 28.76
+      },
+      {
+       "metin": "500 ₺'ye değil",
+       "s": 29.92
       }
      ]
     },

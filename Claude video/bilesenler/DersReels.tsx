@@ -329,6 +329,38 @@ const Altyazi: React.FC<{ v: ReelVeri; f: number; y: number }> = ({ v, f, y }) =
   );
 };
 
+// küçük ekran: arka plan (konuşmacı) bulanık, önde kutuda konuşmacı, altında yazı (ust/baslik/ogeler)
+const Kucuk: React.FC<{ o: Olay; f: number; kaynak: (tx: number, ty: number, z: number) => React.ReactNode; yuz: [number, number] }> = ({ o, f, kaynak, yuz }) => {
+  const g = Math.min(interpolate(f, [o.s * FPS, o.s * FPS + 10], [0, 1], clamp), interpolate(f, [o.son * FPS - 8, o.son * FPS], [1, 0], clamp));
+  const sp = spring({ frame: f - o.s * FPS, fps: FPS, config: { damping: 16, mass: 0.7 } });
+  const BW = 640, BH = 760, z = 0.75 * (1 + (f - o.s * FPS) * 0.0003);
+  const fx = yuz[0] * (KW / 1920) * z, fy = yuz[1] * (KH / 1080) * z;
+  const og = o.ogeler ?? [];
+  return (
+    <AbsoluteFill style={{ opacity: g }}>
+      <div style={{ position: "absolute", left: (W - BW) / 2, top: 200, width: BW, height: BH, borderRadius: 34, overflow: "hidden", border: "5px solid rgba(255,255,255,0.9)",
+        boxShadow: "0 30px 80px rgba(0,0,0,0.55)", transform: `scale(${0.86 + 0.14 * sp})` }}>
+        {kaynak(BW / 2 - fx, BH * 0.4 - fy, z)}
+      </div>
+      <div style={{ position: "absolute", top: 1010, left: 70, right: 70, textAlign: "center", transform: `translateY(${(1 - sp) * 30}px)` }}>
+        {o.ust && <div style={{ fontFamily: INTER, fontWeight: 800, fontSize: 32, letterSpacing: 4, color: SARI, textTransform: "uppercase", marginBottom: 8 }}>{o.ust}</div>}
+        {o.baslik && <div style={{ fontFamily: ANTON, fontSize: 92, lineHeight: 1.12, color: "#fff", textTransform: "uppercase", textShadow: "0 8px 30px rgba(0,0,0,0.5)" }}>{o.baslik}</div>}
+        <div style={{ display: "flex", flexDirection: "column", alignItems: "center", marginTop: 22, gap: 16 }}>
+          {og.map((x, i) => {
+            const gg = ogeGor(f, x.s);
+            return (
+              <div key={i} style={{ display: "flex", alignItems: "center", gap: 18, opacity: gg, transform: `translateY(${(1 - gg) * 18}px)`, background: KART, borderRadius: 18, padding: "12px 30px" }}>
+                <Tik boy={44} />
+                <div style={{ fontFamily: INTER, fontWeight: 800, fontSize: 44, color: "#fff" }}>{x.metin}</div>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 // tam ekran stok ara görüntü (kartların ALTINDA; kartları kesmez, efekt sesi yok).
 // dikey kaynak: tam ekran; yatay kaynak: bulanık dolgu + ortada kare kırpım (konum ile odak)
 const Stok: React.FC<{ o: Olay; f: number }> = ({ o, f }) => {
@@ -340,6 +372,17 @@ const Stok: React.FC<{ o: Olay; f: number }> = ({ o, f }) => {
     </Sequence>
   );
   const dikey = (o as any).dikey !== false;
+  if ((o as any).kutu) {
+    const sp = spring({ frame: f - o.s * FPS, fps: FPS, config: { damping: 16, mass: 0.7 } });
+    return (
+      <AbsoluteFill style={{ opacity: g }}>
+        <div style={{ position: "absolute", left: 90, top: 660, width: W - 180, height: W - 180, borderRadius: 30, overflow: "hidden", border: "5px solid rgba(255,255,255,0.9)",
+          boxShadow: "0 30px 80px rgba(0,0,0,0.55)", transform: `scale(${(0.86 + 0.14 * sp) * z})` }}>
+          {klip({ objectPosition: (o as any).konum ?? "50% 50%" })}
+        </div>
+      </AbsoluteFill>
+    );
+  }
   return (
     <AbsoluteFill style={{ opacity: g, background: "#000" }}>
       {dikey ? <AbsoluteFill style={{ transform: `scale(${z})` }}>{klip({})}</AbsoluteFill> : (
@@ -362,8 +405,9 @@ export const DersReels: React.FC<{ d: ReelsDosya; v: ReelVeri }> = ({ d, v }) =>
   const son = v.toplamKare;
   const aktif = (tip: string) => v.olaylar.find((o) => o.tip === tip && t >= o.s - 0.4 && t < o.son + 0.4);
   const kart = v.olaylar.find((o) => ["kart", "rakam", "son", "kanca"].includes(o.tip) && t >= o.s - 0.35 && t < o.son);
-  const panel = aktif("panel"), broll = aktif("broll");
-  const bulanik = [panel, broll].filter(Boolean).reduce((m, o) => Math.max(m, Math.min(interpolate(f, [o!.s * FPS, o!.s * FPS + 10], [0, 1], clamp), interpolate(f, [o!.son * FPS - 8, o!.son * FPS], [1, 0], clamp))), 0);
+  const panel = aktif("panel"), broll = aktif("broll"), kucuk = aktif("kucuk");
+  const stokKutu = v.olaylar.find((o) => o.tip === "stok" && (o as any).kutu && t >= o.s - 0.4 && t < o.son + 0.4);
+  const bulanik = [panel, broll, kucuk, stokKutu].filter(Boolean).reduce((m, o) => Math.max(m, Math.min(interpolate(f, [o!.s * FPS, o!.s * FPS + 10], [0, 1], clamp), interpolate(f, [o!.son * FPS - 8, o!.son * FPS], [1, 0], clamp))), 0);
 
   // kamera: o anki ve önceki plan
   const kam = v.kamera;
@@ -387,18 +431,21 @@ export const DersReels: React.FC<{ d: ReelsDosya; v: ReelVeri }> = ({ d, v }) =>
   const tx = Math.min(0, Math.max(W - KW * z, c.tx - (drift - 1) * W / 2));
   const ty = Math.min(0, Math.max(H - KH * z, c.ty - (drift - 1) * H / 2));
 
-  const altyaziY = panel || broll ? 1580 : 1300;
+  const kaynak = (x: number, y: number, s: number) => (
+    <div style={{ position: "absolute", left: 0, top: 0, width: KW, height: KH, transformOrigin: "0 0", transform: `translate(${x}px, ${y}px) scale(${s})` }}>
+      {v.parcalar.map((p, n) => (
+        <Sequence key={n} from={Math.round(p.tl * FPS)} durationInFrames={p.kare} layout="none">
+          <OffthreadVideo src={staticFile(d.video)} startFrom={Math.round(p.bas * FPS)} muted style={{ width: KW, height: KH }} />
+        </Sequence>
+      ))}
+    </div>
+  );
+  const altyaziY = panel || broll ? 1580 : kucuk ? 1640 : 1300;
 
   return (
     <AbsoluteFill lang="tr" style={{ background: "#000", overflow: "hidden" }}>
       <AbsoluteFill style={{ filter: bulanik > 0.02 ? `blur(${bulanik * 26}px) brightness(${1 - bulanik * 0.35})` : undefined, transform: bulanik > 0.02 ? `scale(${1 + bulanik * 0.06})` : undefined }}>
-        <div style={{ position: "absolute", left: 0, top: 0, width: KW, height: KH, transformOrigin: "0 0", transform: `translate(${tx}px, ${ty}px) scale(${z})` }}>
-          {v.parcalar.map((p, n) => (
-            <Sequence key={n} from={Math.round(p.tl * FPS)} durationInFrames={p.kare} layout="none">
-              <OffthreadVideo src={staticFile(d.video)} startFrom={Math.round(p.bas * FPS)} muted style={{ width: KW, height: KH }} />
-            </Sequence>
-          ))}
-        </div>
+        {kaynak(tx, ty, z)}
       </AbsoluteFill>
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 60%, rgba(0,0,0,0.45) 100%)" }} />
       {bulanik > 0.02 && <AbsoluteFill style={{ background: `rgba(8,10,14,${0.45 * bulanik})` }} />}
@@ -415,6 +462,7 @@ export const DersReels: React.FC<{ d: ReelsDosya; v: ReelVeri }> = ({ d, v }) =>
           return <AbsoluteFill key={n} style={{ opacity: g }}><Panel o={o} f={f} /></AbsoluteFill>;
         }
         if (o.tip === "broll") return <Broll key={n} o={o} f={f} profil={staticFile(d.profil)} />;
+        if (o.tip === "kucuk") return <Kucuk key={n} o={o} f={f} kaynak={kaynak} yuz={d.yuz} />;
         return null;
       })}
       <Altyazi v={v} f={f} y={altyaziY} />

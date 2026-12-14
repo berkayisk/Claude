@@ -10,3 +10,7 @@ kartlar ve altyazı üstte kalır, efekt sesi yok; dikey kaynakta bulanık dolgu
 
 ## Reels B-roll
 Reels-1: kargo-bant 36.9–40.6 (dikey, tam ekran); Reels-2: beyaz-tisort 85.0–89.2 (bulanık dolgu + ortada kare). DersReels.tsx `stok` olayı: kartların altında, kartları kesmez, efekt sesi yok.
+
+## Reels küçük ekran (kullanıcı isteği)
+`kucuk` olayı: arka konuşmacı bulanık, üstte kutuda konuşmacı (640x760), altında üst/başlık/öğeler; altyazı 1640. Reels-1 17.8–22.08 (AZ KÂR, ÇOK SATIŞ), Reels-2 103.3–111.2 (ZARARIN İÇİNDE), Reels-3 150.52–157.0 (500E SATIP ZARAR ETME).
+`stok` + `kutu: true`: B-roll bulanık konuşmacının önünde kutu (Reels-2 atlet); kart üstte kalır.

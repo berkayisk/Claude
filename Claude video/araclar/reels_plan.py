@@ -67,7 +67,7 @@ def plan(r):
         if o["tip"] in ("kart", "rakam"):
             o["s"] = max(o["s"], olaylar[0]["son"] + 0.1)
             for b in olaylar:
-                if b["tip"] in ("panel", "broll") and o["s"] < b["s"] < o["son"]:
+                if b["tip"] in ("panel", "broll", "kucuk") and o["s"] < b["s"] < o["son"]:
                     o["son"] = round(b["s"], 3)
     olaylar = [o for o in olaylar if o["son"] - o["s"] > 0.8]
     olaylar.append({"tip": "son", "s": round(tl - 2.8, 3), "son": round(tl, 3), "baslik": r.get("son_baslik", "TAMAMI YOUTUBE'DA"), "alt": r.get("son_alt", "İlk siparişe giden 7 adım")})
