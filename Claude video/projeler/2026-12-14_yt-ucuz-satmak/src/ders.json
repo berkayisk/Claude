@@ -1,0 +1,994 @@
+{
+ "kod": "E-ticaret",
+ "baslik": "Ucuza satmak seni neden batırır?",
+ "seri": "Sıfırdan Satışa",
+ "etiket": null,
+ "video": "asil.mp4",
+ "yuz": [
+  985,
+  500
+ ],
+ "parcalar": [
+  {
+   "bas": 0,
+   "kare": 8053,
+   "tl": 0
+  }
+ ],
+ "altyazi": [
+  {
+   "m": "\"Sıfırdan Satışa\" kanalından hepinize selamlar",
+   "s": 0.14,
+   "e": 2.9
+  },
+  {
+   "m": "Yeniden hoş geldiniz",
+   "s": 3.32,
+   "e": 4.28
+  },
+  {
+   "m": "Bugün sizlerle birlikte \"Ucuza satmak",
+   "s": 4.68,
+   "e": 7.38
+  },
+  {
+   "m": "seni neden batırır?\" bu konuyu",
+   "s": 7.38,
+   "e": 9.42
+  },
+  {
+   "m": "detaylarıyla inceliyor olacağız",
+   "s": 9.86,
+   "e": 11.72
+  },
+  {
+   "m": "Şimdi, hepimizde oluşan bir algı var",
+   "s": 11.72,
+   "e": 13.86
+  },
+  {
+   "m": "Rakibim 1 liraya satıyorsa",
+   "s": 14.24,
+   "e": 15.98
+  },
+  {
+   "m": "ben 50 kuruşa satayım",
+   "s": 16.36,
+   "e": 17.9
+  },
+  {
+   "m": "ben daha çok satayım, az kârla satayım ama",
+   "s": 17.9,
+   "e": 20.62
+  },
+  {
+   "m": "sürümden kazanayım",
+   "s": 21.28,
+   "e": 22.12
+  },
+  {
+   "m": "Yani, şimdi, bu iş",
+   "s": 22.12,
+   "e": 22.9
+  },
+  {
+   "m": "özellikle e-ticaret, internet satış",
+   "s": 23.56,
+   "e": 25.46
+  },
+  {
+   "m": "tarafında sosyal medyadan kazanç sağlamakla",
+   "s": 25.46,
+   "e": 28.04
+  },
+  {
+   "m": "ilgili olduğunda çok daha zorlaşıyor",
+   "s": 28.04,
+   "e": 30.56
+  },
+  {
+   "m": "Neden?",
+   "s": 30.56,
+   "e": 30.84
+  },
+  {
+   "m": "Çünkü zaten pazar yerindeyseniz pazar yerine",
+   "s": 31.38,
+   "e": 34.44
+  },
+  {
+   "m": "komisyon ödemekle ilgili",
+   "s": 34.44,
+   "e": 35.52
+  },
+  {
+   "m": "ciddi bir gideriniz var",
+   "s": 35.52,
+   "e": 36.64
+  },
+  {
+   "m": "Kargo giderleriniz var",
+   "s": 37.04,
+   "e": 38.16
+  },
+  {
+   "m": "Vergileri zaten ödeyeceksiniz derken",
+   "s": 38.52,
+   "e": 40.44
+  },
+  {
+   "m": "bir kere dağ gibi bir, maliyet oluşuyor size",
+   "s": 40.86,
+   "e": 43.46
+  },
+  {
+   "m": "ürün maliyetinin dışında",
+   "s": 43.9,
+   "e": 45.06
+  },
+  {
+   "m": "Ya da diyelim kendi internet",
+   "s": 45.44,
+   "e": 46.58
+  },
+  {
+   "m": "sitenizden satıyorsunuz",
+   "s": 46.58,
+   "e": 47.68
+  },
+  {
+   "m": "Yine burada bir altyapıdan destek",
+   "s": 47.68,
+   "e": 49.48
+  },
+  {
+   "m": "alıyorsanız vereceğiniz bir komisyon bedeli",
+   "s": 49.48,
+   "e": 51.38
+  },
+  {
+   "m": "ya da kendi sitenizi bir yazılımcıya",
+   "s": 52.1,
+   "e": 53.58
+  },
+  {
+   "m": "oluşturduysanız bunun bedeli, kargo bedelleri",
+   "s": 53.58,
+   "e": 56.56
+  },
+  {
+   "m": "ödeme altyapısı bedelleri gibi birçok",
+   "s": 57.28,
+   "e": 59.1
+  },
+  {
+   "m": "bedelle karşı karşıya kalacağız",
+   "s": 59.1,
+   "e": 61.06
+  },
+  {
+   "m": "Bunları ödeyeceğiz",
+   "s": 61.06,
+   "e": 61.96
+  },
+  {
+   "m": "Dolayısıyla bizim ürünümüzü ucuzlatarak",
+   "s": 61.96,
+   "e": 64.5
+  },
+  {
+   "m": "ürüne değer kaybettirerek",
+   "s": 64.5,
+   "e": 65.8
+  },
+  {
+   "m": "varabileceğimiz bir yer yok",
+   "s": 66.18,
+   "e": 67.72
+  },
+  {
+   "m": "Eğer ürünümüze güveniyorsak",
+   "s": 68.3,
+   "e": 69.7
+  },
+  {
+   "m": "ürünümüzü doğru seçtiysek",
+   "s": 69.7,
+   "e": 70.98
+  },
+  {
+   "m": "doğru kurguladıysak, ürünümüzü doğru",
+   "s": 70.98,
+   "e": 73.14
+  },
+  {
+   "m": "anlatabiliyorsak artık",
+   "s": 73.14,
+   "e": 74.46
+  },
+  {
+   "m": "yapmamız gereken şey değeri",
+   "s": 74.46,
+   "e": 76.28
+  },
+  {
+   "m": "karşı tarafa daha iyi aktarabilip buradan gelir",
+   "s": 76.28,
+   "e": 79.64
+  },
+  {
+   "m": "elde etmeye ve kazanç sağlamaya bakmaktır",
+   "s": 79.64,
+   "e": 81.8
+  },
+  {
+   "m": "Yani, siz X ve Y adında iki firma düşünün",
+   "s": 82.18,
+   "e": 84.68
+  },
+  {
+   "m": "X firması aynı atleti 500 liraya satıyor",
+   "s": 85.04,
+   "e": 88.08
+  },
+  {
+   "m": "Siz de aynı atleti 250 liraya mal ediyorsunuz",
+   "s": 88.46,
+   "e": 91.58
+  },
+  {
+   "m": "ama 350 liraya satıp X firmasının",
+   "s": 91.58,
+   "e": 93.92
+  },
+  {
+   "m": "satış fiyatını kırıp daha çok satış",
+   "s": 93.92,
+   "e": 95.92
+  },
+  {
+   "m": "elde etmeye çalışıyorsunuz",
+   "s": 95.92,
+   "e": 97.14
+  },
+  {
+   "m": "Evet, temelde baktığınızda mantıklı",
+   "s": 97.72,
+   "e": 99.98
+  },
+  {
+   "m": "görünüyor ama Y firması bir süre sonra",
+   "s": 99.98,
+   "e": 103.4
+  },
+  {
+   "m": "aslında kârdan zarar etmekten ziyade tamamen",
+   "s": 103.4,
+   "e": 106.92
+  },
+  {
+   "m": "bir zararın içerisinde",
+   "s": 106.92,
+   "e": 108.14
+  },
+  {
+   "m": "ziyanın içerisinde olduğunu",
+   "s": 108.14,
+   "e": 109.64
+  },
+  {
+   "m": "net şekilde görüyor olacak",
+   "s": 110.06,
+   "e": 111.56
+  },
+  {
+   "m": "O yüzden lütfen fiyat kırmayın",
+   "s": 111.56,
+   "e": 113.42
+  },
+  {
+   "m": "ucuzluktan uzak durun",
+   "s": 113.42,
+   "e": 114.86
+  },
+  {
+   "m": "Bunun yerine",
+   "s": 114.86,
+   "e": 115.38
+  },
+  {
+   "m": "her zaman anlattığımız",
+   "s": 116.16,
+   "e": 117.2
+  },
+  {
+   "m": "gibi sosyal medyada olsun",
+   "s": 117.2,
+   "e": 118.88
+  },
+  {
+   "m": "ürünü sattığınız yerde olsun",
+   "s": 119.44,
+   "e": 120.8
+  },
+  {
+   "m": "kendi sitenizse kendi siteniz",
+   "s": 120.8,
+   "e": 122.02
+  },
+  {
+   "m": "pazar yeriyse pazar yeri",
+   "s": 122.02,
+   "e": 123.14
+  },
+  {
+   "m": "ürününüzün nasıl bir ihtiyacı karşıladığını",
+   "s": 123.6,
+   "e": 125.94
+  },
+  {
+   "m": "karşı tarafa nasıl bir değer kattığını",
+   "s": 126.62,
+   "e": 128.24
+  },
+  {
+   "m": "ve nasıl bir problemi çözdüğünü",
+   "s": 128.9,
+   "e": 130.56
+  },
+  {
+   "m": "net şekilde vurgulayın",
+   "s": 130.56,
+   "e": 131.7
+  },
+  {
+   "m": "ve karşı tarafa en doğal hâliyle",
+   "s": 132.26,
+   "e": 134.38
+  },
+  {
+   "m": "en samimi hâliyle bunu anlatın",
+   "s": 134.38,
+   "e": 136.2
+  },
+  {
+   "m": "Ürünün kullanım anları olabilir",
+   "s": 136.2,
+   "e": 137.66
+  },
+  {
+   "m": "Ürünün öncesi sonrası--",
+   "s": 137.66,
+   "e": 138.68
+  },
+  {
+   "m": "sağladığı faydayla ilgili öncesi",
+   "s": 139.42,
+   "e": 140.8
+  },
+  {
+   "m": "sonrası videoları olabilir",
+   "s": 140.8,
+   "e": 141.9
+  },
+  {
+   "m": "ya da bununla ilgili ürünün doğrudan",
+   "s": 142.74,
+   "e": 145.3
+  },
+  {
+   "m": "verdiği bir katkı olabilir",
+   "s": 145.3,
+   "e": 146.92
+  },
+  {
+   "m": "Bu tarzda içerikler olabilir",
+   "s": 147.9,
+   "e": 149.18
+  },
+  {
+   "m": "Bunların anlatılabilmesi önemli",
+   "s": 149.18,
+   "e": 150.52
+  },
+  {
+   "m": "Bunları anlattığınızda göreceksiniz",
+   "s": 150.52,
+   "e": 151.96
+  },
+  {
+   "m": "1.000 liralık olan ürünü 500 liraya satıp da",
+   "s": 152.36,
+   "e": 154.4
+  },
+  {
+   "m": "zarar ederek satacağınıza 1.000 liraya değil",
+   "s": 155.4,
+   "e": 157.88
+  },
+  {
+   "m": "1.500 liraya bile satacağınızı",
+   "s": 157.88,
+   "e": 159.4
+  },
+  {
+   "m": "satabileceğinizi keşfediyor olacaksınız",
+   "s": 159.4,
+   "e": 161.8
+  },
+  {
+   "m": "Tabii ki piyasanın üstünde fiyatlar çekin",
+   "s": 161.8,
+   "e": 163.36
+  },
+  {
+   "m": "ve",
+   "s": 164.12,
+   "e": 164.24
+  },
+  {
+   "m": "neticede müşteri ki vatandaştır onlar",
+   "s": 165.14,
+   "e": 167.26
+  },
+  {
+   "m": "vatandaşa",
+   "s": 168.22,
+   "e": 168.86
+  },
+  {
+   "m": "zarar ettirecek boyuta getirin demiyorum",
+   "s": 169.54,
+   "e": 171.36
+  },
+  {
+   "m": "Yani, bahsetmeye çalıştığım bu değil",
+   "s": 171.36,
+   "e": 172.82
+  },
+  {
+   "m": "Ama günün sonunda",
+   "s": 173.18,
+   "e": 174.16
+  },
+  {
+   "m": "sizin buradan bir gelir elde etmeniz lazım",
+   "s": 175.1,
+   "e": 177.14
+  },
+  {
+   "m": "Bu da fiyat kırarak olmuyor",
+   "s": 177.5,
+   "e": 178.98
+  },
+  {
+   "m": "Kazanç sağlayacağınız temel nokta",
+   "s": 178.98,
+   "e": 180.74
+  },
+  {
+   "m": "burada değeri arttırmaktır",
+   "s": 181.3,
+   "e": 182.62
+  },
+  {
+   "m": "Yani, ürünün bir değeri var ve ürünün",
+   "s": 182.62,
+   "e": 185.2
+  },
+  {
+   "m": "karşısında sizin de belirlediğiniz",
+   "s": 185.2,
+   "e": 186.68
+  },
+  {
+   "m": "bir satış fiyatı var, bir rakam var",
+   "s": 186.68,
+   "e": 189.0
+  },
+  {
+   "m": "Bu rakam sizin bütün maliyetlerinizin",
+   "s": 189.7,
+   "e": 191.86
+  },
+  {
+   "m": "üstüne size ciddi de bir kâr bırakmalı",
+   "s": 191.86,
+   "e": 194.04
+  },
+  {
+   "m": "Çünkü burada emek, zaman vesaire birçok",
+   "s": 194.04,
+   "e": 196.0
+  },
+  {
+   "m": "şey harcıyorsunuz, para harcıyorsunuz",
+   "s": 196.0,
+   "e": 198.14
+  },
+  {
+   "m": "Dolayısıyla bunun sizin için",
+   "s": 198.74,
+   "e": 199.72
+  },
+  {
+   "m": "de kazançlı bir hâle gelmesi lazım",
+   "s": 199.72,
+   "e": 201.62
+  },
+  {
+   "m": "O yüzden lütfen fiyat kırma işini bırakın",
+   "s": 201.62,
+   "e": 203.12
+  },
+  {
+   "m": "kendiniz için bırakın",
+   "s": 203.66,
+   "e": 204.78
+  },
+  {
+   "m": "Çünkü bu sürdürülebilir bir şey değil",
+   "s": 204.78,
+   "e": 206.16
+  },
+  {
+   "m": "Asla da olmayacak",
+   "s": 206.16,
+   "e": 207.1
+  },
+  {
+   "m": "Günün sonunda, sizi ciddi zarara",
+   "s": 207.1,
+   "e": 209.08
+  },
+  {
+   "m": "uğratacak bir seviyeye",
+   "s": 209.08,
+   "e": 210.08
+  },
+  {
+   "m": "boyuta gelecek ve \"Ah keşke.\" demiş olacağız",
+   "s": 210.08,
+   "e": 212.84
+  },
+  {
+   "m": "Onu demeyelim",
+   "s": 213.44,
+   "e": 214.32
+  },
+  {
+   "m": "Şimdiden ürünün değerini nasıl artırırız, nasıl",
+   "s": 214.32,
+   "e": 216.58
+  },
+  {
+   "m": "bu değeri gerçek seviyesine çekeriz ona bakalım",
+   "s": 217.38,
+   "e": 220.26
+  },
+  {
+   "m": "Bu kısa bir video",
+   "s": 220.88,
+   "e": 221.7
+  },
+  {
+   "m": "Çok da uzatmak istemiyorum",
+   "s": 221.7,
+   "e": 222.94
+  },
+  {
+   "m": "Net bir şey anlatmak istedim",
+   "s": 222.94,
+   "e": 224.26
+  },
+  {
+   "m": "Ne yazık ki bunu yapan çok fazla e-ticaret",
+   "s": 224.26,
+   "e": 226.16
+  },
+  {
+   "m": "satıcısı var ya da çok fazla sosyal medyadan",
+   "s": 226.16,
+   "e": 228.28
+  },
+  {
+   "m": "gelir elde etmeye çalışan arkadaşımız var",
+   "s": 228.28,
+   "e": 230.06
+  },
+  {
+   "m": "Bunu yaparsanız, dediğim gibi",
+   "s": 230.66,
+   "e": 231.84
+  },
+  {
+   "m": "bu sürdürülebilir bir hâle gelmeyecek ve sizin",
+   "s": 231.84,
+   "e": 234.14
+  },
+  {
+   "m": "için kazançlı bir seviyeye de gelemeyecek",
+   "s": 234.14,
+   "e": 236.76
+  },
+  {
+   "m": "Ürününüzle nasıl daha çok değer katacağınızı",
+   "s": 236.76,
+   "e": 238.78
+  },
+  {
+   "m": "nasıl daha rahat satışa gidebileceğinizi",
+   "s": 239.6,
+   "e": 241.66
+  },
+  {
+   "m": "de öğrenmek istiyorsanız mutlaka",
+   "s": 241.66,
+   "e": 243.46
+  },
+  {
+   "m": "\"Sıfırdan Satışa\" kanalımızı takip edin",
+   "s": 243.46,
+   "e": 245.9
+  },
+  {
+   "m": "Biz sizlere burada bu içeriklerle o ürünün",
+   "s": 246.52,
+   "e": 249.16
+  },
+  {
+   "m": "değeri nasıl artırılır, o satışlar birer birer",
+   "s": 249.16,
+   "e": 251.38
+  },
+  {
+   "m": "nasıl kapatılır, bunu anlatmaya çalışıyoruz",
+   "s": 251.38,
+   "e": 253.86
+  },
+  {
+   "m": "Elimizden geldiğince fazla içerik üreterek",
+   "s": 253.86,
+   "e": 255.86
+  },
+  {
+   "m": "sizlere daha ciddi, daha çok destek",
+   "s": 256.279,
+   "e": 258.16
+  },
+  {
+   "m": "daha çok katkı sağlamak istiyoruz",
+   "s": 258.16,
+   "e": 259.8
+  },
+  {
+   "m": "Bizi izlediğiniz için teşekkürler",
+   "s": 260.22,
+   "e": 261.82
+  },
+  {
+   "m": "Sosyal medya hesaplarımızdan",
+   "s": 261.82,
+   "e": 263.02
+  },
+  {
+   "m": "takip etmeyi unutmayın",
+   "s": 263.02,
+   "e": 264.06
+  },
+  {
+   "m": "Tekrar söylüyorum, mutlaka abone olun",
+   "s": 264.48,
+   "e": 266.72
+  },
+  {
+   "m": "Görüşmek üzere, hoşça kalın",
+   "s": 267.14,
+   "e": 268.4
+  }
+ ],
+ "olaylar": [
+  {
+   "tip": "altbant",
+   "ad": "Berkay Işık",
+   "s": 0.14,
+   "son": 4.68
+  },
+  {
+   "tip": "liste",
+   "taraf": "sag",
+   "baslik": "Yaygın algı",
+   "ogeler": [
+    {
+     "metin": "Rakip 1 liraysa ben 50 kuruş",
+     "s": 14.14
+    },
+    {
+     "metin": "Az kâr, çok satış",
+     "s": 17.8
+    },
+    {
+     "metin": "Sürümden kazanırım",
+     "s": 21.18
+    }
+   ],
+   "s": 14.04,
+   "son": 22.88
+  },
+  {
+   "tip": "liste",
+   "taraf": "sag",
+   "baslik": "Ürün maliyetinin dışındakiler",
+   "alt": "Pazar yerinde",
+   "ogeler": [
+    {
+     "metin": "Komisyon",
+     "s": 34.34
+    },
+    {
+     "metin": "Kargo",
+     "s": 36.94
+    },
+    {
+     "metin": "Vergi",
+     "s": 38.42
+    }
+   ],
+   "s": 31.18,
+   "son": 44.89
+  },
+  {
+   "tip": "liste",
+   "taraf": "sag",
+   "baslik": "Kendi sitende de",
+   "alt": "Ürün maliyetinin dışındakiler",
+   "ogeler": [
+    {
+     "metin": "Altyapı komisyonu",
+     "s": 48.54
+    },
+    {
+     "metin": "Yazılım bedeli",
+     "s": 53.02
+    },
+    {
+     "metin": "Kargo",
+     "s": 55.62
+    },
+    {
+     "metin": "Ödeme altyapısı",
+     "s": 57.18
+    }
+   ],
+   "s": 45.24,
+   "son": 62.36
+  },
+  {
+   "tip": "akis",
+   "taraf": "sag",
+   "baslik": "Aynı atlet",
+   "ogeler": [
+    {
+     "metin": "500 ₺",
+     "alt": "X firmasının satış fiyatı",
+     "s": 87.0
+    },
+    {
+     "metin": "250 ₺",
+     "alt": "Senin maliyetin",
+     "s": 90.22
+    },
+    {
+     "metin": "350 ₺",
+     "alt": "Fiyatı kırıp sattığın",
+     "s": 92.0
+    }
+   ],
+   "s": 84.84,
+   "son": 110.44
+  },
+  {
+   "tip": "liste",
+   "taraf": "sag",
+   "baslik": "Fiyatı kırma, değeri anlat",
+   "ogeler": [
+    {
+     "metin": "Hangi ihtiyacı karşılıyor?",
+     "s": 124.68
+    },
+    {
+     "metin": "Nasıl bir değer katıyor?",
+     "s": 127.06
+    },
+    {
+     "metin": "Hangi problemi çözüyor?",
+     "s": 129.26
+    }
+   ],
+   "s": 123.4,
+   "son": 135.65
+  },
+  {
+   "tip": "liste",
+   "taraf": "sag",
+   "baslik": "Değeri gösteren içerikler",
+   "ogeler": [
+    {
+     "metin": "Kullanım anları",
+     "s": 136.1
+    },
+    {
+     "metin": "Öncesi ve sonrası",
+     "s": 140.42
+    },
+    {
+     "metin": "Ürünün doğrudan katkısı",
+     "s": 144.64
+    }
+   ],
+   "s": 136.0,
+   "son": 149.74
+  },
+  {
+   "tip": "rakam",
+   "taraf": "sag",
+   "baslik": "Değeri anlatınca",
+   "ogeler": [
+    {
+     "metin": "1.500 ₺",
+     "alt": "1.000 ₺'lik ürün, 500'e değil",
+     "s": 157.78
+    }
+   ],
+   "s": 157.02,
+   "son": 162.3
+  },
+  {
+   "tip": "liste",
+   "taraf": "sag",
+   "baslik": "Satış fiyatın",
+   "ogeler": [
+    {
+     "metin": "Tüm maliyetlerini karşılamalı",
+     "s": 190.62
+    },
+    {
+     "metin": "Üstüne ciddi bir kâr bırakmalı",
+     "s": 192.44
+    },
+    {
+     "metin": "Emeğini ve zamanını ödemeli",
+     "s": 194.42
+    }
+   ],
+   "s": 182.42,
+   "son": 201.7
+  }
+ ],
+ "temel": [
+  {
+   "t": 0.0,
+   "mod": "genis"
+  },
+  {
+   "t": 11.67,
+   "mod": "yakin"
+  },
+  {
+   "t": 31.33,
+   "mod": "genis"
+  },
+  {
+   "t": 61.91,
+   "mod": "yakin"
+  },
+  {
+   "t": 82.13,
+   "mod": "genis"
+  },
+  {
+   "t": 111.51,
+   "mod": "yakin"
+  },
+  {
+   "t": 136.15,
+   "mod": "genis"
+  },
+  {
+   "t": 150.47,
+   "mod": "yakin"
+  },
+  {
+   "t": 173.13,
+   "mod": "genis"
+  },
+  {
+   "t": 201.57,
+   "mod": "yakin"
+  },
+  {
+   "t": 220.83,
+   "mod": "genis"
+  },
+  {
+   "t": 236.71,
+   "mod": "yakin"
+  },
+  {
+   "t": 260.17,
+   "mod": "genis"
+  }
+ ],
+ "kamera": [
+  {
+   "s": 13.69,
+   "e": 22.88,
+   "mod": "kisi_sol"
+  },
+  {
+   "s": 30.83,
+   "e": 44.89,
+   "mod": "kisi_sol"
+  },
+  {
+   "s": 44.89,
+   "e": 62.36,
+   "mod": "kisi_sol"
+  },
+  {
+   "s": 84.49,
+   "e": 110.44,
+   "mod": "kisi_sol"
+  },
+  {
+   "s": 123.05,
+   "e": 135.65,
+   "mod": "kisi_sol"
+  },
+  {
+   "s": 135.65,
+   "e": 149.74,
+   "mod": "kisi_sol"
+  },
+  {
+   "s": 156.67,
+   "e": 162.3,
+   "mod": "kisi_sol"
+  },
+  {
+   "s": 182.07,
+   "e": 201.7,
+   "mod": "kisi_sol"
+  }
+ ],
+ "toplamKare": 8053,
+ "kanal": {
+  "aboneOl": [
+   {
+    "s": 12.2,
+    "sure": 3.6,
+    "x": 1560,
+    "y": 110
+   },
+   {
+    "s": 264.4,
+    "sure": 3.0,
+    "x": 1560,
+    "y": 110
+   }
+  ],
+  "instagram": [
+   {
+    "s": 261.8,
+    "sure": 5.6,
+    "kullanici": "sifirdansatisa",
+    "x": 90,
+    "y": 140
+   }
+  ]
+ },
+ "jenerikT": 11.6,
+ "muzik": null,
+ "muzikSes": 0.05,
+ "ekran": null
+}
