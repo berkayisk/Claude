@@ -204,9 +204,11 @@
    "tarih": "2026-12-15",
    "reels": "Booking 'son 1 oda kaldı' dedi, devlet soruşturdu: kıtlığı dürüst kullan",
    "karusel": null,
-   "durum": "plan",
+   "durum": "uretildi",
    "reels_eski": "\"Son 3 ürün\": kıtlığı dürüst kullanmak",
-   "karusel_eski": "İadeyi azaltmanın 6 yolu"
+   "karusel_eski": "İadeyi azaltmanın 6 yolu",
+   "proje": "projeler/2026-12-15_g15-son-1-oda",
+   "klasor": "yayin/2026-12-15"
   },
   {
    "gun": 16,

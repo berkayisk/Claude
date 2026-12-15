@@ -1,0 +1,49 @@
+{
+ "vo": [
+  {
+   "k": "n1",
+   "metin": "'Son 1 oda kaldı' uyarılarının yarısı gerçeği yansıtmıyordu.",
+   "bas": 0.12,
+   "son": 3.318
+  },
+  {
+   "k": "n2",
+   "metin": "İngiltere'nin rekabet kurumu otel sitelerini soruşturdu.",
+   "bas": 3.518,
+   "son": 6.282
+  },
+  {
+   "k": "n3",
+   "metin": "2019'da Booking dahil altı site, sahte kıtlık göstermeyeceğine söz verdi.",
+   "bas": 6.382,
+   "son": 10.67
+  },
+  {
+   "k": "n4",
+   "metin": "Her gün bir satış sırrı için takip et.",
+   "bas": 10.87,
+   "son": 12.892
+  },
+  {
+   "k": "n5",
+   "metin": "Sonra tüketici derneği Which kontrol etti: 10 uyarının 5'i hâlâ yanlıştı.",
+   "bas": 12.992,
+   "son": 16.851
+  },
+  {
+   "k": "n6",
+   "metin": "Ders: kıtlık satar, ama gerçekse. Stokta 3 varsa 3 yaz.",
+   "bas": 17.051,
+   "son": 21.418
+  },
+  {
+   "k": "n7",
+   "metin": "Sen 'son 1 ürün' uyarısına güvenir misin? Evet mi, hayır mı? Yorumlara yaz.",
+   "bas": 21.518,
+   "son": 25.226
+  }
+ ],
+ "bitis": 25.93,
+ "ses": "ses.wav",
+ "takipTik": 12.35
+}

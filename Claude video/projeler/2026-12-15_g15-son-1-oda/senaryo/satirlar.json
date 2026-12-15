@@ -1,0 +1,37 @@
+[
+ {
+  "k": "n1",
+  "metin": "'Son 1 oda kaldı' uyarılarının yarısı gerçeği yansıtmıyordu.",
+  "yazim": "Son bir oda kaldı uyarılarının yarısı gerçeği yansıtmıyordu."
+ },
+ {
+  "k": "n2",
+  "metin": "İngiltere'nin rekabet kurumu otel sitelerini soruşturdu."
+ },
+ {
+  "k": "n3",
+  "metin": "2019'da Booking dahil altı site, sahte kıtlık göstermeyeceğine söz verdi.",
+  "yazim": "İki bin on dokuzda Buking dahil altı site, sahte kıtlık göstermeyeceğine söz verdi.",
+  "ipucu": "Booking"
+ },
+ {
+  "k": "n4",
+  "metin": "Her gün bir satış sırrı için takip et."
+ },
+ {
+  "k": "n5",
+  "metin": "Sonra tüketici derneği Which kontrol etti: 10 uyarının 5'i hâlâ yanlıştı.",
+  "yazim": "Sonra tüketici derneği Viç kontrol etti: on uyarının beşi hâlâ yanlıştı.",
+  "ipucu": "Which"
+ },
+ {
+  "k": "n6",
+  "metin": "Ders: kıtlık satar, ama gerçekse. Stokta 3 varsa 3 yaz.",
+  "yazim": "Ders: kıtlık satar, ama gerçekse. Stokta üç varsa üç yaz."
+ },
+ {
+  "k": "n7",
+  "metin": "Sen 'son 1 ürün' uyarısına güvenir misin? Evet mi, hayır mı? Yorumlara yaz.",
+  "yazim": "Sen son bir ürün uyarısına güvenir misin? Evet mi, hayır mı? Yorumlara yaz."
+ }
+]
