@@ -1,0 +1,49 @@
+{
+ "vo": [
+  {
+   "k": "n1",
+   "metin": "Airbnb'yi 40 dolarlık bir mısır gevreği kutusu kurtardı.",
+   "bas": 0.12,
+   "son": 2.889
+  },
+  {
+   "k": "n2",
+   "metin": "2008'de kimse kiralamıyordu, kurucular borca batmıştı.",
+   "bas": 3.089,
+   "son": 6.729
+  },
+  {
+   "k": "n3",
+   "metin": "Seçim dönemiydi. Adaylara özel, numaralı gevrek kutuları yaptılar.",
+   "bas": 6.829,
+   "son": 10.373
+  },
+  {
+   "k": "n4",
+   "metin": "Her gün bir satış sırrı için takip et.",
+   "bas": 10.573,
+   "son": 12.585
+  },
+  {
+   "k": "n5",
+   "metin": "Kutu başı 40 dolardan sattılar ve 30 bin dolar kazandılar.",
+   "bas": 12.685,
+   "son": 15.56
+  },
+  {
+   "k": "n6",
+   "metin": "Ders: aynı ürün, hikâye ve sınırlı sayıyla on kat değer kazanır.",
+   "bas": 15.76,
+   "son": 20.539
+  },
+  {
+   "k": "n7",
+   "metin": "Sen 40 dolarlık gevrek alır mıydın? Evet mi, hayır mı? Yaz.",
+   "bas": 20.639,
+   "son": 24.164
+  }
+ ],
+ "bitis": 24.86,
+ "ses": "ses.wav",
+ "takipTik": 12.05
+}
