@@ -228,10 +228,10 @@
   {
    "gun": 17,
    "tarih": "2026-12-17",
-   "reels": "ASOS çok iade edeni engelledi: iadenin gerçek maliyeti",
+   "reels": "Ring: Shark Tank'te reddedildi, Amazon yaklaşık 1 milyar dolara aldı",
    "karusel": null,
    "durum": "plan",
-   "reels_eski": "E-ticarette iade oranları ve gerçek maliyeti",
+   "reels_eski": "ASOS çok iade edeni engelledi: iadenin gerçek maliyeti",
    "karusel_eski": "Müşteriyi mutlu eden 5 kargo detayı"
   },
   {
@@ -260,10 +260,10 @@
   {
    "gun": 21,
    "tarih": "2026-12-21",
-   "reels": "Allbirds: müşteri edinme maliyeti büyümeyi yedi",
+   "reels": "Scrub Daddy: tek bir süngerle Shark Tank'in en çok satan ürünü",
    "karusel": null,
    "durum": "plan",
-   "reels_eski": "Müşteri edinme maliyeti: basit hesap",
+   "reels_eski": "Allbirds: müşteri edinme maliyeti büyümeyi yedi",
    "karusel_eski": "Satıcı için 7 içerik fikri"
   },
   {
@@ -276,10 +276,10 @@
   {
    "gun": 23,
    "tarih": "2026-12-23",
-   "reels": "Amazon: sayfa 0,1 sn yavaşlayınca satış düştü — mağazanı telefonda test et",
+   "reels": "Kylie Cosmetics: 15 bin ruj seti dakikalar içinde tükendi",
    "karusel": null,
    "durum": "plan",
-   "reels_eski": "Mobil alışveriş: mağazanı telefonda test et",
+   "reels_eski": "Amazon: sayfa 0,1 sn yavaşlayınca satış düştü — mağazanı telefonda test et",
    "karusel_eski": "Influencer iş birliği: 6 adım"
   },
   {
@@ -324,10 +324,11 @@
   {
    "gun": 29,
    "tarih": "2026-12-29",
-   "reels": "Yılın en büyük e-ticaret dersi",
+   "reels": "Huda Beauty: kız kardeşinden 6 bin dolar borçla kozmetik markası",
    "karusel": null,
    "durum": "plan",
-   "karusel_eski": "2026'dan satıcıya 10 ders"
+   "karusel_eski": "2026'dan satıcıya 10 ders",
+   "reels_eski": "Yılın en büyük e-ticaret dersi"
   },
   {
    "gun": 30,
@@ -339,5 +340,6 @@
  ],
  "not": "Takvim 1 gün öne kaydı (kullanıcı kararı 2026-12-01): gün 1 = 1 Aralık. 31 Aralık boş (gün 30 = 30 Aralık). Klasör adı varsayılan yayin/<tarih>/, gün 1 istisna: yayin/2026-12-02/.",
  "karar_2026_12_12": "Analiz sonrası (kullanıcı 'Yap'): karuseller durduruldu (erişim ~13 vs Reels ~1.040), tüm Reels marka hikâyesi/rakam kancası, 20–25 sn, takip çağrısı ortada, A/B tipi kolay soru.",
- "karar_2026_12_14": "Kullanıcı: 'onay yazmamı beklemeden her akşam 6'da paylaş' — kalıcı onay. Üretilen (uretildi) içerik 18.00'de onay beklemeden paylaşılır."
+ "karar_2026_12_14": "Kullanıcı: 'onay yazmamı beklemeden her akşam 6'da paylaş' — kalıcı onay. Üretilen (uretildi) içerik 18.00'de onay beklemeden paylaşılır.",
+ "karar_2026_12_16": "Kullanıcı: marka hikâyelerine ağırlık ver. Uyarı/ipucu konuları (17 ASOS, 21 Allbirds, 23 Amazon 0,1 sn, 29 genel ders) küçük paradan/sıfırdan büyük sonuca giden marka hikâyeleriyle değiştirildi. Gerekçe: Daniel Wellington 1.398 erişim/%45 atlama/17 kaydetme; Son 1 oda 353/%53/1."
 }

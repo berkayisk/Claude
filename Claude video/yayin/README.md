@@ -14,6 +14,11 @@ Veri: 5 yorum Reels'inde "+%270" 2,2. sn'de geldi → %72 geçme, 47 erişim; ü
 - Biyografi bağlantısı (@sifirdansatisa) BİLİNÇLİ: hesabın amacı oraya trafik çekmek (kullanıcı 2026-12-14). Değiştirmeyi önerme.
 - En iyi 3 Reels kullanıcı tarafından sabitlendi (2026-12-14).
 
+## ⚠ MARKA HİKÂYESİ AĞIRLIĞI (kullanıcı, 2026-12-16)
+"Marka hikâyelerine ağırlık ver." Konu seçiminde önce küçük para/sıfırdan büyük sonuca giden marka hikâyesi (X dolarla başladı → Y oldu).
+Kanca: en büyük başarı rakamı 0. karede. Uyarı/yasak/ipucu tipi konular yapılmaz; bir ders gerekiyorsa da bir markanın hikâyesi üzerinden anlatılır.
+Rakamlar mutlaka kaynaklı (tercihen markanın kendi açıklaması veya büyük yayın); doğrulanamayan rakam kullanılmaz.
+
 ## ⚠ GÜNCEL KURALLAR (analiz, kullanıcı onayı 2026-12-12) — aşağıdaki eski kuralların ÖNÜNE geçer
 Veri (30 gün): Reels ort. erişim ~1.040 (%95 takip etmeyen), karusel ort. ~13; 20 takipçi (dönüşüm %0,13).
 İlk 3 sn geçme oranı ≤%40 olan Reels ~1.150–1.500 erişim; ≥%48 olanlar 180–600. En iyiler: marka hikâyesi + para/rakam kancası
