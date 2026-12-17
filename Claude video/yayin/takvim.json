@@ -230,9 +230,11 @@
    "tarih": "2026-12-17",
    "reels": "Ring: Shark Tank'te reddedildi, Amazon yaklaşık 1 milyar dolara aldı",
    "karusel": null,
-   "durum": "plan",
+   "durum": "uretildi",
    "reels_eski": "ASOS çok iade edeni engelledi: iadenin gerçek maliyeti",
-   "karusel_eski": "Müşteriyi mutlu eden 5 kargo detayı"
+   "karusel_eski": "Müşteriyi mutlu eden 5 kargo detayı",
+   "proje": "projeler/2026-12-17_g17-ring",
+   "klasor": "yayin/2026-12-17"
   },
   {
    "gun": 18,

@@ -1,0 +1,49 @@
+{
+ "vo": [
+  {
+   "k": "n1",
+   "metin": "Shark Tank'te reddedilen kapı zilini Amazon 1 milyar dolara aldı.",
+   "bas": 0.12,
+   "son": 3.705
+  },
+  {
+   "k": "n2",
+   "metin": "2013'te Jamie Siminoff, Doorbot'un yüzde 10'unu 700 bin dolara teklif etti.",
+   "bas": 3.905,
+   "son": 8.131
+  },
+  {
+   "k": "n3",
+   "metin": "Jüri ikna olmadı. Programdan anlaşma olmadan çıktı.",
+   "bas": 8.231,
+   "son": 11.385
+  },
+  {
+   "k": "n4",
+   "metin": "Her gün bir satış sırrı için takip et.",
+   "bas": 11.585,
+   "son": 13.601
+  },
+  {
+   "k": "n5",
+   "metin": "Ama yayın reklam oldu. 2018'de Amazon, adı Ring olan şirketi aldı.",
+   "bas": 13.701,
+   "son": 18.111
+  },
+  {
+   "k": "n6",
+   "metin": "Ders: jürinin hayırı, müşterinin hayırı değildir.",
+   "bas": 18.311,
+   "son": 21.315
+  },
+  {
+   "k": "n7",
+   "metin": "Reddedilen fikrinden vazgeçtin mi? Evet mi, hayır mı? Yaz.",
+   "bas": 21.415,
+   "son": 25.005
+  }
+ ],
+ "bitis": 25.7,
+ "ses": "ses.wav",
+ "takipTik": 13.07
+}
