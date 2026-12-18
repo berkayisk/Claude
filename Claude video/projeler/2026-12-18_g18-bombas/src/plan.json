@@ -1,0 +1,49 @@
+{
+ "vo": [
+  {
+   "k": "n1",
+   "metin": "Çorap markası 100 milyondan fazla ürün bağışladı, yine de büyüdü.",
+   "bas": 0.12,
+   "son": 3.524
+  },
+  {
+   "k": "n2",
+   "metin": "Kurucular, evsiz barınaklarında en çok istenenin çorap olduğunu öğrendi.",
+   "bas": 3.724,
+   "son": 7.343
+  },
+  {
+   "k": "n3",
+   "metin": "2013'te Bombas'ı kurdular: bir alana, bir bağış.",
+   "bas": 7.443,
+   "son": 10.413
+  },
+  {
+   "k": "n4",
+   "metin": "Her gün bir satış sırrı için takip et.",
+   "bas": 10.613,
+   "son": 12.629
+  },
+  {
+   "k": "n5",
+   "metin": "Yatırım geldi. 2018'de satışları 100 milyon doları geçti.",
+   "bas": 12.729,
+   "son": 17.048
+  },
+  {
+   "k": "n6",
+   "metin": "Ders: müşteriye satın almak için ikinci bir sebep ver.",
+   "bas": 17.248,
+   "son": 20.228
+  },
+  {
+   "k": "n7",
+   "metin": "Bağış yapan markadan alır mısın? Evet mi, hayır mı? Yaz.",
+   "bas": 20.328,
+   "son": 23.585
+  }
+ ],
+ "bitis": 24.29,
+ "ses": "ses.wav",
+ "takipTik": 12.09
+}

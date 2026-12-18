@@ -234,14 +234,17 @@
    "reels_eski": "ASOS çok iade edeni engelledi: iadenin gerçek maliyeti",
    "karusel_eski": "Müşteriyi mutlu eden 5 kargo detayı",
    "proje": "projeler/2026-12-17_g17-ring",
-   "klasor": "yayin/2026-12-17"
+   "klasor": "yayin/2026-12-17",
+   "not": "17 Aralık 18.00 paylaşımı yapılamadı (oturum yeniden başladı); kullanıcıya soruldu."
   },
   {
    "gun": 18,
    "tarih": "2026-12-18",
    "reels": "Bombas: bir alana bir bağış modeli",
    "karusel": null,
-   "durum": "plan"
+   "durum": "uretildi",
+   "proje": "projeler/2026-12-18_g18-bombas",
+   "klasor": "yayin/2026-12-18"
   },
   {
    "gun": 19,
