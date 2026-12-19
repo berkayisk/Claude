@@ -242,18 +242,21 @@
    "tarih": "2026-12-18",
    "reels": "Bombas: bir alana bir bağış modeli",
    "karusel": null,
-   "durum": "uretildi",
+   "durum": "paylasilmadi",
    "proje": "projeler/2026-12-18_g18-bombas",
-   "klasor": "yayin/2026-12-18"
+   "klasor": "yayin/2026-12-18",
+   "not": "18 Aralık 18.00 paylaşımı yapılamadı (oturum yeniden başladı). İçerik 19 Aralık'a taşındı."
   },
   {
    "gun": 19,
    "tarih": "2026-12-19",
-   "reels": "Amazon'un 'birlikte alınanlar' kutusu: paket satışla sepeti büyütmek",
+   "reels": "Bombas (18. günün içeriği, paylaşılamadığı için taşındı)",
    "karusel": null,
-   "durum": "plan",
-   "reels_eski": "Paket satış: sepet tutarını büyütmek",
-   "karusel_eski": "Fiyat belirlerken 4 hata"
+   "durum": "uretildi",
+   "reels_eski": "Amazon'un 'birlikte alınanlar' kutusu: paket satışla sepeti büyütmek",
+   "karusel_eski": "Fiyat belirlerken 4 hata",
+   "proje": "projeler/2026-12-18_g18-bombas",
+   "klasor": "yayin/2026-12-19"
   },
   {
    "gun": 20,
