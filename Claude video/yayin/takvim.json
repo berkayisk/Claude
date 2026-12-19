@@ -252,11 +252,14 @@
    "tarih": "2026-12-19",
    "reels": "Bombas (18. günün içeriği, paylaşılamadığı için taşındı)",
    "karusel": null,
-   "durum": "uretildi",
+   "durum": "paylasildi",
    "reels_eski": "Amazon'un 'birlikte alınanlar' kutusu: paket satışla sepeti büyütmek",
    "karusel_eski": "Fiyat belirlerken 4 hata",
    "proje": "projeler/2026-12-18_g18-bombas",
-   "klasor": "yayin/2026-12-19"
+   "klasor": "yayin/2026-12-19",
+   "reels_media_id": "17933060343183377",
+   "yorum_id": "18120352193024937",
+   "paylasim": "2026-12-19 18:04"
   },
   {
    "gun": 20,
