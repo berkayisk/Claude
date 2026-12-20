@@ -14,6 +14,9 @@ Veri: 5 yorum Reels'inde "+%270" 2,2. sn'de geldi → %72 geçme, 47 erişim; ü
 - Biyografi bağlantısı (@sifirdansatisa) BİLİNÇLİ: hesabın amacı oraya trafik çekmek (kullanıcı 2026-12-14). Değiştirmeyi önerme.
 - En iyi 3 Reels kullanıcı tarafından sabitlendi (2026-12-14).
 
+## YENİ CONTAINER
+Proje kopyalandıktan sonra `./araclar/reels_hazirla.sh projeler/<proje>` (fontlar, müzik mk-721, whoosh, torch/transformers/faster-whisper). download.pytorch.org kapalı; torch PyPI'den gelir.
+
 ## ⚠ MARKA HİKÂYESİ AĞIRLIĞI (kullanıcı, 2026-12-16)
 "Marka hikâyelerine ağırlık ver." Konu seçiminde önce küçük para/sıfırdan büyük sonuca giden marka hikâyesi (X dolarla başladı → Y oldu).
 Kanca: en büyük başarı rakamı 0. karede. Uyarı/yasak/ipucu tipi konular yapılmaz; bir ders gerekiyorsa da bir markanın hikâyesi üzerinden anlatılır.
