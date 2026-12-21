@@ -266,10 +266,13 @@
    "tarih": "2026-12-20",
    "reels": "Ring (17. günün içeriği, paylaşılamadığı için taşındı)",
    "karusel": null,
-   "durum": "uretildi",
+   "durum": "paylasildi",
    "reels_eski": "Yeti: pahalı satıp kazanmak",
    "proje": "projeler/2026-12-17_g17-ring",
-   "klasor": "yayin/2026-12-20"
+   "klasor": "yayin/2026-12-20",
+   "reels_media_id": "17930479794446703",
+   "paylasim": "2026-12-20 18:07",
+   "not2": "Yorum eklenmedi (istek yarıda kesildi)."
   },
   {
    "gun": 21,
