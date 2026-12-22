@@ -95,8 +95,22 @@
    "src": "IMG_TRAFO_dikey.mp4",
    "ses": "IMG_TRAFO_ses.wav",
    "bas": 39.63333333333333,
-   "kare": 76,
+   "kare": 58,
    "zoom": 1.0
+  },
+  {
+   "src": "IMG_TRAFO_dikey.mp4",
+   "ses": "IMG_TRAFO_ses.wav",
+   "bas": 42.2,
+   "kare": 72,
+   "zoom": false,
+   "sesSeviye": 1.0,
+   "zoomAnim": {
+    "bas": 1.0,
+    "son": 1.7,
+    "ox": 0.58,
+    "oy": 0.35
+   }
   }
  ],
  "broll": [],
@@ -307,13 +321,8 @@
    "e": 20.433
   },
   {
-   "w": "böyle",
+   "w": "görevi",
    "s": 20.853,
-   "e": 21.093
-  },
-  {
-   "w": "bir",
-   "s": 21.093,
    "e": 21.253
   },
   {
@@ -405,6 +414,16 @@
    "w": "şantiyesindeydik.",
    "s": 29.55,
    "e": 30.73
+  },
+  {
+   "w": "Pikachu'muz",
+   "s": 31.227,
+   "e": 31.887
+  },
+  {
+   "w": "öldü.",
+   "s": 31.887,
+   "e": 32.317
   }
  ],
  "olaylar": [
@@ -475,12 +494,14 @@
   },
   {
    "tip": "kapanis",
-   "s": 30.78,
-   "son": 31.866666666666667,
+   "s": 33.166666666666664,
+   "son": 35.46666666666666,
    "alt": "FORKLİFT · NAKLİYE · KURTARMA"
   }
  ],
  "vurgu": [
+  "pikachu'muz",
+  "öldü",
   "forkliftçi",
   "isg",
   "vinççi",
@@ -496,7 +517,11 @@
   "dördüncü",
   "tobb"
  ],
- "toplamKare": 941,
+ "toplamKare": 1049,
+ "karart": {
+  "s": 32.36666666666667,
+  "son": 33.166666666666664
+ },
  "kartY": 1000,
  "altyaziY": 1510,
  "sfx": true

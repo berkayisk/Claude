@@ -12,6 +12,7 @@ DUZELT = {"ölüyor.": "geliyor.", "kaptan,": "kaptan", "minççi,": "vinççi,"
           "hizmit": "hizmet", "çağılmalısınız.": "çağırmalısınız.", "sağlamalısınız": "sağlamalısınız.", "mukavvetini": "mukavemetini", "Zorluk": "Zorlu", "hız": "kış", "baya": "bayağı", "sekman": "segman", "olabiliyoruz.": "olabiliyor.", "havallarda": "havalarda", "aminom": "***", "arzalandığı": "arızalandığı", "tamurumuzun": "tamburumuzun", "Onurumuz": "Onur'umuz", "ediyoruz.": "ediyor.", "sürat": "Sürat", "kargoya": "Kargo'ya", "Berkaycığımla": "Berkay'cığımla", "lobet": "lowbed", "çepçe": "kepçe", "eskavetör": "ekskavatör", "Kurtarıcı": "Kurtarıcı"}
 # Whisper'ın yanlış hizaladığı kelimeler (ikinci geçişten): (çekim, yanlış kelime başı) -> doğru (w, s, e)
 YAMA = {
+    "IMG_TRAFO": {29.62: ("görevi", 29.62, 30.02), 29.86: None},
     "IMG_7507": {0.82: ("Kurtarıcı", 0.02, 0.8), 1.5: ("ücretleri", 0.8, 2.0), 16.11: None, 16.33: None, 15.43: ("Kurtarıcı", 15.66, 16.10), 9.24: ("ki.", 9.22, 9.38), "ek": [("ücretleri", 16.10, 16.52)]},
     "IMG_7512": {0.0: ("Tırınız,", 1.08, 1.45)},
     "IMG_7524": {6.08: ("içi", 6.08, 6.24), 6.40: ("şehirler", 6.40, 6.84), 9.73: ("Tabi,", 9.73, 9.91), 39.53: ("içine.", 39.53, 39.83)},
@@ -102,7 +103,10 @@ def kurgu(cekimler, haric):
         n, a, b = c[:3]; opt = c[3] if len(c) > 3 else {}
         if opt.get("dogal"):   # sözsüz çekim: kesmeden, kendi doğal sesiyle (B-roll sahnesi)
             fa, fb = int(round(a * FPS)), int(round(b * FPS))
-            parcalar.append({"src": f"{n}_dikey.mp4", "ses": f"{n}_dogal.wav", "bas": fa / FPS, "kare": fb - fa, "zoom": False, "sesSeviye": opt.get("seviye", 0.6)})
+            parcalar.append({"src": f"{n}_dikey.mp4", "ses": opt.get("ses", f"{n}_dogal.wav"), "bas": fa / FPS, "kare": fb - fa, "zoom": False, "sesSeviye": opt.get("seviye", 0.6)})
+            if opt.get("zoomAnim"): parcalar[-1]["zoomAnim"] = opt["zoomAnim"]
+            for (kw, ks_, ke_) in opt.get("kelimeler", []):   # kesilmeyen sahnenin altyazısı
+                altyazi.append({"w": kw, "s": round(ks_ - fa / FPS + tl, 3), "e": round(ke_ - fa / FPS + tl, 3), "n": n, "ks": ks_})
             harita.append((n, fa / FPS, fb / FPS, tl)); tl += (fb - fa) / FPS; zs += 1
             continue
         ks = [w for w in kelimeler(n) if a <= (w["s"] + w["e"]) / 2 < b and not any(x <= (w["s"] + w["e"]) / 2 < y for x, y in haric.get(n, []))]
@@ -140,6 +144,8 @@ def yap(vid):
         raise SystemExit(f"bulunamadı: {parca}")
     if V.get("son_kuyruk"):   # son kelime kesik duyulmasın: son parçayı kaynakta uzat
         ek = int(round(V["son_kuyruk"] * FPS)); parcalar[-1]["kare"] += ek; tl += ek / FPS
+    tl_video = tl
+    if V.get("ek_siyah"): tl += V["ek_siyah"]   # kararmadan sonra siyah ekranda kapanış
     olaylar, broll = V["olaylar"](kz, ke, tl), V["broll"](kz, ke, tl)
     for b_ in broll:
         if b_["son"] - b_["s"] < 1.2: print(f"  UYARI kısa/ters B-roll atıldı: {b_}")
@@ -160,7 +166,7 @@ def yap(vid):
     broll = [b_ for b_ in broll if b_["son"] - b_["s"] >= 1.2]
     for a in altyazi: a.pop("n"); a.pop("ks")
     veri = {"parcalar": parcalar, "broll": broll, "altyazi": altyazi, "olaylar": olaylar, "vurgu": V["vurgu"],
-            "toplamKare": sum(p["kare"] for p in parcalar), "kartY": 1000, "altyaziY": 1510, "sfx": V.get("sfx", True)}
+            "toplamKare": int(round(tl * FPS)), "karart": V["karart"](tl_video) if V.get("karart") else None, "kartY": 1000, "altyaziY": 1510, "sfx": V.get("sfx", True)}
     json.dump(veri, open(f"src/{vid}.json", "w"), ensure_ascii=False, indent=1)
     print(f"{vid}: {tl:.1f} sn, {len(parcalar)} parça")
     print("  " + " ".join(w["w"] for w in altyazi))
@@ -169,10 +175,15 @@ def yap(vid):
 VIDEOLAR = {
     # Şantiyede 4 trafo indirme (TOBB ek hizmet binası) — tek çekim, anlatıcı kamera arkasında (videodaki tek ses)
     "trafo": {
-        "cekimler": [("IMG_TRAFO", 0.0, 41.9)],
+        "cekimler": [("IMG_TRAFO", 0.0, 41.9),
+                     # son sahne kesilmez: "Pikachu'muz öldü", Pikachu'ya yakınlaştırma + kararma
+                     ("IMG_TRAFO", 42.2, 44.6, {"dogal": True, "ses": "IMG_TRAFO_ses.wav", "seviye": 1.0,
+                                                "zoomAnim": {"bas": 1.0, "son": 1.7, "ox": 0.58, "oy": 0.35},
+                                                "kelimeler": [("Pikachu'muz", 42.66, 43.32), ("öldü.", 43.32, 43.75)]})],
+        "ek_siyah": 1.8,
+        "karart": lambda tv: {"s": tv - 0.8, "son": tv},
         "haric": {"IMG_TRAFO": [(27.05, 28.6)]},   # "diye geldiğini" anlaşılmıyor: atıldı
-        "son_kuyruk": 0.6,
-        "vurgu": ["forkliftçi", "isg", "vinççi", "sağlıkçı", "mühendis", "4", "trafo", "sağ", "salim", "dar", "kolonların", "başarıyla", "dördüncü", "tobb"],
+        "vurgu": ["pikachu'muz", "öldü", "forkliftçi", "isg", "vinççi", "sağlıkçı", "mühendis", "4", "trafo", "sağ", "salim", "dar", "kolonların", "başarıyla", "dördüncü", "tobb"],
         "olaylar": lambda kz, ke, tl: [
             {"tip": "kanca", "anlik": True, "s": 0.0, "son": kz("trafomuzun") - 0.05, "satir1": "4 TRAFO İNDİRİYORUZ", "boyut": 84, "satir2": "şantiyede bir gün"},
             {"tip": "liste", "baslik": "BUGÜNKÜ EKİP", "s": kz("forkliftçi") - 0.3, "son": kz("trafomuzun") - 0.05, "boyut": 46, "ogeler": [
@@ -180,7 +191,7 @@ VIDEOLAR = {
             {"tip": "stat", "s": kz("sağ", kz("trafomuzun")), "son": kz("atilla") - 0.05, "ust": "TRAFO", "deger": "1 / 4 ✓"},
             {"tip": "stat", "s": kz("dördüncü"), "son": kz("bugün") - 0.05, "ust": "TRAFO", "deger": "4 / 4 ✓"},
             {"tip": "liste", "baslik": "BUGÜNKÜ ŞANTİYE", "s": kz("ek", kz("birliği")) - 0.3, "son": ke("şantiyesindeydik") + 0.05, "boyut": 48, "ogeler": [["TOBB Ek Hizmet Binası", kz("ek", kz("birliği"))]]},
-            {"tip": "kapanis", "s": ke("şantiyesindeydik") + 0.05, "son": tl + 0.5, "alt": "FORKLİFT · NAKLİYE · KURTARMA"},
+            {"tip": "kapanis", "s": tl - 1.8, "son": tl + 0.5, "alt": "FORKLİFT · NAKLİYE · KURTARMA"},
         ],
         "broll": lambda kz, ke, tl: [],
     },

@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, interpolate, spring, useCurrentFrame, useVideoConfig, Easing } from "remotion";
 import "@fontsource/saira/latin-ext-700.css";
 import "@fontsource/saira/latin-ext-800.css";
 import "@fontsource/saira/latin-ext-800-italic.css";
@@ -19,7 +19,7 @@ const SERIT = `repeating-linear-gradient(-45deg, ${SARI} 0 22px, ${SIYAH} 22px 4
 
 type Olay = { tip: string; s: number; son: number; [k: string]: any };
 export type GunesVeri = {
-  parcalar: { src: string; ses: string; bas: number; kare: number; zoom: boolean | number; sesSeviye?: number }[];
+  parcalar: { src: string; ses: string; bas: number; kare: number; zoom: boolean | number; sesSeviye?: number; zoomAnim?: { bas: number; son: number; ox: number; oy: number } }[];
   broll: { dosya: string; bas: number; s: number; son: number; zoom?: number }[];
   altyazi: { w: string; s: number; e: number }[];
   olaylar: Olay[];
@@ -28,6 +28,7 @@ export type GunesVeri = {
   kartY?: number;
   altyaziY?: number;
   sfx?: boolean;   // false: grafik ses efektleri çalmaz
+  karart?: { s: number; son: number };   // ekran kararması (s→son arası 0→1, sonra siyah kalır)
 };
 type Kaynak = { dosya: (ad: string) => string; logo: string; sfx: (ad: string) => string; muzik?: string };
 
@@ -49,6 +50,14 @@ const panel: React.CSSProperties = {
   border: "2px solid rgba(253,211,1,0.35)",
 };
 
+// Parça boyunca bir noktaya doğru yumuşak yakınlaştırma (ör. son sahnede Pikachu)
+const ZoomVideo: React.FC<{ p: GunesVeri["parcalar"][number]; k: Kaynak }> = ({ p, k }) => {
+  const f = useCurrentFrame();
+  const z = p.zoomAnim!;
+  const s = interpolate(f, [0, p.kare], [z.bas, z.son], { extrapolateRight: "clamp", easing: Easing.inOut(Easing.cubic) });
+  return <OffthreadVideo src={k.dosya(p.src)} startFrom={Math.round(p.bas * 30)} muted style={{ width: 1080, height: 1920, transform: `scale(${s})`, transformOrigin: `${z.ox * 100}% ${z.oy * 100}%` }} />;
+};
+
 // ---------------- Görüntü: konuşma parçaları + kendi çekimlerimizden B-roll ----------------
 const Goruntu: React.FC<{ v: GunesVeri; k: Kaynak }> = ({ v, k }) => {
   let t = 0;
@@ -60,7 +69,7 @@ const Goruntu: React.FC<{ v: GunesVeri; k: Kaynak }> = ({ v, k }) => {
         return (
           <Sequence key={i} from={from} durationInFrames={p.kare}>
             <AbsoluteFill style={{ overflow: "hidden" }}>
-              <OffthreadVideo src={k.dosya(p.src)} startFrom={Math.round(p.bas * 30)} muted style={{ width: 1080, height: 1920, transform: `scale(${typeof p.zoom === "number" ? p.zoom : p.zoom ? 1.07 : 1})`, transformOrigin: "540px 600px" }} />
+              {p.zoomAnim ? <ZoomVideo p={p} k={k} /> : <OffthreadVideo src={k.dosya(p.src)} startFrom={Math.round(p.bas * 30)} muted style={{ width: 1080, height: 1920, transform: `scale(${typeof p.zoom === "number" ? p.zoom : p.zoom ? 1.07 : 1})`, transformOrigin: "540px 600px" }} />}
             </AbsoluteFill>
             <Audio src={k.dosya(p.ses)} startFrom={Math.round(p.bas * 30)} volume={p.sesSeviye ?? 1} />
           </Sequence>
@@ -284,6 +293,11 @@ const Sesler: React.FC<{ o: Olay; k: Kaynak }> = ({ o, k }) => {
   );
 };
 
+const Karart: React.FC<{ s: number; son: number }> = ({ s, son }) => {
+  const f = useCurrentFrame();
+  return <AbsoluteFill style={{ background: "black", opacity: interpolate(f, [s * 30, son * 30], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) }} />;
+};
+
 export const GunesReels: React.FC<{ v: GunesVeri; k: Kaynak }> = ({ v, k }) => {
   KART_Y = v.kartY ?? 1040;
   ALTYAZI_Y = v.altyaziY ?? 1440;
@@ -300,6 +314,7 @@ export const GunesReels: React.FC<{ v: GunesVeri; k: Kaynak }> = ({ v, k }) => {
         );
       })}
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0.30) 0%, rgba(0,0,0,0) 16%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.45) 100%)" }} />
+      {v.karart ? <Karart s={v.karart.s} son={v.karart.son} /> : null}
       <Sequence durationInFrames={Math.round(kapanisS * 30)}>
         <KoseLogo logo={k.logo} />
       </Sequence>
