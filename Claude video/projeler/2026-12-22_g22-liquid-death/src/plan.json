@@ -1,0 +1,49 @@
+{
+ "vo": [
+  {
+   "k": "n1",
+   "metin": "Kutuda sadece su var. Ama şirket 1,4 milyar dolar değerinde.",
+   "bas": 0.12,
+   "son": 3.959
+  },
+  {
+   "k": "n2",
+   "metin": "Kurucu fark etti: konserde su içen havalı görünmüyordu.",
+   "bas": 4.159,
+   "son": 7.013
+  },
+  {
+   "k": "n3",
+   "metin": "Suyu bira kutusuna koydu, adını Sıvı Ölüm yaptı.",
+   "bas": 7.113,
+   "son": 9.429
+  },
+  {
+   "k": "n4",
+   "metin": "Her gün bir satış sırrı için takip et.",
+   "bas": 9.629,
+   "son": 11.663
+  },
+  {
+   "k": "n5",
+   "metin": "Ürün yokken çektiği reklam 3 milyon izlendi. Değeri 1,4 milyar dolara çıktı.",
+   "bas": 11.763,
+   "son": 16.212
+  },
+  {
+   "k": "n6",
+   "metin": "Ders: ürün aynı, farkı kutu ve hikâye yaratır.",
+   "bas": 16.412,
+   "son": 19.629
+  },
+  {
+   "k": "n7",
+   "metin": "Sen hangisini alırsın: A, sade su. B, Sıvı Ölüm. Yaz.",
+   "bas": 19.729,
+   "son": 23.878
+  }
+ ],
+ "bitis": 24.58,
+ "ses": "ses.wav",
+ "takipTik": 11.11
+}
