@@ -1,0 +1,503 @@
+{
+ "parcalar": [
+  {
+   "src": "IMG_TRAFO_dikey.mp4",
+   "ses": "IMG_TRAFO_ses.wav",
+   "bas": 0.0,
+   "kare": 41,
+   "zoom": 1.0
+  },
+  {
+   "src": "IMG_TRAFO_dikey.mp4",
+   "ses": "IMG_TRAFO_ses.wav",
+   "bas": 1.8666666666666667,
+   "kare": 58,
+   "zoom": 1.0
+  },
+  {
+   "src": "IMG_TRAFO_dikey.mp4",
+   "ses": "IMG_TRAFO_ses.wav",
+   "bas": 4.766666666666667,
+   "kare": 74,
+   "zoom": 1.0
+  },
+  {
+   "src": "IMG_TRAFO_dikey.mp4",
+   "ses": "IMG_TRAFO_ses.wav",
+   "bas": 7.866666666666666,
+   "kare": 37,
+   "zoom": 1.0
+  },
+  {
+   "src": "IMG_TRAFO_dikey.mp4",
+   "ses": "IMG_TRAFO_ses.wav",
+   "bas": 10.666666666666666,
+   "kare": 40,
+   "zoom": 1.0
+  },
+  {
+   "src": "IMG_TRAFO_dikey.mp4",
+   "ses": "IMG_TRAFO_ses.wav",
+   "bas": 13.233333333333333,
+   "kare": 58,
+   "zoom": 1.0
+  },
+  {
+   "src": "IMG_TRAFO_dikey.mp4",
+   "ses": "IMG_TRAFO_ses.wav",
+   "bas": 15.6,
+   "kare": 52,
+   "zoom": 1.0
+  },
+  {
+   "src": "IMG_TRAFO_dikey.mp4",
+   "ses": "IMG_TRAFO_ses.wav",
+   "bas": 17.8,
+   "kare": 35,
+   "zoom": 1.0
+  },
+  {
+   "src": "IMG_TRAFO_dikey.mp4",
+   "ses": "IMG_TRAFO_ses.wav",
+   "bas": 19.166666666666668,
+   "kare": 78,
+   "zoom": 1.0
+  },
+  {
+   "src": "IMG_TRAFO_dikey.mp4",
+   "ses": "IMG_TRAFO_ses.wav",
+   "bas": 22.7,
+   "kare": 131,
+   "zoom": 1.0
+  },
+  {
+   "src": "IMG_TRAFO_dikey.mp4",
+   "ses": "IMG_TRAFO_ses.wav",
+   "bas": 28.9,
+   "kare": 66,
+   "zoom": 1.0
+  },
+  {
+   "src": "IMG_TRAFO_dikey.mp4",
+   "ses": "IMG_TRAFO_ses.wav",
+   "bas": 32.03333333333333,
+   "kare": 157,
+   "zoom": 1.0
+  },
+  {
+   "src": "IMG_TRAFO_dikey.mp4",
+   "ses": "IMG_TRAFO_ses.wav",
+   "bas": 37.666666666666664,
+   "kare": 38,
+   "zoom": 1.0
+  },
+  {
+   "src": "IMG_TRAFO_dikey.mp4",
+   "ses": "IMG_TRAFO_ses.wav",
+   "bas": 39.63333333333333,
+   "kare": 76,
+   "zoom": 1.0
+  }
+ ],
+ "broll": [],
+ "altyazi": [
+  {
+   "w": "2",
+   "s": 0.0,
+   "e": 0.2
+  },
+  {
+   "w": "tane",
+   "s": 0.2,
+   "e": 0.5
+  },
+  {
+   "w": "Forkliftçi,",
+   "s": 0.5,
+   "e": 1.16
+  },
+  {
+   "w": "4",
+   "s": 1.367,
+   "e": 2.12
+  },
+  {
+   "w": "tane",
+   "s": 2.12,
+   "e": 2.4
+  },
+  {
+   "w": "İSG,",
+   "s": 2.4,
+   "e": 3.0
+  },
+  {
+   "w": "2",
+   "s": 3.3,
+   "e": 3.513
+  },
+  {
+   "w": "tane",
+   "s": 3.513,
+   "e": 3.853
+  },
+  {
+   "w": "vinççi,",
+   "s": 3.853,
+   "e": 4.733
+  },
+  {
+   "w": "Musa'cım,",
+   "s": 4.933,
+   "e": 5.233
+  },
+  {
+   "w": "1",
+   "s": 5.373,
+   "e": 5.767
+  },
+  {
+   "w": "tane",
+   "s": 5.94,
+   "e": 6.14
+  },
+  {
+   "w": "sağlıkçı,",
+   "s": 6.14,
+   "e": 6.88
+  },
+  {
+   "w": "6",
+   "s": 7.0,
+   "e": 7.253
+  },
+  {
+   "w": "tane",
+   "s": 7.253,
+   "e": 7.553
+  },
+  {
+   "w": "mühendis,",
+   "s": 7.553,
+   "e": 8.133
+  },
+  {
+   "w": "4",
+   "s": 8.333,
+   "e": 8.57
+  },
+  {
+   "w": "adet",
+   "s": 8.57,
+   "e": 8.91
+  },
+  {
+   "w": "trafo",
+   "s": 8.91,
+   "e": 9.23
+  },
+  {
+   "w": "indirmeye",
+   "s": 9.23,
+   "e": 9.65
+  },
+  {
+   "w": "geldik.",
+   "s": 9.65,
+   "e": 10.09
+  },
+  {
+   "w": "Trafomuzun",
+   "s": 10.267,
+   "e": 10.917
+  },
+  {
+   "w": "bir",
+   "s": 10.917,
+   "e": 11.297
+  },
+  {
+   "w": "tanesini",
+   "s": 11.297,
+   "e": 11.877
+  },
+  {
+   "w": "sağ",
+   "s": 12.0,
+   "e": 12.35
+  },
+  {
+   "w": "salim",
+   "s": 12.35,
+   "e": 12.59
+  },
+  {
+   "w": "indirdik.",
+   "s": 12.59,
+   "e": 13.03
+  },
+  {
+   "w": "Atilla",
+   "s": 13.23,
+   "e": 13.71
+  },
+  {
+   "w": "kaptan,",
+   "s": 13.71,
+   "e": 14.37
+  },
+  {
+   "w": "ölüyor.",
+   "s": 14.51,
+   "e": 15.55
+  },
+  {
+   "w": "Atilla",
+   "s": 15.767,
+   "e": 16.197
+  },
+  {
+   "w": "abimle",
+   "s": 16.197,
+   "e": 16.497
+  },
+  {
+   "w": "yapıyoruz",
+   "s": 16.497,
+   "e": 16.897
+  },
+  {
+   "w": "bu",
+   "s": 16.897,
+   "e": 17.077
+  },
+  {
+   "w": "sporu.",
+   "s": 17.077,
+   "e": 17.397
+  },
+  {
+   "w": "Dar",
+   "s": 17.757,
+   "e": 17.977
+  },
+  {
+   "w": "yollardan,",
+   "s": 17.977,
+   "e": 18.537
+  },
+  {
+   "w": "kolonların",
+   "s": 18.697,
+   "e": 19.157
+  },
+  {
+   "w": "arasından",
+   "s": 19.157,
+   "e": 19.657
+  },
+  {
+   "w": "geçtik.",
+   "s": 19.657,
+   "e": 20.097
+  },
+  {
+   "w": "Evet,",
+   "s": 20.133,
+   "e": 20.433
+  },
+  {
+   "w": "böyle",
+   "s": 20.853,
+   "e": 21.093
+  },
+  {
+   "w": "bir",
+   "s": 21.093,
+   "e": 21.253
+  },
+  {
+   "w": "başarıyla",
+   "s": 21.253,
+   "e": 21.553
+  },
+  {
+   "w": "tamamladık.",
+   "s": 21.673,
+   "e": 22.273
+  },
+  {
+   "w": "Dördüncü",
+   "s": 22.333,
+   "e": 22.78
+  },
+  {
+   "w": "trafomuzu",
+   "s": 22.78,
+   "e": 23.28
+  },
+  {
+   "w": "indirdik.",
+   "s": 23.28,
+   "e": 23.82
+  },
+  {
+   "w": "Bugün",
+   "s": 23.92,
+   "e": 24.28
+  },
+  {
+   "w": "neredeydik?",
+   "s": 24.28,
+   "e": 24.98
+  },
+  {
+   "w": "Türkiye",
+   "s": 25.16,
+   "e": 25.6
+  },
+  {
+   "w": "Odalar",
+   "s": 25.6,
+   "e": 26.22
+  },
+  {
+   "w": "ve",
+   "s": 26.22,
+   "e": 26.4
+  },
+  {
+   "w": "Borsalar",
+   "s": 26.4,
+   "e": 26.96
+  },
+  {
+   "w": "Birliği",
+   "s": 26.96,
+   "e": 27.38
+  },
+  {
+   "w": "ek",
+   "s": 27.567,
+   "e": 27.76
+  },
+  {
+   "w": "hizmet",
+   "s": 27.76,
+   "e": 28.1
+  },
+  {
+   "w": "binasının",
+   "s": 28.1,
+   "e": 28.5
+  },
+  {
+   "w": "yeni",
+   "s": 28.833,
+   "e": 29.09
+  },
+  {
+   "w": "yapılan",
+   "s": 29.09,
+   "e": 29.55
+  },
+  {
+   "w": "şantiyesindeydik.",
+   "s": 29.55,
+   "e": 30.73
+  }
+ ],
+ "olaylar": [
+  {
+   "tip": "kanca",
+   "anlik": true,
+   "s": 0.0,
+   "son": 10.216999999999999,
+   "satir1": "4 TRAFO İNDİRİYORUZ",
+   "boyut": 84,
+   "satir2": "şantiyede bir gün"
+  },
+  {
+   "tip": "liste",
+   "baslik": "BUGÜNKÜ EKİP",
+   "s": 0.2,
+   "son": 10.216999999999999,
+   "boyut": 46,
+   "ogeler": [
+    [
+     "2 Forkliftçi",
+     0.5
+    ],
+    [
+     "4 İSG",
+     2.4
+    ],
+    [
+     "2 Vinççi",
+     3.853
+    ],
+    [
+     "1 Sağlıkçı",
+     6.14
+    ],
+    [
+     "6 Mühendis",
+     7.553
+    ]
+   ]
+  },
+  {
+   "tip": "stat",
+   "s": 12.0,
+   "son": 13.18,
+   "ust": "TRAFO",
+   "deger": "1 / 4 ✓"
+  },
+  {
+   "tip": "stat",
+   "s": 22.333,
+   "son": 23.87,
+   "ust": "TRAFO",
+   "deger": "4 / 4 ✓"
+  },
+  {
+   "tip": "liste",
+   "baslik": "BUGÜNKÜ ŞANTİYE",
+   "s": 27.267,
+   "son": 30.78,
+   "boyut": 48,
+   "ogeler": [
+    [
+     "TOBB Ek Hizmet Binası",
+     27.567
+    ]
+   ]
+  },
+  {
+   "tip": "kapanis",
+   "s": 30.78,
+   "son": 31.866666666666667,
+   "alt": "FORKLİFT · NAKLİYE · KURTARMA"
+  }
+ ],
+ "vurgu": [
+  "forkliftçi",
+  "isg",
+  "vinççi",
+  "sağlıkçı",
+  "mühendis",
+  "4",
+  "trafo",
+  "sağ",
+  "salim",
+  "dar",
+  "kolonların",
+  "başarıyla",
+  "dördüncü",
+  "tobb"
+ ],
+ "toplamKare": 941,
+ "kartY": 1000,
+ "altyaziY": 1510,
+ "sfx": true
+}
