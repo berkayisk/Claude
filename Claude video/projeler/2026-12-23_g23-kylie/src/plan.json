@@ -1,0 +1,49 @@
+{
+ "vo": [
+  {
+   "k": "n1",
+   "metin": "Kendi 250 bin dolarıyla başladı. Şirketin yarısını 600 milyon dolara sattı.",
+   "bas": 0.12,
+   "son": 4.526
+  },
+  {
+   "k": "n2",
+   "metin": "Kylie Jenner 2015'te ilk 15 bin ruj setini ürettirdi.",
+   "bas": 4.726,
+   "son": 8.002
+  },
+  {
+   "k": "n3",
+   "metin": "Aylarca Instagram'da merak uyandırdı. Setler bir dakikada tükendi.",
+   "bas": 8.102,
+   "son": 11.383
+  },
+  {
+   "k": "n4",
+   "metin": "Her gün bir satış sırrı için takip et.",
+   "bas": 11.583,
+   "son": 13.594
+  },
+  {
+   "k": "n5",
+   "metin": "İlk 18 ayda 420 milyon dolarlık ürün sattı.",
+   "bas": 13.694,
+   "son": 16.975
+  },
+  {
+   "k": "n6",
+   "metin": "Ders: üretmeden önce seni bekleyen kitleyi kur.",
+   "bas": 17.175,
+   "son": 20.054
+  },
+  {
+   "k": "n7",
+   "metin": "Sen hangisini yaparsın: A, önce ürün. B, önce kitle. Yaz.",
+   "bas": 20.154,
+   "son": 24.279
+  }
+ ],
+ "bitis": 24.98,
+ "ses": "ses.wav",
+ "takipTik": 13.06
+}
