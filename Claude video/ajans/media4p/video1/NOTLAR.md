@@ -9,5 +9,6 @@ Kullanıcı ilk 6 sesi gerçekçi bulmadı. 2. tur (eleven_v3, stability .5; `<b
 **SEÇİLEN ERKEK SES: Muhammer Arabacı GLHtjkeLJ9Rxcv9JhLmh (eleven_v3).** Sonraki videolar ve karşılıklı konuşmalar için.
 Erkek adayları: 1 Cavit Pancar Y2T2O1csKPgWgyuKcU0a, 2 Muhammer GLHtjkeLJ9Rxcv9JhLmh, 3 Adam (sakin) RXCCWbOxP7Hisa63Xsv5, 4 Ozan Karaca 5nr6ATQepuidiLb6OT3B, 5 Mustafa Silici fg8pljYEn5ahwjyOQaro, 6 Fatih Çetinkaya DM4ogDUNaqwcuIIRkVZK, 7 Alex KediIz7pebzt5TaDHiiZ (2x kredi), 8 Emin j9K9HnBcmgA6xNWqjlX0, 9 Cavit (enerjik) lxZLq5dcyw12UangGJgN, 10 Cem D1xRw7f8ZHedI7xJgfvz.
 
-## Metin v3 (onay bekliyor)
-Şu an biri, tam da sizin yaptığınız işi arıyor. / Telefonunu açıyor, karşısına üç işletme çıkıyor ama siz aralarında yoksunuz. / Oysa bu işi üçünden de iyi yapıyorsunuz. Sadece onun bundan haberi yok. / O da gördüklerinden birini seçiyor, parasını veriyor ve sonuçtan memnun kalmıyor. / Size gelse çok memnun kalacaktı ama sizin var olduğunuzu bile öğrenemedi. / Yani işi iyi yapmak yetmiyor, bunu birilerinin de duyması lazım. (okuma: gokce-metin-v3.mp3, kelimeler.json)
+## Metin v4, Reels için (onay bekliyor)
+Az önce bir müşteri kaybettiniz, haberiniz bile olmadı. / Telefonundan sizin yaptığınız işi aradı, karşısına üç işletme çıktı. Siz yoktunuz. / Halbuki üçünden de iyisiniz. Ama o bunu bilmiyordu, gitti başkasına yaptırdı. / İşiniz ne kadar iyi olursa olsun, kimse bilmiyorsa müşteri başkasına gidiyor. / Bakın, biri daha gitti.
+Son cümle başa bağlanır (döngü). Ekranda son kart: Bize anlatın, herkes duysun. Okuma: gokce-reels-v4.mp3, kelimeler.json
