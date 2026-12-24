@@ -16,8 +16,9 @@ def norm(x):
 
 def konusma(x):
     """Kullanıcı kuralı (2026-12-24): kelime sonundaki -yor'un r'si okunmaz: biliyor → biliyo, seviyor musun → seviyo musun.
-    Yalnızca seslendirmeye giden metne uygulanır; altyazı ve ekran yazısı "biliyor" kalır. yapıyorsunuz/yapıyorum değişmez."""
-    return re.sub(r"(\w*[ıiuü]yo)r\b", r"\1", x)
+    Yalnızca seslendirmeye giden metne uygulanır; altyazı ve ekran yazısı "biliyor" kalır.
+    İkinci kural: -yorsun / -yorsunuz da r'siz: yapıyorsunuz → yapıyosunuz. yapıyorum ve yapıyordu değişmez."""
+    return re.sub(r"(\w*[ıiuü]yo)r(?=\b|sun)", r"\1", x)
 
 def uret(metin, vid, deneme):
     metin = konusma(metin)
