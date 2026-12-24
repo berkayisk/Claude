@@ -18,3 +18,8 @@ Robotlar onaylandı. **1. sürüm: media4p-reels-1.mp4** (22,8 sn). Yeniden üre
 Müzik: kullanıcı sentez/yapay müzik İSTEMİYOR; ticari kullanıma açık, insan bestesi olacak. Kaynak incompetech.com (Kevin MacLeod, CC BY 4.0, ağ izni verildi). Adaylar muzik/: 1 Investigations, 2 Hep Cats, 3 Happy Alley. Karışım: `python3 karisim.py "muzik/<ad>.mp3" cikti.wav`.
 Açıklamaya zorunlu satır: Müzik: "<parça>" Kevin MacLeod (incompetech.com), Lisans: CC BY 4.0 creativecommons.org/licenses/by/4.0
 KARAR: üç müzik adayı da elendi. Son sürüm müziksiz media4p-reels-1.mp4; müziği kullanıcı Instagram içinden ekler. Son 2 saniye sessiz kalacak (kullanıcı kararı).
+
+# Sıradakiler (metin onayı bekliyor)
+Video 2 "Kapandı sandı": K Müşteri sizi kapandı sandı, o yüzden aramadı. / E Önce profilinize baktı, son gönderiniz sekiz ay önceki bayram mesajıydı. / K "Burası kapanmış herhâlde" dedi, sıradakine geçti. / E Siz o sırada içeride telefonun çalmasını bekliyordunuz. / K Kapınız her gün açık ama profiliniz sizi kapalı gösteriyor. / E Bakın, biri daha profilinize giriyor.
+Video 3 "Bizim yeğen": E Instagram'ınıza yeğeniniz bakıyorsa, sonunu biz anlatalım. / K İlk hafta çok hevesli, her gün bir video atıyor. / E İkinci hafta sınavları başlıyor, video işi hafta sonuna kalıyor. / K Üçüncü hafta şifreyi unutuyor, hesap öylece duruyor. / E Yeğenin suçu yok, bu iş boş vakitte yürümüyor. / K Merak etmeyin, şimdi de kuzeni bakacakmış.
+Karusel 1 hazır: ../karusel1/ (8 slayt, karusel.js).
