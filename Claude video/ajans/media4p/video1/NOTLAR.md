@@ -15,3 +15,5 @@ Son cümle başa bağlanır (döngü). Ekranda son kart: Biz anlatalım, herkes 
 **Metin v4 ONAYLANDI.** Animasyon 2D (3D değil): kız robot (Gökçe'nin sesi) ve erkek robot (Muhammer'in sesi) anlatır, sahne ~2 saniyede bir değişir. Karakterler: ../karakter/robot.js (pozlu SVG), görsel: ../karakter/robotlar.png — kullanıcı onayı bekliyor.
 Robotlar onaylandı. **1. sürüm: media4p-reels-1.mp4** (22,8 sn). Yeniden üretim: `python3 ses.py` (yalnızca metin değişirse) → `python3 karisim.py` → `node render.js <fontsource> tam <klasör> 0..3 4` → ffmpeg. Sahneler sahne.js; müzik kendi sentezimiz (telifsiz). Sora'da "ı" (U+0131) latin dosyasında, unicode-range'e dikkat.
 2. sürüm: müzik kaldırıldı (yalnız ses + efekt), son yazı "Biz anlatalım, herkes duysun."
+Müzik: kullanıcı sentez/yapay müzik İSTEMİYOR; ticari kullanıma açık, insan bestesi olacak. Kaynak incompetech.com (Kevin MacLeod, CC BY 4.0, ağ izni verildi). Adaylar muzik/: 1 Investigations, 2 Hep Cats, 3 Happy Alley. Karışım: `python3 karisim.py "muzik/<ad>.mp3" cikti.wav`.
+Açıklamaya zorunlu satır: Müzik: "<parça>" Kevin MacLeod (incompetech.com), Lisans: CC BY 4.0 creativecommons.org/licenses/by/4.0

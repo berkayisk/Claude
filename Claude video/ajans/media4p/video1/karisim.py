@@ -27,5 +27,12 @@ for s in (6.6,6.86,7.14): ef("pop",s,.26)
 ef("uyari",7.86,.12);ef("basari",9.62,.17);[ef("blip2",10.99+i*.16,.12) for i in range(3)];ef("para",13.42,.17);ef("onay2",14.2,.13);ef("whoosh_cikis",16.1,.24);ef("onay1",20.55,.2);ef("pop",20.75,.2)
 v=oku("ses/vo.wav");v=np.pad(v,(0,max(0,N-len(v))))[:N];g=np.sqrt(np.convolve(v**2,np.ones(4800)/4800,"same"));duck=1-.45*np.clip(g/.06,0,1)
 MUZIK=0  # kullanıcı müziği kaldırttı; geri açmak için 1.1
-o=v+m*MUZIK*duck+fx;o[-int(.35*SR):]*=np.linspace(1,0,int(.35*SR))
-subprocess.run(["ffmpeg","-v","error","-y","-f","f32le","-ar",str(SR),"-ac","1","-i","-","-af","loudnorm=I=-14:TP=-1.5:LRA=8","-ar","48000","-ac","2","ses/karisim.wav"],input=o.astype(np.float32).tobytes(),check=True)
+# python3 karisim.py ["muzik/<parça>.mp3" cikti.wav [başlangıç sn]] : besteci parçası, konuşurken otomatik kısılır
+import sys
+CIK="ses/karisim.wav";z=np.zeros(N)
+if len(sys.argv)>2:
+    CIK=sys.argv[2];p=oku(sys.argv[1]);i0=int(np.argmax(np.abs(p)>.02))+int(float(sys.argv[3] if len(sys.argv)>3 else 0)*SR);p=p[i0:i0+N];z[:len(p)]=p
+    r=np.sqrt(np.mean(z**2));k=np.sqrt(np.mean(v[np.abs(v)>.01]**2));z*=k/r*10**(-13/20)
+    env=np.clip(g/.05,0,1);env=np.convolve(env,np.ones(9600)/9600,"same");z*=1.55-.85*env
+o=v+m*MUZIK*duck+fx+z;o[-int(.6*SR):]*=np.linspace(1,0,int(.6*SR))
+subprocess.run(["ffmpeg","-v","error","-y","-f","f32le","-ar",str(SR),"-ac","1","-i","-","-af","loudnorm=I=-14:TP=-1.5:LRA=8","-ar","48000","-ac","2",CIK],input=o.astype(np.float32).tobytes(),check=True)
