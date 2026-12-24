@@ -29,17 +29,23 @@ const L=[
 {id:'H2',font:'Sora',ls:'-.045em',ana:'#1F3BFF',koyu:'#0A0F2C',vurgu:'#1F3BFF',acik:'#EEF1FF',boy:1,kv:'#8FA0FF',
  m:(c)=>`<path transform="translate(16 0) skewX(-8)" d="M50 190V82H186M146 82V14L78 82M146 82V146H50" fill="none" stroke="${c}" stroke-width="23" stroke-linejoin="miter" stroke-miterlimit="1.5"/>`},
 {id:'H3',font:'Sora',ls:'-.045em',ana:'#1F3BFF',koyu:'#0A0F2C',vurgu:'#1F3BFF',acik:'#EEF1FF',boy:1,kv:'#7FD6FF',
- m:(c,v)=>`<path d="M38 186V80H84M144 104V112A38 38 0 0 1 106 150H38" fill="none" stroke="${c}" stroke-width="22" stroke-linejoin="round" stroke-linecap="round"/><path d="M144 112V16L76 80H174" fill="none" stroke="${v}" stroke-width="22" stroke-linejoin="round" stroke-linecap="round"/>`}];
+ m:(c,v)=>`<path d="M38 186V80H84M144 104V112A38 38 0 0 1 106 150H38" fill="none" stroke="${c}" stroke-width="22" stroke-linejoin="round" stroke-linecap="round"/><path d="M144 112V16L76 80H174" fill="none" stroke="${v}" stroke-width="22" stroke-linejoin="round" stroke-linecap="round"/>`},
+{id:'J',font:'Sora',ls:'-.045em',ana:'#1F3BFF',koyu:'#0A0F2C',vurgu:'#1F3BFF',acik:'#EEF1FF',boy:1,kv:'#fff',tek:1,
+ m:(c)=>`<path d="M34 186V96L140 16V104A46 46 0 0 1 94 150H34M34 96H174" fill="none" stroke="${c}" stroke-width="22" stroke-linejoin="round" stroke-linecap="round"/>`},
+{id:'K',font:'Sora',ls:'-.045em',ana:'#1F3BFF',koyu:'#0A0F2C',vurgu:'#1F3BFF',acik:'#EEF1FF',boy:1,kv:'#fff',tek:1,
+ m:(c)=>`<path d="M22 172V28H56A36 36 0 0 1 56 100H22M56 100H180M146 172V28L88 100" fill="none" stroke="${c}" stroke-width="23" stroke-linejoin="round" stroke-linecap="round"/>`},
+{id:'L',font:'Sora',ls:'-.045em',ana:'#1F3BFF',koyu:'#0A0F2C',vurgu:'#1F3BFF',acik:'#EEF1FF',boy:1,kv:'#fff',tek:1,
+ m:(c)=>`<mask id="l"><rect width="220" height="200" fill="#fff"/><path d="M124 170V42L64 100H200" fill="none" stroke="#000" stroke-width="16" stroke-linejoin="round"/></mask><path mask="url(#l)" fill="${c}" d="M24 26A18 18 0 0 1 42 8H108A72 72 0 0 1 108 152H76V178A14 14 0 0 1 62 192H38A14 14 0 0 1 24 178Z"/>`}];
 const svg=(l,s,...c)=>`<svg width="${s}" height="${s}" viewBox="0 0 200 200">${l.m(...c)}</svg>`;
 const lime='#C6F24E';
-const renk={A:{ac:['#1F3BFF'],ko:['#fff']},B:{ac:['#0B3D2E','#5DB51C'],ko:['#fff',lime]},C:{ac:['#FF2E4C',0,'#fff'],ko:['#fff',0,'#FF2E4C']},D:{ac:['#111'],ko:['#111']},G:{ac:['#111'],ko:['#111']},H:{ac:['#111'],ko:['#111']},H1:{ac:['#1F3BFF'],ko:['#fff']},H2:{ac:['#1F3BFF'],ko:['#fff']},H3:{ac:['#0A0F2C','#1F3BFF'],ko:['#fff','#7FD6FF']},E:{ac:['#06282B','#FF4D3D'],ko:['#fff','#FF4D3D']},F:{ac:['#5B21F5','#FF8A4C'],ko:['#fff','#FFB38A']}};
+const renk={A:{ac:['#1F3BFF'],ko:['#fff']},B:{ac:['#0B3D2E','#5DB51C'],ko:['#fff',lime]},C:{ac:['#FF2E4C',0,'#fff'],ko:['#fff',0,'#FF2E4C']},D:{ac:['#111'],ko:['#111']},G:{ac:['#111'],ko:['#111']},H:{ac:['#111'],ko:['#111']},H1:{ac:['#1F3BFF'],ko:['#fff']},H2:{ac:['#1F3BFF'],ko:['#fff']},J:{ac:['#1F3BFF'],ko:['#fff']},K:{ac:['#1F3BFF'],ko:['#fff']},L:{ac:['#1F3BFF'],ko:['#fff']},H3:{ac:['#0A0F2C','#1F3BFF'],ko:['#fff','#7FD6FF']},E:{ac:['#06282B','#FF4D3D'],ko:['#fff','#FF4D3D']},F:{ac:['#5B21F5','#FF8A4C'],ko:['#fff','#FFB38A']}};
 const yazi=(l,s,c,v)=>`<span style="font:${l.id=='C'?400:700} ${s}px ${l.font};letter-spacing:${l.ls};color:${c};line-height:1">Media<span style="color:${v}">4P</span></span>`;
 (async()=>{const b=await chromium.launch(),p=await b.newPage({deviceScaleFactor:2,viewport:{width:1200,height:1200}});
 for(const l of L.filter(l=>!process.argv[3]||process.argv[3].split(',').includes(l.id))){const r=renk[l.id],kv=l.kv?l.kv:l.id=='B'?lime:l.id=='A'?'#8FA0FF':'#FF2E4C',km='DGH'.includes(l.id)?['#D4FF3A']:l.id=='C'?['#FF2E4C',0,'#fff']:r.ko;
 await p.setContent(`<style>${css}*{box-sizing:border-box}body{margin:0;width:1200px;height:1200px;display:grid;grid-template:600px 300px 300px/600px 600px}div{display:flex;align-items:center;justify-content:center;gap:22px}</style>
 <div style="background:${l.ana}">${svg(l,400,...r.ko)}</div>
 <div style="background:#fff">${svg(l,340,...r.ac)}</div>
-<div style="background:#fff;grid-column:1/3">${svg(l,170,...r.ac)}${yazi(l,136*(l.boy||1),l.koyu,l.vurgu)}</div>
+<div style="background:#fff;grid-column:1/3">${svg(l,170,...r.ac)}${yazi(l,136*(l.boy||1),l.tek?l.vurgu:l.koyu,l.vurgu)}</div>
 <div style="background:${l.koyu}">${svg(l,96,...km)}${yazi(l,76*(l.boy||1),'#fff',kv)}</div>
 <div style="background:${l.acik};gap:36px">${[170,84,40].map(s=>`<div style="width:${s}px;height:${s}px;border-radius:50%;background:${l.ana}">${svg(l,s*.66,...r.ko)}</div>`).join('')}</div>`);
 await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(200);
