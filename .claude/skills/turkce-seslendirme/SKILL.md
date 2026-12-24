@@ -11,6 +11,9 @@ bazı kelimelerde ünlüleri kaydırıyor, yumuşak g'yi ve vurguyu bozabiliyor.
 
 ## 1. Metni seslendirmeye hazırla (satirlar.json yazmadan önce)
 - Sayılar, tarihler, saatler yazıyla: "6 Aralık" → "altı Aralık", "14.00" → "saat on dört". Kısaltma yok (TL → "lira").
+- **Kelime sonundaki "-yor"un r'si yazılmaz** (kullanıcı kuralı, bütün sesler için): "biliyor" → "biliyo", "gidiyor" → "gidiyo",
+  "yapmıyor" → "yapmıyo", "seviyor musun" → "seviyo musun". Altyazı ve ekran yazısında doğru yazım ("biliyor") kalır.
+  `eleven_ses.py` bunu kendiliğinden yapar (`konusma()`); başka araçta ses metnini böyle yaz.
 - Kısa cümleler (≤ 12 kelime). Virgül = nefes/duraklama; üç nokta tek kullan; ünlem yerine nokta (model bağırıyor).
 - Yabancı kelimeler: altyazıda asıl yazım, seslendirmede Türkçe okunuşu (sözlüğe ekle): ör. "dropshipping" → "dropşiping".
 - Özel isim ekleri kesme işaretiyle: "Ahmet'in". Tireli kelimeler tireli: "e-ticaret".

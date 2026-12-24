@@ -14,7 +14,13 @@ def norm(x):
     from berkay_ses import norm as n0
     return n0(x)
 
+def konusma(x):
+    """Kullanıcı kuralı (2026-12-24): kelime sonundaki -yor'un r'si okunmaz: biliyor → biliyo, seviyor musun → seviyo musun.
+    Yalnızca seslendirmeye giden metne uygulanır; altyazı ve ekran yazısı "biliyor" kalır. yapıyorsunuz/yapıyorum değişmez."""
+    return re.sub(r"(\w*[ıiuü]yo)r\b", r"\1", x)
+
 def uret(metin, vid, deneme):
+    metin = konusma(metin)
     st = [0.5, 0.42, 0.58, 0.5][deneme % 4]
     body = json.dumps({"text": metin, "model_id": "eleven_multilingual_v2", "language_code": "tr", "seed": 100 + deneme,
                        "voice_settings": {"stability": st, "similarity_boost": 0.8, "style": 0.25, "use_speaker_boost": True}}).encode()
@@ -37,7 +43,7 @@ def main(girdi, cikti, ses="Doga"):
             a16 = subprocess.run(["ffmpeg", "-v", "error", "-i", f"{cikti}/{k}.wav", "-ar", "16000", "-f", "f32le", "-"], capture_output=True).stdout
             a16 = np.concatenate([np.zeros(8000, np.float32), np.frombuffer(a16, np.float32), np.zeros(8000, np.float32)])
             tr = " ".join(x.text for x in wm.transcribe(a16, language="tr", initial_prompt=s.get("ipucu"))[0]).strip()
-            sk = difflib.SequenceMatcher(None, norm(metin), norm(tr)).ratio()
+            sk = difflib.SequenceMatcher(None, norm(konusma(metin)), norm(konusma(tr))).ratio()
             print(f"  {k} deneme {i}: {sk:.3f} | {tr}", flush=True)
             if sk > en[0] or i == 0: en = (sk, a.copy(), tr) if sk > en[0] else en
             if sk >= 0.999: break
