@@ -1,0 +1,49 @@
+{
+ "vo": [
+  {
+   "k": "n1",
+   "metin": "Bavul yokken kitap sattılar. Sonra 1 milyon bavul sattılar.",
+   "bas": 0.12,
+   "son": 3.531
+  },
+  {
+   "k": "n2",
+   "metin": "2015'te ilk bavulları yılbaşına yetişmeyecekti.",
+   "bas": 3.731,
+   "son": 6.47
+  },
+  {
+   "k": "n3",
+   "metin": "Kurucular bir seyahat kitabı bastı. İçinde bavul hediye çeki vardı.",
+   "bas": 6.57,
+   "son": 9.94
+  },
+  {
+   "k": "n4",
+   "metin": "Her gün bir satış sırrı için takip et.",
+   "bas": 10.14,
+   "son": 12.154
+  },
+  {
+   "k": "n5",
+   "metin": "1200 kitap tükendi. 2019'da değeri 1,4 milyar dolardı.",
+   "bas": 12.254,
+   "son": 17.364
+  },
+  {
+   "k": "n6",
+   "metin": "Ders: ürün hazır değilse ön siparişi hediyeyle sat.",
+   "bas": 17.564,
+   "son": 20.961
+  },
+  {
+   "k": "n7",
+   "metin": "A, ürünü bekle. B, ön sipariş aç. Sen hangisi? Yaz.",
+   "bas": 21.061,
+   "son": 24.434
+  }
+ ],
+ "bitis": 25.13,
+ "ses": "ses.wav",
+ "takipTik": 11.62
+}
