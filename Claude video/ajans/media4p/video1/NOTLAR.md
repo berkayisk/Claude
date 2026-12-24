@@ -12,3 +12,4 @@ Erkek adayları: 1 Cavit Pancar Y2T2O1csKPgWgyuKcU0a, 2 Muhammer GLHtjkeLJ9Rxcv9
 ## Metin v4, Reels için (onay bekliyor)
 Az önce bir müşteri kaybettiniz, haberiniz bile olmadı. / Telefonundan sizin yaptığınız işi aradı, karşısına üç işletme çıktı. Siz yoktunuz. / Halbuki üçünden de iyisiniz. Ama o bunu bilmiyordu, gitti başkasına yaptırdı. / İşiniz ne kadar iyi olursa olsun, kimse bilmiyorsa müşteri başkasına gidiyor. / Bakın, biri daha gitti.
 Son cümle başa bağlanır (döngü). Ekranda son kart: Bize anlatın, herkes duysun. Okuma: gokce-reels-v4.mp3, kelimeler.json
+**Metin v4 ONAYLANDI.** Animasyon 2D (3D değil): kız robot (Gökçe'nin sesi) ve erkek robot (Muhammer'in sesi) anlatır, sahne ~2 saniyede bir değişir. Karakterler: ../karakter/robot.js (pozlu SVG), görsel: ../karakter/robotlar.png — kullanıcı onayı bekliyor.

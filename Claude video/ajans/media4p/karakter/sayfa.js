@@ -1,0 +1,10 @@
+// Karakter tanıtım görseli: node sayfa.js <fontsource node_modules> <cikti.png>
+const {chromium}=require('playwright'),fs=require('fs'),{robot}=require('./robot.js');const F=process.argv[2]+'/@fontsource/sora/files/';
+const font=['sora-latin-700-normal.woff2','sora-latin-ext-700-normal.woff2'].map((f,i)=>`@font-face{font-family:Sora;font-weight:700;src:url(data:font/woff2;base64,${fs.readFileSync(F+f).toString('base64')});unicode-range:${i?'U+0100-02BA,U+1E00-1E9F':'U+0000-00FF'}}`).join('');
+const k=(x,y,s,o)=>`<g transform="translate(${x} ${y}) scale(${s})">${robot(o)}</g>`;
+const poz=[['Anlatıyor',{g:'k',ac:.8,sag:[185,-310],dr:1,elSag:'acik',goz:'normal',egim:4}],['Şaşkın',{g:'e',goz:'saskin',agiz:'o',sol:[-190,-420],sag:[190,-420],dl:-1,dr:1,elSol:'acik',elSag:'acik',anten:-.8}],['Üzgün',{g:'k',goz:'uzgun',agiz:'uzgun',egim:-7,bak:[-.3,.6]}],['Gösteriyor',{g:'e',sag:[215,-385],dr:1,elSag:'isaret',bak:[1,-.4],egim:5,agiz:'gulus'}],['Sevinçli',{g:'k',goz:'mutlu',agiz:'gulus',sol:[-170,-450],sag:[175,-440],dl:-1,dr:1,solOnde:true,sagOnde:true,elSol:'acik',elSag:'acik'}],['Onaylıyor',{g:'e',gozSag:'mutlu',agiz:'gulus',sag:[165,-300],elSag:'onay',sagOnde:true,dr:1}]];
+(async()=>{const b=await chromium.launch(),p=await b.newPage({deviceScaleFactor:2,viewport:{width:1080,height:1920}});
+await p.setContent(`<meta charset=utf8><style>${font}body{margin:0}text{font:700 40px Sora}</style><svg width="1080" height="1920"><rect width="1080" height="1920" fill="#0E4D5E"/><rect y="960" width="1080" height="960" fill="#CFE2E5"/><ellipse cx="540" cy="840" rx="470" ry="46" fill="#0A3F4E"/>
+${k(300,840,1.12,{g:'k',agiz:'gulus',sol:[-185,-430],dl:-1,elSol:'acik',egim:-3,bak:[.3,0]})}${k(780,840,1.12,{g:'e',sag:[80,-215],sol:[-140,-190],egim:3,bak:[-.3,0]})}
+${poz.map(([t,o],i)=>{const x=190+(i%3)*350,y=1370+Math.floor(i/3)*455;return k(x,y,.56,o)+`<text x="${x}" y="${y+48}" text-anchor="middle" fill="#0E4D5E" style="font-size:28px">${t}</text>`}).join('')}</svg>`);
+await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:process.argv[3]});await b.close()})()
