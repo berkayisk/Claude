@@ -17,3 +17,4 @@ Robotlar onaylandı. **1. sürüm: media4p-reels-1.mp4** (22,8 sn). Yeniden üre
 2. sürüm: müzik kaldırıldı (yalnız ses + efekt), son yazı "Biz anlatalım, herkes duysun."
 Müzik: kullanıcı sentez/yapay müzik İSTEMİYOR; ticari kullanıma açık, insan bestesi olacak. Kaynak incompetech.com (Kevin MacLeod, CC BY 4.0, ağ izni verildi). Adaylar muzik/: 1 Investigations, 2 Hep Cats, 3 Happy Alley. Karışım: `python3 karisim.py "muzik/<ad>.mp3" cikti.wav`.
 Açıklamaya zorunlu satır: Müzik: "<parça>" Kevin MacLeod (incompetech.com), Lisans: CC BY 4.0 creativecommons.org/licenses/by/4.0
+KARAR: üç müzik adayı da elendi. Son sürüm müziksiz media4p-reels-1.mp4; müziği kullanıcı Instagram içinden ekler. Son 2 saniye sessiz kalacak (kullanıcı kararı).
