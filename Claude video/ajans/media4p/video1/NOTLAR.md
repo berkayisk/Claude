@@ -9,5 +9,5 @@ Kullanıcı ilk 6 sesi gerçekçi bulmadı. 2. tur (eleven_v3, stability .5; `<b
 **SEÇİLEN ERKEK SES: Muhammer Arabacı GLHtjkeLJ9Rxcv9JhLmh (eleven_v3).** Sonraki videolar ve karşılıklı konuşmalar için.
 Erkek adayları: 1 Cavit Pancar Y2T2O1csKPgWgyuKcU0a, 2 Muhammer GLHtjkeLJ9Rxcv9JhLmh, 3 Adam (sakin) RXCCWbOxP7Hisa63Xsv5, 4 Ozan Karaca 5nr6ATQepuidiLb6OT3B, 5 Mustafa Silici fg8pljYEn5ahwjyOQaro, 6 Fatih Çetinkaya DM4ogDUNaqwcuIIRkVZK, 7 Alex KediIz7pebzt5TaDHiiZ (2x kredi), 8 Emin j9K9HnBcmgA6xNWqjlX0, 9 Cavit (enerjik) lxZLq5dcyw12UangGJgN, 10 Cem D1xRw7f8ZHedI7xJgfvz.
 
-## Metin v2 (onay bekliyor; v1 "kopuk, ne anlattığı net değil" diye elendi)
-Şu an biri, tam da sizin yaptığınız işi arıyor. / Telefonunu açıyor, karşısına üç işletme çıkıyor ama siz aralarında yoksunuz. / Oysa bu işi üçünden de iyi yapıyorsunuz. Sadece onun bundan haberi yok. / O da gördüklerinden birini seçiyor, parasını veriyor ve sonuçtan memnun kalmıyor. / Size gelse çok memnun kalacaktı ama sizin var olduğunuzu bile öğrenemedi. / Çünkü anlatamıyorsanız, ne yaptığınızın önemi yok.
+## Metin v3 (onay bekliyor)
+Şu an biri, tam da sizin yaptığınız işi arıyor. / Telefonunu açıyor, karşısına üç işletme çıkıyor ama siz aralarında yoksunuz. / Oysa bu işi üçünden de iyi yapıyorsunuz. Sadece onun bundan haberi yok. / O da gördüklerinden birini seçiyor, parasını veriyor ve sonuçtan memnun kalmıyor. / Size gelse çok memnun kalacaktı ama sizin var olduğunuzu bile öğrenemedi. / Yani işi iyi yapmak yetmiyor, bunu birilerinin de duyması lazım. (okuma: gokce-metin-v3.mp3, kelimeler.json)
