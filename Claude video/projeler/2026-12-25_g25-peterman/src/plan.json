@@ -1,0 +1,49 @@
+{
+ "vo": [
+  {
+   "k": "n1",
+   "metin": "500 dolar ve tek bir ceketle başladı. Satışları 70 milyon dolara çıktı.",
+   "bas": 0.12,
+   "son": 4.136
+  },
+  {
+   "k": "n2",
+   "metin": "John Peterman, kendine aldığı kovboy ceketini satmaya karar verdi.",
+   "bas": 4.336,
+   "son": 7.662
+  },
+  {
+   "k": "n3",
+   "metin": "Katalogda fotoğraf yerine çizim ve kısa bir hikâye koydu.",
+   "bas": 7.762,
+   "son": 10.59
+  },
+  {
+   "k": "n4",
+   "metin": "Her gün bir satış sırrı için takip et.",
+   "bas": 10.79,
+   "son": 12.812
+  },
+  {
+   "k": "n5",
+   "metin": "Bir dergi ilanıyla satış başladı. 1996'da satış 70 milyon dolardı.",
+   "bas": 12.912,
+   "son": 17.368
+  },
+  {
+   "k": "n6",
+   "metin": "Ders: ürünü değil, ürünün hikâyesini anlat.",
+   "bas": 17.568,
+   "son": 20.165
+  },
+  {
+   "k": "n7",
+   "metin": "A, teknik özellik. B, kısa hikâye. Sen hangisi? Yaz.",
+   "bas": 20.265,
+   "son": 24.08
+  }
+ ],
+ "bitis": 24.78,
+ "ses": "ses.wav",
+ "takipTik": 12.27
+}

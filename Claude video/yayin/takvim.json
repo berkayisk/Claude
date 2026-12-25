@@ -327,9 +327,11 @@
    "tarih": "2026-12-25",
    "reels": "J. Peterman: ceketi tek cümlelik hikâyeyle satmak",
    "karusel": null,
-   "durum": "plan",
+   "durum": "uretildi",
    "reels_eski": "Ürün açıklaması: tek cümle farkı",
-   "karusel_eski": "Müşteri mesajı cevap şablonları"
+   "karusel_eski": "Müşteri mesajı cevap şablonları",
+   "proje": "projeler/2026-12-25_g25-peterman",
+   "klasor": "yayin/2026-12-25"
   },
   {
    "gun": 26,
