@@ -65,6 +65,15 @@ const Oge: React.FC<{ o: Olay; son: number }> = ({ o, son: sure }) => {
       <span style={{ background: C.sari, color: C.lacivert, fontSize: 60, fontWeight: 900, width: 120, textAlign: "center", padding: "10px 0" }}><span style={{ display: "inline-block", transform: `scale(${0.4 + 0.6 * p})` }}>{c ? c.skor : 0}</span></span>
     </div></Kutu>;
   }
+  if (o.tip === "kart") return <Kutu y={o.y} g={g} o={op}><div style={{ width: 820, background: "rgba(6,43,63,.94)", borderRadius: 34, padding: "26px 40px 30px", boxShadow: "0 14px 36px rgba(0,0,0,.4)", border: `6px solid ${C.sari}` }}>
+    <div style={{ fontSize: 52, fontWeight: 900, color: C.sari, marginBottom: 10 }}>{o.ad}</div>
+    {o.ozellik.map((m, i) => {
+      const p = interpolate(s, [m.t, m.t + 0.5], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: (x) => 1 - (1 - x) ** 3 });
+      return <div key={i} style={{ opacity: s >= m.t ? 1 : 0.35, marginTop: 14 }}>
+        <div style={{ display: "flex", justifyContent: "space-between", color: "#fff", fontSize: 42, fontWeight: 800 }}><span>{m.ad}</span><span>{s >= m.t ? Math.round(m.puan * p) : "?"}</span></div>
+        <div style={{ height: 14, background: "rgba(255,255,255,.22)", borderRadius: 7, marginTop: 6 }}><div style={{ width: `${m.puan * p}%`, height: 14, borderRadius: 7, background: m.puan < 50 ? "#FF5A4F" : C.yesil }} /></div>
+      </div>;
+    })}</div></Kutu>;
   if (o.tip === "sayac") {
     const h = o.hiz; let d = 0;
     for (let i = 0; i < h.length - 1; i++) if (s >= h[i].t) d = interpolate(s, [h[i].t, h[i + 1].t], [h[i].sn, h[i + 1].sn], { extrapolateRight: "clamp" });

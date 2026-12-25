@@ -17,6 +17,10 @@ Saat önerisi 20:00. Hesabın istatistiklerinde takipçilerin en aktif olduğu s
 | Cumartesi 9 Ocak | Reels 6: Bardak testi | Anket: "Sen kaç saniye dayanırsın?" |
 | Pazartesi 11 Ocak | Reels 8: Oyun mu, ders mi? (profile sabitle) | 10 kayıt |
 | Çarşamba 13 Ocak | Reels 7: Önemli toplantı | Soru kutusu |
+| Cuma 15 Ocak | Reels 11: Köpekbalığı belgeseli | Anket: "Devamı gelsin mi?" |
+| Pazar 17 Ocak | Reels 10: El ele | Soru kutusu: "Sana yüzmeyi kim öğretti?" |
+| Salı 19 Ocak | Reels 12: Fırlatma | Reels'i paylaş |
+| Perşembe 21 Ocak | Reels 9: Yeni transfer | Reels'i paylaş |
 
 Profilde sabit kalacak üçlü: bone videosu, Batuhan Hoca kim, Oyun mu ders mi.
 
@@ -61,6 +65,26 @@ Sizin evde de toplantılar böyle mi geçiyor?
 "Bütün ders oyun oynadılar" diyen velilere bu video. Her oyunun bir görevi var.
 Ankara'da çocuk ve yetişkin yüzme dersi için DM'den "YÜZME" yaz.
 #yüzmedersi #ankarayüzme #çocukyüzme
+
+**9. Yeni transfer**
+Bonservisi bir paket bisküvi. Sözleşme ömür boyu 🏐
+Senin çocuğunun kartında ne yazardı? Atış gücü, su sevgisi, eve gitme isteği.
+#yüzme #yüzmedersi #çocukyüzme
+
+**10. El ele**
+İlk dersini unutacak. Suda kendi başına durabildiği günü unutmayacak 💙
+Sana yüzmeyi kim öğretti? Etiketle, görsün.
+#yüzme #yüzmedersi #ankara
+
+**11. Köpekbalığı belgeseli**
+Bu türe en çok hafta sonu, kaydırağın yakınlarında rastlanıyor 🦈
+Senin evde hangi tür yaşıyor?
+#yüzme #çocukyüzme #yüzmedersi
+
+**12. Fırlatma**
+Kontrol listesi: gözlük tamam, bone tamam, cesaret tamam 🚀
+Bir sonraki göreve kimi gönderelim? Etiketle.
+#yüzme #yüzmedersi #ankarayüzme
 
 ## Gönderi açıklamaları
 

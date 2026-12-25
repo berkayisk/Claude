@@ -28,6 +28,10 @@ kapak("5_pipet-yontemi", "6807_8.6", "50% 50%", 1, "Pipet\nyöntemi", "suda nefe
 kapak("6_bardak-testi", "6822_8", "42% 58%", 1.45, "Bardak\ntesti", "kıpırdayan kaybeder", 1190);
 kapak("7_onemli-toplanti", "6830_9.3", "50% 36%", 1.2, "Önemli\ntoplantı", "ders öncesi 🤝", 1010);
 kapak("8_oyun-saniyorsunuz", "6832_33.6", "55% 60%", 1.15, "Oyun mu\nders mi?", "ikisi de 😄");
+kapak("9_yeni-transfer", "6800_0.2", "38% 86%", 1.9, "Yeni\ntransfer", "sarı bone 🏐");
+kapak("10_el-ele", "6850_15.6", "42% 60%", 1.1, "Bunu\nunutacak mı?", "el ele 💙", 1130);
+kapak("11_kopekbaligi-belgeseli", "6807_4.4", "55% 50%", 1.05, "Köpekbalığı\nbelgeseli", "Ankara, havuz kenarı 🎥", 1100);
+kapak("12_firlatma", "6832_33.35", "55% 60%", 1.15, "3, 2, 1…\nfırlatma!", "görev: kaydırak 🚀", 1200);
 // ---- Story
 const S = (id, ic) => (J["story/" + id] = [1080, 1920, ic]);
 const bas = (y, t, s = 104) => `<div class="k ko" style="top:${y}px;font-size:${s}px">${e(t)}</div>`;

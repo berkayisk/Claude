@@ -4,6 +4,7 @@ export type Olay =
   | { tip: "kurye"; t: number; b: number; y: number; adimlar: { t: number; yazi: string }[] }
   | { tip: "liste"; t: number; b: number; y: number; maddeler: { t: number; yazi: string }[] }
   | { tip: "skor"; t: number; b: number; y: number; degisim: { t: number; skor: number }[] }
+  | { tip: "kart"; t: number; b: number; y: number; ad: string; ozellik: { t: number; ad: string; puan: number }[] }
   | { tip: "sayac"; t: number; b: number; y: number; ad: string; hiz: { t: number; sn: number }[] };
 export type Reel = { sure: number; olaylar: Olay[]; ses: { t: number; f: string; v?: number }[]; kesim: number[] };
 
@@ -106,5 +107,52 @@ export const REELS: Record<string, Reel> = {
       { tip: "altyazi", t: 14.2, b: 16.7, y: 1290, yazi: "Oynarken öğreniyorlar.\nDers için DM'den “YÜZME” yaz", renk: "mavi" },
     ],
     ses: [{ t: 0.05, f: "whoosh_giris", v: 0.35 }, { t: 3.3, f: "onay1" }, { t: 5.7, f: "onay2" }, { t: 8.0, f: "onay3" }, { t: 10.3, f: "onay4" }, { t: 12.6, f: "onay1" }, { t: 14.2, f: "pop" }],
+  },
+  r9: {
+    sure: 9.9, kesim: [1.9, 5.4, 7.5],
+    olaylar: [
+      { tip: "kanca", t: 0, b: 1.85, y: 280, yazi: "SON DAKİKA:\nyeni transfer 🏐" },
+      { tip: "kart", t: 2.0, b: 9.9, y: 1130, ad: "SARI BONE", ozellik: [{ t: 2.3, ad: "Atış gücü", puan: 99 }, { t: 3.6, ad: "Su sevgisi", puan: 100 }, { t: 5.6, ad: "Eve gitme isteği", puan: 2 }] },
+      { tip: "kanca", t: 7.6, b: 9.0, y: 280, yazi: "Hoca ne dedi?" },
+      { tip: "damga", t: 9.05, b: 9.9, y: 300, yazi: "“SÜPER!”", renk: "sari" },
+    ],
+    ses: [{ t: 0.05, f: "bildirim", v: 0.45 }, { t: 2.3, f: "onay1" }, { t: 3.6, f: "onay2" }, { t: 5.6, f: "uyari", v: 0.35 }, { t: 7.6, f: "pop", v: 0.35 }, { t: 9.05, f: "basari", v: 0.35 }],
+  },
+  r10: {
+    sure: 13.6, kesim: [3.4, 6.4, 10.0],
+    olaylar: [
+      { tip: "kanca", t: 0, b: 3.3, y: 280, yazi: "Büyüyünce bu günü\nhatırlamayacak." },
+      { tip: "kanca", t: 3.6, b: 6.3, y: 280, yazi: "Hocasının elini\ntuttuğunu da." },
+      { tip: "kanca", t: 6.7, b: 9.8, y: 280, yazi: "Ama yüzmeyi\nhiç unutmayacak 💙" },
+      { tip: "altyazi", t: 10.6, b: 13.6, y: 1330, yazi: "Sana yüzmeyi öğreten\nkişiyi etiketle", renk: "mavi" },
+    ],
+    ses: [{ t: 10.6, f: "pop", v: 0.25 }],
+  },
+  r11: {
+    sure: 15.8, kesim: [2.4, 5.4, 8.0, 10.4, 12.8],
+    olaylar: [
+      { tip: "kanca", t: 0, b: 2.35, y: 280, yazi: "Doğal ortamında\nbir köpekbalığı 🦈" },
+      { tip: "etiket", t: 2.5, b: 15.8, y: 290, yazi: "🎥 BELGESEL" },
+      { tip: "altyazi", t: 2.6, b: 5.3, y: 1290, yazi: "Tehlike sezince\nsuyun altına saklanır." },
+      { tip: "altyazi", t: 5.5, b: 7.9, y: 1290, yazi: "Sonra hiç beklemediğiniz\nyerden çıkar." },
+      { tip: "altyazi", t: 8.1, b: 10.3, y: 1290, yazi: "Avını asla bırakmaz.\n(Av: karton bardak)" },
+      { tip: "altyazi", t: 10.5, b: 12.7, y: 1290, yazi: "İnsana alışması\nbir “çak” sürer." },
+      { tip: "altyazi", t: 12.9, b: 15.8, y: 1290, yazi: "Ders biter.\nO bitmesini istemez." },
+    ],
+    ses: [{ t: 0.05, f: "boom", v: 0.4 }, { t: 5.5, f: "whoosh_giris", v: 0.3 }, { t: 8.1, f: "pop", v: 0.35 }, { t: 10.5, f: "pop", v: 0.35 }, { t: 12.9, f: "pop", v: 0.3 }],
+  },
+  r12: {
+    sure: 10.8, kesim: [2.5, 4.5, 6.0],
+    olaylar: [
+      { tip: "kanca", t: 0, b: 2.4, y: 270, yazi: "Görev:\nkaydırak 🚀" },
+      { tip: "etiket", t: 2.6, b: 4.4, y: 300, yazi: "Astronot kapsüle girdi" },
+      { tip: "etiket", t: 4.6, b: 5.95, y: 300, yazi: "Son kontroller yapılıyor" },
+      { tip: "damga", t: 6.1, b: 6.8, y: 290, yazi: "3", renk: "beyaz" },
+      { tip: "damga", t: 6.85, b: 7.55, y: 290, yazi: "2", renk: "beyaz" },
+      { tip: "damga", t: 7.6, b: 8.3, y: 290, yazi: "1", renk: "beyaz" },
+      { tip: "damga", t: 8.35, b: 9.45, y: 290, yazi: "FIRLATMA!", renk: "sari" },
+      { tip: "damga", t: 9.6, b: 10.8, y: 290, yazi: "İNİŞ BAŞARILI", renk: "yesil" },
+    ],
+    ses: [{ t: 0.05, f: "bildirim", v: 0.4 }, { t: 2.6, f: "blip1" }, { t: 4.6, f: "blip2" }, { t: 6.1, f: "blip1" }, { t: 6.85, f: "blip1" }, { t: 7.6, f: "blip1" }, { t: 8.35, f: "whoosh_giris", v: 0.6 }, { t: 9.6, f: "basari", v: 0.45 }],
   },
 };
