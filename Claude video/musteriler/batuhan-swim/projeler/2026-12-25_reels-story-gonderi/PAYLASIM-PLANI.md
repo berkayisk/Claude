@@ -48,7 +48,7 @@ Suya yüzünü sokmak istemeyen çocukla işe bardaktan başlıyoruz. Pipetle su
 #yüzmedersi #çocukyüzme #ankarayüzme
 
 **6. Bardak testi**
-Ben 5,9 saniye. Öğrencim… neyse 😂
+Ben 5,8 saniye. Öğrencim… neyse 😂
 Evde dene, süreni yoruma yaz.
 #yüzme #yüzmedersi #ankara
 
