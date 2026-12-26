@@ -14,6 +14,9 @@ Veri: 5 yorum Reels'inde "+%270" 2,2. sn'de geldi → %72 geçme, 47 erişim; ü
 - Biyografi bağlantısı (@sifirdansatisa) BİLİNÇLİ: hesabın amacı oraya trafik çekmek (kullanıcı 2026-12-14). Değiştirmeyi önerme.
 - En iyi 3 Reels kullanıcı tarafından sabitlendi (2026-12-14).
 
+## ⚠ ZAMAN AŞIMI KURALI (2026-12-25 kopya paylaşım dersi)
+create_video_post zaman aşımına düşerse aynı isteği KÖRÜ KÖRÜNE TEKRAR GÖNDERME. Önce ~3 dk bekle, Windsor get_data (media_id, timestamp, media_caption; bugünün tarihi) ile bugün paylaşım var mı bak. Varsa o media id'yi kullan; yoksa ve en az 10 dk geçtiyse bir kez tekrar gönder. 25 Aralık'ta tekrar gönderim ikinci (kopya) Reels yarattı.
+
 ## YENİ CONTAINER
 Proje kopyalandıktan sonra `./araclar/reels_hazirla.sh projeler/<proje>` (fontlar, müzik mk-721, whoosh, torch/transformers/faster-whisper). download.pytorch.org kapalı; torch PyPI'den gelir.
 
