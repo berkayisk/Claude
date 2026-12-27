@@ -1,0 +1,49 @@
+{
+ "vo": [
+  {
+   "k": "n1",
+   "metin": "Reklam vermedi. Bir günde 215 bin tane sattı.",
+   "bas": 0.12,
+   "son": 3.836
+  },
+  {
+   "k": "n2",
+   "metin": "İşten çıkarılan bir mühendis, 2010'da Instant Pot'u çıkardı.",
+   "bas": 4.036,
+   "son": 7.384
+  },
+  {
+   "k": "n3",
+   "metin": "Amazon'daki her yorumu okudu ve ürünü yorumlara göre düzeltti.",
+   "bas": 7.484,
+   "son": 10.76
+  },
+  {
+   "k": "n4",
+   "metin": "Her gün bir satış sırrı için takip et.",
+   "bas": 10.96,
+   "son": 12.976
+  },
+  {
+   "k": "n5",
+   "metin": "İndirim gününde 24 bin sattı. Ertesi yıl tek günde 215 bin.",
+   "bas": 13.076,
+   "son": 17.721
+  },
+  {
+   "k": "n6",
+   "metin": "Ders: müşteri yorumu senin ücretsiz Ar-Ge ekibin.",
+   "bas": 17.921,
+   "son": 20.872
+  },
+  {
+   "k": "n7",
+   "metin": "Kötü yoruma ne yaparsın? A, gizle. B, ürünü düzelt. Yaz.",
+   "bas": 20.972,
+   "son": 24.633
+  }
+ ],
+ "bitis": 25.33,
+ "ses": "ses.wav",
+ "takipTik": 12.44
+}

@@ -357,7 +357,9 @@
    "karusel": null,
    "durum": "plan",
    "reels_eski": "Kargo süresi beklentisi ve satışa etkisi",
-   "karusel_eski": "Türkiye'nin yıllık satış takvimi"
+   "karusel_eski": "Türkiye'nin yıllık satış takvimi",
+   "proje": "projeler/2026-12-27_g27-prime",
+   "not2": "2026-12-27: ElevenLabs ödeme sorunu, VO yok; durum plan (18.00'de paylaşılmaz)."
   },
   {
    "gun": 28,
