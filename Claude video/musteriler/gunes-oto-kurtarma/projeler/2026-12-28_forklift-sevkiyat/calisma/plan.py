@@ -179,13 +179,13 @@ VIDEOLAR = {
     "sevkiyat": {
         "cekimler": [("IMG_TG1", 0.0, 1.85), ("IMG_TG3", 0.5, 6.85), ("IMG_TG3", 7.6, 8.95), ("IMG_TG1", 14.0, 16.15), ("IMG_TG1", 17.55, 19.3),
                      ("IMG_TG6", 0.0, 3.1, {"dogal": True, "ses": "IMG_TG6_ses.wav", "seviye": 1.0, "kelimeler": [("Mekândayız.", 0.21, 1.29)]}),
-                     ("IMG_TG4", 0.25, 2.35), ("IMG_TG8", 0.55, 2.6), ("IMG_TG8", 5.5, 7.45), ("IMG_TG7", 3.6, 12.0)],
+                     ("IMG_TG4", 0.25, 2.35), ("IMG_TG8", 0.55, 2.6), ("IMG_TG8", 5.5, 7.8), ("IMG_TG7", 3.6, 12.0)],
         "son_kuyruk": 0.6,
         "vurgu": ["tyson", "cuma", "25", "aralık", "son", "yükledik", "5", "tır", "dördüncü", "sonuncu", "başarıyla", "teslim", "dönüş"],
         "olaylar": lambda kz, ke, tl: [
             {"tip": "kanca", "anlik": True, "s": 0.0, "son": kz("günlerden") - 0.05, "satir1": "YARDIMCI ELEMAN: TYSON", "boyut": 78, "satir2": "işbaşı yapıyoruz"},
             {"tip": "kanca", "s": kz("günlerden"), "son": kz("5") - 0.05, "satir1": "YILIN SON CUMASI", "boyut": 84, "satir2": "forklift sevkiyatı"},
-            {"tip": "stat", "s": kz("5"), "son": kz("tyson", kz("indireceğiz")) - 0.05, "ust": "BUGÜN İNECEK", "deger": "5 TIR"},
+            {"tip": "stat", "s": kz("5", kz("yükledik")), "son": kz("tyson", kz("indireceğiz")) - 0.05, "ust": "BUGÜN İNECEK", "deger": "5 TIR"},
             {"tip": "stat", "s": kz("dördüncü"), "son": kz("sonuncu") - 0.05, "ust": "TIR", "deger": "4 / 5"},
             {"tip": "stat", "s": kz("sonuncu"), "son": kz("sevkiyatımız") - 0.05, "ust": "TIR", "deger": "5 / 5 ✓"},
             {"tip": "uyari", "renk": "sari", "s": kz("teslim"), "son": kz("herkese") - 0.05, "metin": "TESLİM EDİLDİ ✓", "boyut": 72},
@@ -193,8 +193,9 @@ VIDEOLAR = {
         ],
         "broll": lambda kz, ke, tl: [
             # ürün/kasa görünen anların üstü: kasasız forklift yakın planı ve boş dorse
+            {"dosya": "IMG_TG4_dikey.mp4", "bas": 8.0, "s": kz("dördüncü"), "son": kz("sonuncu")},
             {"dosya": "IMG_TG8_dikey.mp4", "bas": 7.9, "s": kz("sonuncu"), "son": kz("yarım")},
-            {"dosya": "IMG_TG4_dikey.mp4", "bas": 5.0, "s": kz("yarım"), "son": kz("sevkiyatımız")},
+            {"dosya": "IMG_TG4_dikey.mp4", "bas": 4.6, "s": kz("yarım"), "son": kz("sevkiyatımız")},
             # TG7'de arka planda askeri sandıklar görünmeden önce sanayiden çıkış görüntüsüne geç
             {"dosya": "IMG_TG3_dikey.mp4", "bas": 8.0, "s": kz("teslim") - 0.25, "son": tl},
         ],

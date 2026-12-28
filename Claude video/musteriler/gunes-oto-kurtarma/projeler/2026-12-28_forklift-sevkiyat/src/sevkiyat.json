@@ -1,0 +1,411 @@
+{
+ "parcalar": [
+  {
+   "src": "IMG_TG1_dikey.mp4",
+   "ses": "IMG_TG1_ses.wav",
+   "bas": 0.0,
+   "kare": 56,
+   "zoom": 1.0
+  },
+  {
+   "src": "IMG_TG3_dikey.mp4",
+   "ses": "IMG_TG3_ses.wav",
+   "bas": 0.5,
+   "kare": 63,
+   "zoom": 1.07
+  },
+  {
+   "src": "IMG_TG3_dikey.mp4",
+   "ses": "IMG_TG3_ses.wav",
+   "bas": 2.8333333333333335,
+   "kare": 121,
+   "zoom": 1.07
+  },
+  {
+   "src": "IMG_TG3_dikey.mp4",
+   "ses": "IMG_TG3_ses.wav",
+   "bas": 7.733333333333333,
+   "kare": 37,
+   "zoom": 1.0
+  },
+  {
+   "src": "IMG_TG1_dikey.mp4",
+   "ses": "IMG_TG1_ses.wav",
+   "bas": 14.133333333333333,
+   "kare": 61,
+   "zoom": 1.07
+  },
+  {
+   "src": "IMG_TG1_dikey.mp4",
+   "ses": "IMG_TG1_ses.wav",
+   "bas": 17.733333333333334,
+   "kare": 47,
+   "zoom": 1.0
+  },
+  {
+   "src": "IMG_TG6_dikey.mp4",
+   "ses": "IMG_TG6_ses.wav",
+   "bas": 0.0,
+   "kare": 93,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_TG4_dikey.mp4",
+   "ses": "IMG_TG4_ses.wav",
+   "bas": 0.23333333333333334,
+   "kare": 64,
+   "zoom": 1.0
+  },
+  {
+   "src": "IMG_TG8_dikey.mp4",
+   "ses": "IMG_TG8_ses.wav",
+   "bas": 0.9333333333333333,
+   "kare": 50,
+   "zoom": 1.07
+  },
+  {
+   "src": "IMG_TG8_dikey.mp4",
+   "ses": "IMG_TG8_ses.wav",
+   "bas": 5.5,
+   "kare": 64,
+   "zoom": 1.0
+  },
+  {
+   "src": "IMG_TG7_dikey.mp4",
+   "ses": "IMG_TG7_ses.wav",
+   "bas": 3.6,
+   "kare": 170,
+   "zoom": 1.07
+  },
+  {
+   "src": "IMG_TG7_dikey.mp4",
+   "ses": "IMG_TG7_ses.wav",
+   "bas": 10.066666666666666,
+   "kare": 76,
+   "zoom": 1.07
+  }
+ ],
+ "broll": [
+  {
+   "dosya": "IMG_TG4_dikey.mp4",
+   "bas": 8.0,
+   "s": 15.933333333333334,
+   "son": 18.066666666666666
+  },
+  {
+   "dosya": "IMG_TG8_dikey.mp4",
+   "bas": 7.9,
+   "s": 18.066666666666666,
+   "son": 19.733333333333334
+  },
+  {
+   "dosya": "IMG_TG4_dikey.mp4",
+   "bas": 4.6,
+   "s": 19.733333333333334,
+   "son": 21.866666666666667
+  },
+  {
+   "dosya": "IMG_TG3_dikey.mp4",
+   "bas": 8.0,
+   "s": 24.133333333333333,
+   "son": 30.066666666666666
+  }
+ ],
+ "altyazi": [
+  {
+   "w": "Yardımcı",
+   "s": 0.0,
+   "e": 0.36
+  },
+  {
+   "w": "elemanımız",
+   "s": 0.36,
+   "e": 0.86
+  },
+  {
+   "w": "Mike",
+   "s": 0.86,
+   "e": 1.32
+  },
+  {
+   "w": "Tyson.",
+   "s": 1.32,
+   "e": 1.66
+  },
+  {
+   "w": "Günlerden",
+   "s": 2.057,
+   "e": 2.937
+  },
+  {
+   "w": "cuma,",
+   "s": 2.937,
+   "e": 3.197
+  },
+  {
+   "w": "25",
+   "s": 3.967,
+   "e": 4.243
+  },
+  {
+   "w": "Aralık,",
+   "s": 4.243,
+   "e": 4.803
+  },
+  {
+   "w": "yılın",
+   "s": 5.503,
+   "e": 6.463
+  },
+  {
+   "w": "son",
+   "s": 6.463,
+   "e": 6.843
+  },
+  {
+   "w": "günlerini",
+   "s": 6.843,
+   "e": 7.283
+  },
+  {
+   "w": "yaşıyoruz,",
+   "s": 7.283,
+   "e": 7.763
+  },
+  {
+   "w": "makinemizi",
+   "s": 8.067,
+   "e": 8.547
+  },
+  {
+   "w": "yükledik,",
+   "s": 8.547,
+   "e": 9.027
+  },
+  {
+   "w": "5",
+   "s": 9.31,
+   "e": 9.43
+  },
+  {
+   "w": "adet",
+   "s": 9.43,
+   "e": 9.93
+  },
+  {
+   "w": "tır",
+   "s": 9.93,
+   "e": 10.51
+  },
+  {
+   "w": "indireceğiz,",
+   "s": 10.51,
+   "e": 11.11
+  },
+  {
+   "w": "Tyson",
+   "s": 11.283,
+   "e": 11.563
+  },
+  {
+   "w": "da",
+   "s": 11.563,
+   "e": 11.703
+  },
+  {
+   "w": "bizimle",
+   "s": 11.703,
+   "e": 11.983
+  },
+  {
+   "w": "gelmek",
+   "s": 11.983,
+   "e": 12.283
+  },
+  {
+   "w": "istiyor.",
+   "s": 12.283,
+   "e": 12.583
+  },
+  {
+   "w": "Mekândayız.",
+   "s": 13.043,
+   "e": 14.123
+  },
+  {
+   "w": "Dördüncü",
+   "s": 16.1,
+   "e": 16.94
+  },
+  {
+   "w": "tırımızı",
+   "s": 16.94,
+   "e": 17.26
+  },
+  {
+   "w": "indiriyoruz.",
+   "s": 17.26,
+   "e": 17.84
+  },
+  {
+   "w": "Sonuncu",
+   "s": 18.067,
+   "e": 18.593
+  },
+  {
+   "w": "tırımızı",
+   "s": 18.593,
+   "e": 18.933
+  },
+  {
+   "w": "indiriyoruz.",
+   "s": 18.933,
+   "e": 19.513
+  },
+  {
+   "w": "Yarım",
+   "s": 19.933,
+   "e": 20.533
+  },
+  {
+   "w": "saate",
+   "s": 20.533,
+   "e": 20.813
+  },
+  {
+   "w": "çıkış",
+   "s": 20.813,
+   "e": 21.093
+  },
+  {
+   "w": "yapacağız.",
+   "s": 21.093,
+   "e": 21.473
+  },
+  {
+   "w": "Sevkiyatımız",
+   "s": 22.057,
+   "e": 23.137
+  },
+  {
+   "w": "başarıyla",
+   "s": 23.137,
+   "e": 24.397
+  },
+  {
+   "w": "teslim",
+   "s": 24.397,
+   "e": 24.777
+  },
+  {
+   "w": "edildi,",
+   "s": 24.777,
+   "e": 25.197
+  },
+  {
+   "w": "dönüş",
+   "s": 25.627,
+   "e": 26.607
+  },
+  {
+   "w": "yolundayız.",
+   "s": 26.607,
+   "e": 27.347
+  },
+  {
+   "w": "Herkese",
+   "s": 27.533,
+   "e": 28.027
+  },
+  {
+   "w": "iyi",
+   "s": 28.027,
+   "e": 28.587
+  },
+  {
+   "w": "günler",
+   "s": 28.587,
+   "e": 28.927
+  },
+  {
+   "w": "dilerim.",
+   "s": 28.927,
+   "e": 29.287
+  }
+ ],
+ "olaylar": [
+  {
+   "tip": "kanca",
+   "anlik": true,
+   "s": 0.0,
+   "son": 2.007,
+   "satir1": "YARDIMCI ELEMAN: TYSON",
+   "boyut": 78,
+   "satir2": "işbaşı yapıyoruz"
+  },
+  {
+   "tip": "kanca",
+   "s": 2.057,
+   "son": 3.9170000000000003,
+   "satir1": "YILIN SON CUMASI",
+   "boyut": 84,
+   "satir2": "forklift sevkiyatı"
+  },
+  {
+   "tip": "stat",
+   "s": 9.31,
+   "son": 11.232999999999999,
+   "ust": "BUGÜN İNECEK",
+   "deger": "5 TIR"
+  },
+  {
+   "tip": "stat",
+   "s": 16.1,
+   "son": 18.017,
+   "ust": "TIR",
+   "deger": "4 / 5"
+  },
+  {
+   "tip": "stat",
+   "s": 18.067,
+   "son": 22.006999999999998,
+   "ust": "TIR",
+   "deger": "5 / 5 ✓"
+  },
+  {
+   "tip": "uyari",
+   "renk": "sari",
+   "s": 24.397,
+   "son": 27.483,
+   "metin": "TESLİM EDİLDİ ✓",
+   "boyut": 72
+  },
+  {
+   "tip": "kapanis",
+   "s": 29.337,
+   "son": 30.56666666666667,
+   "alt": "FORKLİFT · NAKLİYE · KURTARMA"
+  }
+ ],
+ "vurgu": [
+  "tyson",
+  "cuma",
+  "25",
+  "aralık",
+  "son",
+  "yükledik",
+  "5",
+  "tır",
+  "dördüncü",
+  "sonuncu",
+  "başarıyla",
+  "teslim",
+  "dönüş"
+ ],
+ "toplamKare": 902,
+ "karart": null,
+ "kartY": 1000,
+ "altyaziY": 1510,
+ "sfx": true
+}
