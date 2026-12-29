@@ -1,0 +1,626 @@
+{
+ "parcalar": [
+  {
+   "src": "IMG_M1_dikey.mp4",
+   "ses": "IMG_M1_ses.wav",
+   "bas": 0.0,
+   "kare": 116,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_M1_dikey.mp4",
+   "ses": "IMG_M1_ses.wav",
+   "bas": 4.7,
+   "kare": 145,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_M2_dikey.mp4",
+   "ses": "IMG_M2_ses.wav",
+   "bas": 0.0,
+   "kare": 102,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_M3_dikey.mp4",
+   "ses": "IMG_M3_ses.wav",
+   "bas": 0.0,
+   "kare": 58,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_M3_dikey.mp4",
+   "ses": "IMG_M3_ses.wav",
+   "bas": 2.8666666666666667,
+   "kare": 79,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_M4_dikey.mp4",
+   "ses": "IMG_M4_ses.wav",
+   "bas": 3.8,
+   "kare": 64,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_M9_dikey.mp4",
+   "ses": "IMG_M9_ses.wav",
+   "bas": 0.0,
+   "kare": 87,
+   "zoom": false,
+   "sesSeviye": 0.8
+  },
+  {
+   "src": "IMG_M8_dikey.mp4",
+   "ses": "IMG_M8_ses.wav",
+   "bas": 2.9,
+   "kare": 81,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_M11_dikey.mp4",
+   "ses": "IMG_M11_ses.wav",
+   "bas": 0.0,
+   "kare": 45,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_M12_dikey.mp4",
+   "ses": "IMG_M12_ses.wav",
+   "bas": 0.0,
+   "kare": 80,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_M13_dikey.mp4",
+   "ses": "IMG_M13_ses.wav",
+   "bas": 0.0,
+   "kare": 58,
+   "zoom": false,
+   "sesSeviye": 0.8
+  },
+  {
+   "src": "IMG_M14_dikey.mp4",
+   "ses": "IMG_M14_ses.wav",
+   "bas": 0.0,
+   "kare": 160,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_M15_dikey.mp4",
+   "ses": "IMG_M15_ses.wav",
+   "bas": 0.0,
+   "kare": 40,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_M15_dikey.mp4",
+   "ses": "IMG_M15_ses.wav",
+   "bas": 2.033333333333333,
+   "kare": 145,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_M16_dikey.mp4",
+   "ses": "IMG_M16_ses.wav",
+   "bas": 0.7,
+   "kare": 203,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_M16_dikey.mp4",
+   "ses": "IMG_M16_ses.wav",
+   "bas": 8.1,
+   "kare": 144,
+   "zoom": false,
+   "sesSeviye": 1.0
+  }
+ ],
+ "broll": [],
+ "altyazi": [
+  {
+   "w": "Bugün",
+   "s": 0.0,
+   "e": 0.44
+  },
+  {
+   "w": "neredeyiz?",
+   "s": 0.44,
+   "e": 1.12
+  },
+  {
+   "w": "Sincan,",
+   "s": 1.32,
+   "e": 2.04
+  },
+  {
+   "w": "Plevna",
+   "s": 2.44,
+   "e": 3.04
+  },
+  {
+   "w": "Mahallesi",
+   "s": 3.04,
+   "e": 3.5
+  },
+  {
+   "w": "'nde,",
+   "s": 3.5,
+   "e": 3.74
+  },
+  {
+   "w": "MACFit",
+   "s": 4.017,
+   "e": 4.597
+  },
+  {
+   "w": "spor",
+   "s": 4.757,
+   "e": 5.817
+  },
+  {
+   "w": "salonu,",
+   "s": 5.817,
+   "e": 6.277
+  },
+  {
+   "w": "merdiven",
+   "s": 6.437,
+   "e": 6.977
+  },
+  {
+   "w": "montajına",
+   "s": 6.977,
+   "e": 8.197
+  },
+  {
+   "w": "geldik.",
+   "s": 8.197,
+   "e": 8.517
+  },
+  {
+   "w": "Bugün",
+   "s": 8.7,
+   "e": 9.12
+  },
+  {
+   "w": "tedarikçi",
+   "s": 9.12,
+   "e": 9.72
+  },
+  {
+   "w": "arkadaşımız",
+   "s": 9.72,
+   "e": 10.52
+  },
+  {
+   "w": "Savaş",
+   "s": 10.52,
+   "e": 11.1
+  },
+  {
+   "w": "yardıma",
+   "s": 11.1,
+   "e": 11.46
+  },
+  {
+   "w": "geldi",
+   "s": 11.46,
+   "e": 11.66
+  },
+  {
+   "w": "bize.",
+   "s": 11.66,
+   "e": 11.9
+  },
+  {
+   "w": "Merdivenimizi",
+   "s": 12.15,
+   "e": 13.33
+  },
+  {
+   "w": "indirip",
+   "s": 13.33,
+   "e": 14.01
+  },
+  {
+   "w": "bu",
+   "s": 15.267,
+   "e": 15.407
+  },
+  {
+   "w": "kapıdan",
+   "s": 15.407,
+   "e": 15.767
+  },
+  {
+   "w": "içeri",
+   "s": 15.767,
+   "e": 16.027
+  },
+  {
+   "w": "sokacağız.",
+   "s": 16.027,
+   "e": 16.467
+  },
+  {
+   "w": "Zorlu",
+   "s": 16.847,
+   "e": 17.607
+  },
+  {
+   "w": "bir",
+   "s": 17.607,
+   "e": 17.727
+  },
+  {
+   "w": "süreç",
+   "s": 17.727,
+   "e": 18.087
+  },
+  {
+   "w": "bizi",
+   "s": 18.087,
+   "e": 18.227
+  },
+  {
+   "w": "bekliyor.",
+   "s": 18.227,
+   "e": 18.607
+  },
+  {
+   "w": "Malzemeleri",
+   "s": 21.89,
+   "e": 22.75
+  },
+  {
+   "w": "parça",
+   "s": 22.75,
+   "e": 23.03
+  },
+  {
+   "w": "parça",
+   "s": 23.03,
+   "e": 23.49
+  },
+  {
+   "w": "sokacağız",
+   "s": 23.49,
+   "e": 23.79
+  },
+  {
+   "w": "içeriye.",
+   "s": 23.79,
+   "e": 24.15
+  },
+  {
+   "w": "Apo",
+   "s": 24.4,
+   "e": 25.0
+  },
+  {
+   "w": "'cuğum",
+   "s": 25.0,
+   "e": 25.22
+  },
+  {
+   "w": "dengeliyor.",
+   "s": 25.22,
+   "e": 25.72
+  },
+  {
+   "w": "Asma",
+   "s": 25.9,
+   "e": 26.44
+  },
+  {
+   "w": "tavan",
+   "s": 26.44,
+   "e": 26.66
+  },
+  {
+   "w": "bizi",
+   "s": 26.66,
+   "e": 26.84
+  },
+  {
+   "w": "biraz",
+   "s": 26.84,
+   "e": 27.12
+  },
+  {
+   "w": "zorlayacak,",
+   "s": 27.12,
+   "e": 27.74
+  },
+  {
+   "w": "kaldırılacak.",
+   "s": 27.86,
+   "e": 28.36
+  },
+  {
+   "w": "Yükseklik",
+   "s": 30.5,
+   "e": 30.92
+  },
+  {
+   "w": "kurtarmadığı",
+   "s": 30.92,
+   "e": 31.56
+  },
+  {
+   "w": "için",
+   "s": 31.56,
+   "e": 31.84
+  },
+  {
+   "w": "forkliftimizin",
+   "s": 31.84,
+   "e": 33.84
+  },
+  {
+   "w": "ön",
+   "s": 34.0,
+   "e": 34.58
+  },
+  {
+   "w": "korumasını",
+   "s": 34.58,
+   "e": 35.22
+  },
+  {
+   "w": "söktük,",
+   "s": 35.22,
+   "e": 35.7
+  },
+  {
+   "w": "Derin",
+   "s": 35.833,
+   "e": 36.173
+  },
+  {
+   "w": "hesaplar",
+   "s": 36.173,
+   "e": 36.593
+  },
+  {
+   "w": "yapılıyor.",
+   "s": 36.593,
+   "e": 37.073
+  },
+  {
+   "w": "Projeler",
+   "s": 37.283,
+   "e": 38.103
+  },
+  {
+   "w": "çiziliyor.",
+   "s": 38.103,
+   "e": 38.503
+  },
+  {
+   "w": "Apo",
+   "s": 39.323,
+   "e": 39.903
+  },
+  {
+   "w": "'cum",
+   "s": 39.903,
+   "e": 40.023
+  },
+  {
+   "w": "inşallah",
+   "s": 40.023,
+   "e": 40.263
+  },
+  {
+   "w": "bugün",
+   "s": 40.263,
+   "e": 40.603
+  },
+  {
+   "w": "montajı",
+   "s": 40.603,
+   "e": 41.423
+  },
+  {
+   "w": "bitirecek.",
+   "s": 41.423,
+   "e": 41.803
+  },
+  {
+   "w": "Montajımızın",
+   "s": 42.15,
+   "e": 43.35
+  },
+  {
+   "w": "sonuna",
+   "s": 43.35,
+   "e": 44.07
+  },
+  {
+   "w": "geldik.",
+   "s": 44.07,
+   "e": 44.51
+  },
+  {
+   "w": "Biraz",
+   "s": 44.67,
+   "e": 45.19
+  },
+  {
+   "w": "daha",
+   "s": 45.19,
+   "e": 45.33
+  },
+  {
+   "w": "makinemizi",
+   "s": 45.33,
+   "e": 45.83
+  },
+  {
+   "w": "toplayıp",
+   "s": 45.83,
+   "e": 46.37
+  },
+  {
+   "w": "iş",
+   "s": 46.5,
+   "e": 47.42
+  },
+  {
+   "w": "yerimize",
+   "s": 47.42,
+   "e": 47.74
+  },
+  {
+   "w": "doğru",
+   "s": 47.74,
+   "e": 47.96
+  },
+  {
+   "w": "yola",
+   "s": 47.96,
+   "e": 48.16
+  },
+  {
+   "w": "çıkacağız.",
+   "s": 48.16,
+   "e": 48.62
+  },
+  {
+   "w": "MACFit",
+   "s": 48.927,
+   "e": 49.347
+  },
+  {
+   "w": "ailesine",
+   "s": 49.347,
+   "e": 50.047
+  },
+  {
+   "w": "yeni",
+   "s": 50.107,
+   "e": 51.167
+  },
+  {
+   "w": "merdivenleri",
+   "s": 51.167,
+   "e": 51.707
+  },
+  {
+   "w": "hayırlı",
+   "s": 51.707,
+   "e": 52.427
+  },
+  {
+   "w": "uğurlu",
+   "s": 52.427,
+   "e": 52.527
+  },
+  {
+   "w": "olsun.",
+   "s": 52.527,
+   "e": 52.747
+  }
+ ],
+ "olaylar": [
+  {
+   "tip": "kanca",
+   "anlik": true,
+   "s": 0.0,
+   "son": 8.649999999999999,
+   "satir1": "MERDİVEN MONTAJI",
+   "boyut": 86,
+   "satir2": "spor salonuna forkliftle"
+  },
+  {
+   "tip": "liste",
+   "isaret": "sayi",
+   "baslik": "BUGÜNKÜ İŞ",
+   "s": 12.1,
+   "son": 21.84,
+   "ogeler": [
+    [
+     "Merdiveni indir",
+     13.33
+    ],
+    [
+     "Kapıdan içeri sok",
+     15.407
+    ],
+    [
+     "Montaja destek",
+     16.847
+    ]
+   ]
+  },
+  {
+   "tip": "uyari",
+   "s": 25.9,
+   "son": 30.45,
+   "metin": "ASMA TAVAN!",
+   "boyut": 76
+  },
+  {
+   "tip": "uyari",
+   "renk": "sari",
+   "s": 34.0,
+   "son": 35.783,
+   "metin": "ÖN KORUMA SÖKÜLDÜ",
+   "boyut": 60
+  },
+  {
+   "tip": "stat",
+   "s": 43.35,
+   "son": 48.877,
+   "ust": "MONTAJ",
+   "deger": "TAMAM ✓"
+  },
+  {
+   "tip": "kapanis",
+   "s": 52.797,
+   "son": 54.06666666666668,
+   "alt": "FORKLİFT · NAKLİYE · KURTARMA"
+  }
+ ],
+ "vurgu": [
+  "sincan",
+  "plevna",
+  "macfit",
+  "merdiven",
+  "montajına",
+  "savaş",
+  "kapıdan",
+  "zorlu",
+  "parça",
+  "dengeliyor",
+  "asma",
+  "tavan",
+  "yükseklik",
+  "korumasını",
+  "söktük",
+  "hesaplar",
+  "montajı",
+  "sonuna",
+  "hayırlı"
+ ],
+ "toplamKare": 1607,
+ "karart": null,
+ "kartY": 1000,
+ "altyaziY": 1510,
+ "sfx": true
+}
