@@ -12,6 +12,7 @@ DUZELT = {"arkadaşlarımızla": "arkadaşımız", "savaş": "Savaş", "karşı"
           "hizmit": "hizmet", "çağılmalısınız.": "çağırmalısınız.", "sağlamalısınız": "sağlamalısınız.", "mukavvetini": "mukavemetini", "Zorluk": "Zorlu", "hız": "kış", "baya": "bayağı", "sekman": "segman", "olabiliyoruz.": "olabiliyor.", "havallarda": "havalarda", "aminom": "***", "arzalandığı": "arızalandığı", "tamurumuzun": "tamburumuzun", "Onurumuz": "Onur'umuz", "ediyoruz.": "ediyor.", "sürat": "Sürat", "kargoya": "Kargo'ya", "Berkaycığımla": "Berkay'cığımla", "lobet": "lowbed", "çepçe": "kepçe", "eskavetör": "ekskavatör", "Kurtarıcı": "Kurtarıcı"}
 # Whisper'ın yanlış hizaladığı kelimeler (ikinci geçişten): (çekim, yanlış kelime başı) -> doğru (w, s, e)
 YAMA = {
+    "IMG_M6": {0.34: ("Apo'cum", 0.34, 0.9), 0.98: ("halatları", 0.98, 1.5)},
     "IMG_TRAFO": {29.62: ("görevi", 29.62, 30.02), 29.86: None},
     "IMG_7507": {0.82: ("Kurtarıcı", 0.02, 0.8), 1.5: ("ücretleri", 0.8, 2.0), 16.11: None, 16.33: None, 15.43: ("Kurtarıcı", 15.66, 16.10), 9.24: ("ki.", 9.22, 9.38), "ek": [("ücretleri", 16.10, 16.52)]},
     "IMG_7512": {0.0: ("Tırınız,", 1.08, 1.45)},
@@ -175,12 +176,12 @@ def yap(vid):
     print("  " + " ".join(w["w"] for w in altyazi))
 
 # ---------------- Videolar ----------------
-CEK = [("IMG_M1", 0.0, 3.85, {"tam": True}), ("IMG_M1", 4.7, 9.55, {"tam": True}), ("IMG_M2", 0.0, 3.4, {"tam": True}), ("IMG_M3", 0.0, 1.95, {"tam": True}), ("IMG_M3", 2.85, 5.5, {"tam": True}), ("IMG_M4", 3.8, 5.95, {"tam": True}),
+CEK = [("IMG_M1", 0.0, 3.85, {"tam": True}), ("IMG_M1", 4.7, 9.55, {"tam": True}), ("IMG_M2", 0.0, 3.4, {"tam": True}), ("IMG_M6", 0.15, 2.15, {"tam": True}), ("IMG_M3", 0.0, 1.95, {"tam": True}), ("IMG_M3", 2.85, 5.5, {"tam": True}), ("IMG_M4", 3.8, 5.95, {"tam": True}),
        ("IMG_M9", 0.0, 2.9, {"dogal": True, "ses": "IMG_M9_ses.wav", "seviye": 0.8}),
        ("IMG_M8", 2.9, 5.6, {"tam": True}), ("IMG_M11", 0.0, 1.5, {"tam": True}), ("IMG_M12", 0.0, 2.65, {"tam": True}),
        ("IMG_M13", 0.0, 1.95, {"dogal": True, "ses": "IMG_M13_ses.wav", "seviye": 0.8}),
        ("IMG_M14", 0.0, 5.35, {"tam": True}), ("IMG_M15", 0.0, 1.35, {"tam": True}), ("IMG_M15", 2.05, 6.85, {"tam": True}), ("IMG_M16", 0.7, 7.45, {"tam": True}), ("IMG_M16", 8.1, 12.3, {"tam": True})]
-VURGU = ["sincan", "plevna", "macfit", "merdiven", "montajına", "savaş", "kapıdan", "zorlu", "parça", "dengeliyor", "asma", "tavan", "yükseklik", "korumasını", "söktük", "hesaplar", "montajı", "sonuna", "hayırlı"]
+VURGU = ["halatları", "sincan", "plevna", "macfit", "merdiven", "montajına", "savaş", "kapıdan", "zorlu", "parça", "dengeliyor", "asma", "tavan", "yükseklik", "korumasını", "söktük", "hesaplar", "montajı", "sonuna", "hayırlı"]
 VIDEOLAR = {
     # Sincan'da spor salonuna çelik merdiven montajı. Anlatıcı kamera arkasında (tek ses). M7 (Savaş'ın kabin selfie'si, "burayı sansürleyelim") kullanılmadı.
     "merdiven-kartli": {
