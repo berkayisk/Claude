@@ -183,7 +183,7 @@ CEK = [("IMG_M1", 0.0, 3.85, {"tam": True}), ("IMG_M1", 4.7, 9.55, {"tam": True}
 VURGU = ["sincan", "plevna", "macfit", "merdiven", "montajına", "savaş", "kapıdan", "zorlu", "parça", "dengeliyor", "asma", "tavan", "yükseklik", "korumasını", "söktük", "hesaplar", "montajı", "sonuna", "hayırlı"]
 VIDEOLAR = {
     # Sincan'da spor salonuna çelik merdiven montajı. Anlatıcı kamera arkasında (tek ses). M7 (Savaş'ın kabin selfie'si, "burayı sansürleyelim") kullanılmadı.
-    "merdiven_kartli": {
+    "merdiven-kartli": {
         "cekimler": CEK, "son_kuyruk": 0.6, "vurgu": VURGU,
         "olaylar": lambda kz, ke, tl: [
             {"tip": "kanca", "anlik": True, "s": 0.0, "son": kz("bugün", kz("geldik")) - 0.05, "satir1": "MERDİVEN MONTAJI", "boyut": 86, "satir2": "spor salonuna forkliftle"},
@@ -196,7 +196,7 @@ VIDEOLAR = {
         ],
         "broll": lambda kz, ke, tl: [],
     },
-    "merdiven_kartsiz": {
+    "merdiven-kartsiz": {
         "cekimler": CEK, "son_kuyruk": 0.6, "vurgu": VURGU, "sfx": False,
         "olaylar": lambda kz, ke, tl: [
             {"tip": "kapanis", "s": ke("olsun") + 0.05, "son": tl + 0.5, "alt": "FORKLİFT · NAKLİYE · KURTARMA"},
