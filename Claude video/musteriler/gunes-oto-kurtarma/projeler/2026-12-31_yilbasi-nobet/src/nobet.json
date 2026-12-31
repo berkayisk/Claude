@@ -2,7 +2,7 @@
  "parcalar": [
   {
    "src": "IMG_N1_dikey.mp4",
-   "ses": "IMG_N1_ses.wav",
+   "ses": "IMG_N1_ses_bip.wav",
    "bas": 0.0,
    "kare": 298,
    "zoom": false,
@@ -71,9 +71,9 @@
    "e": 6.15
   },
   {
-   "w": "Rakı",
-   "s": 6.39,
-   "e": 6.81
+   "w": "***",
+   "s": 6.45,
+   "e": 6.79
   },
   {
    "w": "döküldü.",
@@ -307,6 +307,14 @@
    "son": 4.6,
    "metin": "TELEFON DÜŞTÜ!",
    "boyut": 78
+  },
+  {
+   "tip": "uyari",
+   "s": 6.45,
+   "son": 7.3,
+   "metin": "BİİİP",
+   "boyut": 70,
+   "top": 1150
   },
   {
    "tip": "uyari",

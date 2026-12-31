@@ -12,6 +12,7 @@ DUZELT = {"Mektan": "Mekândan", "5000.": "5.000.", "Alkollüyken": "Alkollüyke
           "hizmit": "hizmet", "çağılmalısınız.": "çağırmalısınız.", "sağlamalısınız": "sağlamalısınız.", "mukavvetini": "mukavemetini", "Zorluk": "Zorlu", "hız": "kış", "baya": "bayağı", "sekman": "segman", "olabiliyoruz.": "olabiliyor.", "havallarda": "havalarda", "aminom": "***", "arzalandığı": "arızalandığı", "tamurumuzun": "tamburumuzun", "Onurumuz": "Onur'umuz", "ediyoruz.": "ediyor.", "sürat": "Sürat", "kargoya": "Kargo'ya", "Berkaycığımla": "Berkay'cığımla", "lobet": "lowbed", "çepçe": "kepçe", "eskavetör": "ekskavatör", "Kurtarıcı": "Kurtarıcı"}
 # Whisper'ın yanlış hizaladığı kelimeler (ikinci geçişten): (çekim, yanlış kelime başı) -> doğru (w, s, e)
 YAMA = {
+    "IMG_N1": {6.39: ("***", 6.45, 6.79)},
     "IMG_N2": {13.98: ("20.000.", 13.98, 14.52), 14.32: None},
     "IMG_Y1": {0.0: None},
     "IMG_M6": {0.34: ("Apo'cum", 0.34, 0.9), 0.98: ("halatları", 0.98, 1.5)},
@@ -184,13 +185,14 @@ def yap(vid):
     print("  " + " ".join(w["w"] for w in altyazi))
 
 # ---------------- Videolar ----------------
-CEK = [("IMG_N1", 0.0, 9.95, {"tam": True}),            # hatalı ilk çekim: telefon düşer, "rakı döküldü… ziyan oldu" (kesilmez)
+CEK = [("IMG_N1", 0.0, 9.95, {"tam": True, "ses": "IMG_N1_ses_bip.wav"}),   # "rakı" bip            # hatalı ilk çekim: telefon düşer, "rakı döküldü… ziyan oldu" (kesilmez)
        ("IMG_N2", 0.3, 26.9)]
 VURGU = ["2027", "sağlık,", "mutluluk", "huzur", "nöbetteyiz.", "5.000.", "20.000.", "alkollüyken", "arayın.", "mutlu", "seneler"]
 def OLAY(kz, ke, tl):
     return [
         {"tip": "kanca", "anlik": True, "s": 0.0, "son": kz("2027") - 0.05, "satir1": "KAMERA ARKASI", "boyut": 86, "satir2": "yılbaşı mesajı, 1. deneme"},
         {"tip": "uyari", "s": 2.45, "son": 4.6, "metin": "TELEFON DÜŞTÜ!", "boyut": 78},
+        {"tip": "uyari", "s": 6.45, "son": 7.3, "metin": "BİİİP", "boyut": 70, "top": 1150},
         {"tip": "uyari", "renk": "sari", "s": kz("2027"), "son": kz("2027") + 1.6, "metin": "2. DENEME ✓", "boyut": 70, "top": 1150},
         {"tip": "kanca", "s": kz("bu"), "son": kz("mekândan") - 0.05, "satir1": "BU GECE NÖBETTEYİZ", "boyut": 80, "satir2": "yılbaşı gecesi 7/24"},
         {"tip": "liste", "baslik": "YILBAŞI TARİFESİ", "s": kz("mekândan") - 0.05, "son": kz("alkollüyken") - 0.05, "boyut": 50, "top": 1150, "ogeler": [
