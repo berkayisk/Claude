@@ -208,7 +208,7 @@ def OLAY(kartli, sakal=True):
             o += [
                 {"tip": "kanca", "anlik": True, "s": 0.0, "son": kz("bugün", kz("duruyor")) - 0.05, "satir1": "YILIN SON İŞİ", "satir2": "trafolar yerine oturuyor"},
                 {"tip": "stat", "s": kz("yerleştiriyoruz"), "son": kz("ikincinin") - 0.05, "ust": "TRAFO", "deger": "1. ✓"},
-                {"tip": "kanca", "s": kz("yerleştirdik"), "son": ke("üzere") + 0.05, "top": 900, "satir1": "MUTLU YILLAR", "boyut": 100, "satir2": "2027 de bol işli olsun"},
+                {"tip": "kanca", "s": kz("yerleştirdik"), "son": ke("üzere") + 0.05, "top": 900, "satir1": "MUTLU YILLAR", "boyut": 100, "satir2": "2027'de bol bereketli işleriniz olsun"},
             ]
         return o
     return f
