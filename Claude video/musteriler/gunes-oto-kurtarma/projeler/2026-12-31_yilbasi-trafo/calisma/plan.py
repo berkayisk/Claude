@@ -187,7 +187,7 @@ CEK = [("IMG_Y13", 0.0, 1.35, {"tam": True}), ("IMG_Y13", 2.25, 5.0, {"tam": Tru
        ("IMG_Y12", 0.0, 2.35, {"tam": True}),
        ("IMG_Y10", 0.0, 2.45, {"dogal": True, "ses": "IMG_Y10_ses.wav", "seviye": 1.0,
                                "kelimeler": [("Özgür", 0.05, 0.4), ("abi,", 0.4, 0.75), ("ben", 0.75, 1.1), ("çözdüm!", 1.1, 2.4)]}),
-       ("IMG_Y13", 7.3, 13.3, {"dogal": True, "ses": "sessiz.wav", "seviye": 0.0}),   # DONDURMA (üstünü "noel" kaplar)
+       ("IMG_Y13", 7.3, 9.3, {"dogal": True, "ses": "sessiz.wav", "seviye": 0.0}),   # DONDURMA (üstünü "noel" kaplar)
        ("IMG_Y12", 4.8, 9.35, {"tam": True}),
        ("IMG_Y4", 0.0, 4.4, {"dogal": True, "ses": "IMG_Y4_ses.wav", "seviye": 0.5}),
        ("IMG_Y11", 1.45, 4.6, {"tam": True}),
@@ -199,9 +199,9 @@ def OLAY(kartli, sakal=True):
     def f(kz, ke, tl):
         d0 = kz("çözdüm!") + 1.35   # donma başlangıcı = Y10 parçasının sonu
         o = [
-            {"tip": "noel", "s": d0, "son": d0 + 6.0, "gorsel": "ozgur_dondur.png", "zoom": 1.3, "ox": 0.667, "oy": 0.47,
+            {"tip": "noel", "s": d0, "son": d0 + 2.0, "gorsel": "ozgur_dondur.png", "zoom": 1.15, "ox": 0.667, "oy": 0.47,
               "sapka": {"x": 705, "y": 632, "w": 520, "rot": -21}, "sakal": {"x": 755, "y": 846, "w": 450, "rot": -18} if sakal else None,
-              "hohoho": d0 + 3.0, "metin": "NOEL ÖZGÜR ABİ", "yaziY": 1500},
+              "hohoho": d0 + 0.5, "metin": "NOEL ÖZGÜR ABİ", "yaziY": 1500},
             {"tip": "kapanis", "s": ke("üzere") + 0.05, "son": tl + 0.5, "alt": "MUTLU YILLAR · 2027"},
         ]
         if kartli:
