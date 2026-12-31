@@ -1,0 +1,391 @@
+{
+ "parcalar": [
+  {
+   "src": "IMG_N1_dikey.mp4",
+   "ses": "IMG_N1_ses.wav",
+   "bas": 0.0,
+   "kare": 298,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_N2_dikey.mp4",
+   "ses": "IMG_N2_ses.wav",
+   "bas": 0.6666666666666666,
+   "kare": 173,
+   "zoom": 1.07
+  },
+  {
+   "src": "IMG_N2_dikey.mp4",
+   "ses": "IMG_N2_ses.wav",
+   "bas": 7.0,
+   "kare": 67,
+   "zoom": 1.07
+  },
+  {
+   "src": "IMG_N2_dikey.mp4",
+   "ses": "IMG_N2_ses.wav",
+   "bas": 9.7,
+   "kare": 68,
+   "zoom": 1.07
+  },
+  {
+   "src": "IMG_N2_dikey.mp4",
+   "ses": "IMG_N2_ses.wav",
+   "bas": 12.9,
+   "kare": 64,
+   "zoom": 1.07
+  },
+  {
+   "src": "IMG_N2_dikey.mp4",
+   "ses": "IMG_N2_ses.wav",
+   "bas": 15.9,
+   "kare": 49,
+   "zoom": 1.07
+  },
+  {
+   "src": "IMG_N2_dikey.mp4",
+   "ses": "IMG_N2_ses.wav",
+   "bas": 19.033333333333335,
+   "kare": 123,
+   "zoom": 1.07
+  },
+  {
+   "src": "IMG_N2_dikey.mp4",
+   "ses": "IMG_N2_ses.wav",
+   "bas": 23.8,
+   "kare": 110,
+   "zoom": 1.07
+  }
+ ],
+ "broll": [],
+ "altyazi": [
+  {
+   "w": "Anlat.",
+   "s": 0.0,
+   "e": 0.58
+  },
+  {
+   "w": "Anlatamadı.",
+   "s": 5.57,
+   "e": 6.15
+  },
+  {
+   "w": "Rakı",
+   "s": 6.39,
+   "e": 6.81
+  },
+  {
+   "w": "döküldü.",
+   "s": 6.81,
+   "e": 7.27
+  },
+  {
+   "w": "Bir",
+   "s": 7.53,
+   "e": 7.63
+  },
+  {
+   "w": "yudum",
+   "s": 7.63,
+   "e": 7.93
+  },
+  {
+   "w": "vardı,",
+   "s": 7.93,
+   "e": 8.17
+  },
+  {
+   "w": "gitti.",
+   "s": 8.29,
+   "e": 8.57
+  },
+  {
+   "w": "Ziyan",
+   "s": 9.03,
+   "e": 9.49
+  },
+  {
+   "w": "oldu.",
+   "s": 9.49,
+   "e": 9.69
+  },
+  {
+   "w": "2027",
+   "s": 10.167,
+   "e": 11.047
+  },
+  {
+   "w": "herkese",
+   "s": 11.047,
+   "e": 11.707
+  },
+  {
+   "w": "sağlık,",
+   "s": 11.707,
+   "e": 12.187
+  },
+  {
+   "w": "mutluluk",
+   "s": 12.307,
+   "e": 12.667
+  },
+  {
+   "w": "ve",
+   "s": 12.667,
+   "e": 12.767
+  },
+  {
+   "w": "huzur",
+   "s": 12.767,
+   "e": 13.027
+  },
+  {
+   "w": "getirsin.",
+   "s": 13.027,
+   "e": 13.307
+  },
+  {
+   "w": "Bu",
+   "s": 13.807,
+   "e": 14.387
+  },
+  {
+   "w": "gece",
+   "s": 14.387,
+   "e": 14.627
+  },
+  {
+   "w": "nöbetteyiz.",
+   "s": 14.627,
+   "e": 15.527
+  },
+  {
+   "w": "Mekândan",
+   "s": 15.82,
+   "e": 16.7
+  },
+  {
+   "w": "mekâna",
+   "s": 16.7,
+   "e": 17.12
+  },
+  {
+   "w": "5.000.",
+   "s": 17.12,
+   "e": 17.66
+  },
+  {
+   "w": "Mekândan",
+   "s": 17.933,
+   "e": 18.793
+  },
+  {
+   "w": "eve",
+   "s": 18.793,
+   "e": 19.173
+  },
+  {
+   "w": "5.000.",
+   "s": 19.173,
+   "e": 19.893
+  },
+  {
+   "w": "Tüm",
+   "s": 20.28,
+   "e": 20.46
+  },
+  {
+   "w": "Ankara",
+   "s": 20.46,
+   "e": 20.94
+  },
+  {
+   "w": "turu",
+   "s": 20.94,
+   "e": 21.28
+  },
+  {
+   "w": "20.000.",
+   "s": 21.28,
+   "e": 21.82
+  },
+  {
+   "w": "Alkollüyken",
+   "s": 22.333,
+   "e": 22.973
+  },
+  {
+   "w": "araç",
+   "s": 22.973,
+   "e": 23.233
+  },
+  {
+   "w": "kullanmayın.",
+   "s": 23.233,
+   "e": 23.753
+  },
+  {
+   "w": "Beni",
+   "s": 23.967,
+   "e": 24.083
+  },
+  {
+   "w": "arayın.",
+   "s": 24.083,
+   "e": 24.523
+  },
+  {
+   "w": "Şuraya",
+   "s": 24.883,
+   "e": 25.163
+  },
+  {
+   "w": "numarayı",
+   "s": 25.163,
+   "e": 25.523
+  },
+  {
+   "w": "bırakıyorum.",
+   "s": 25.523,
+   "e": 25.963
+  },
+  {
+   "w": "Nöbetteyiz",
+   "s": 26.423,
+   "e": 27.303
+  },
+  {
+   "w": "arkadaşlar.",
+   "s": 27.303,
+   "e": 27.643
+  },
+  {
+   "w": "Herkese",
+   "s": 28.067,
+   "e": 28.477
+  },
+  {
+   "w": "mutlu",
+   "s": 28.477,
+   "e": 29.057
+  },
+  {
+   "w": "seneler",
+   "s": 29.057,
+   "e": 29.437
+  },
+  {
+   "w": "diliyorum.",
+   "s": 29.437,
+   "e": 29.757
+  },
+  {
+   "w": "Görüşmek",
+   "s": 29.997,
+   "e": 30.597
+  },
+  {
+   "w": "üzere.",
+   "s": 30.597,
+   "e": 30.877
+  }
+ ],
+ "olaylar": [
+  {
+   "tip": "kanca",
+   "anlik": true,
+   "s": 0.0,
+   "son": 10.116999999999999,
+   "satir1": "KAMERA ARKASI",
+   "boyut": 86,
+   "satir2": "yılbaşı mesajı, 1. deneme"
+  },
+  {
+   "tip": "uyari",
+   "s": 2.45,
+   "son": 4.6,
+   "metin": "TELEFON DÜŞTÜ!",
+   "boyut": 78
+  },
+  {
+   "tip": "uyari",
+   "renk": "sari",
+   "s": 10.167,
+   "son": 11.767,
+   "metin": "2. DENEME ✓",
+   "boyut": 70,
+   "top": 1150
+  },
+  {
+   "tip": "kanca",
+   "s": 13.807,
+   "son": 15.77,
+   "satir1": "BU GECE NÖBETTEYİZ",
+   "boyut": 80,
+   "satir2": "yılbaşı gecesi 7/24"
+  },
+  {
+   "tip": "liste",
+   "baslik": "YILBAŞI TARİFESİ",
+   "s": 15.77,
+   "son": 22.282999999999998,
+   "boyut": 50,
+   "top": 1150,
+   "ogeler": [
+    [
+     "Mekândan mekâna 5.000 TL",
+     16.7
+    ],
+    [
+     "Mekândan eve 5.000 TL",
+     18.793
+    ],
+    [
+     "Tüm Ankara turu 20.000 TL",
+     20.28
+    ]
+   ]
+  },
+  {
+   "tip": "uyari",
+   "s": 22.333,
+   "son": 23.916999999999998,
+   "metin": "ALKOLLÜYKEN ARAÇ KULLANMAYIN",
+   "boyut": 50,
+   "top": 1230
+  },
+  {
+   "tip": "numara",
+   "s": 25.032999999999998,
+   "son": 28.017,
+   "top": 270,
+   "left": 120
+  },
+  {
+   "tip": "kapanis",
+   "s": 30.927,
+   "son": 32.233333333333334,
+   "alt": "MUTLU YILLAR · 2027"
+  }
+ ],
+ "vurgu": [
+  "2027",
+  "sağlık,",
+  "mutluluk",
+  "huzur",
+  "nöbetteyiz.",
+  "5.000.",
+  "20.000.",
+  "alkollüyken",
+  "arayın.",
+  "mutlu",
+  "seneler"
+ ],
+ "toplamKare": 952,
+ "karart": null,
+ "kartY": 1000,
+ "altyaziY": 1510,
+ "sfx": true,
+ "kar": true
+}
