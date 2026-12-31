@@ -5,3 +5,6 @@
 - "Ho ho ho": piper-tts en_US-ryan-high + pitch düşürme (asetrate 0.78), bas, eko.
 - Kar yağışı tüm videoda (v.kar). Sonda "MUTLU YILLAR – 2027 de bol işli olsun" + kapanış "MUTLU YILLAR · 2027".
 - İki ses: yilbasi-hafif (afftdn nr5, çok hafif) ve yilbasi-ham (sadece loudnorm).
+- Şapka/sakal yerleşimi: baş ~20° yatık; mediapipe noktaları bu alt açılı karede ~30 px kaydığı için konumlar karede elle ölçüldü
+  (şapka 705,632 rot -21 w520; sakal 755,846 rot -18 w450). Kullanıcı yuvarlak "çizgi film" sakalı beğenmedi → telli, ağız boşluklu sakal;
+  çene altına tutam ekli hali de beğenilmedi, yanak tutamlı hali kaldı. Sakalsız yedek: yilbasi-sakalsiz.
