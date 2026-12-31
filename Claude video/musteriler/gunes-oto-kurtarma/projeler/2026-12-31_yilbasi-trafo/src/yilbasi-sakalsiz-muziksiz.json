@@ -1,0 +1,431 @@
+{
+ "parcalar": [
+  {
+   "src": "IMG_Y13_dikey.mp4",
+   "ses": "IMG_Y13_ses.wav",
+   "bas": 0.0,
+   "kare": 40,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_Y13_dikey.mp4",
+   "ses": "IMG_Y13_ses.wav",
+   "bas": 2.2666666666666666,
+   "kare": 82,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_Y13_dikey.mp4",
+   "ses": "IMG_Y13_ses.wav",
+   "bas": 5.466666666666667,
+   "kare": 52,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_Y12_dikey.mp4",
+   "ses": "IMG_Y12_ses.wav",
+   "bas": 0.0,
+   "kare": 70,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_Y10_dikey.mp4",
+   "ses": "IMG_Y10_ses.wav",
+   "bas": 0.0,
+   "kare": 74,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_Y13_dikey.mp4",
+   "ses": "sessiz.wav",
+   "bas": 7.3,
+   "kare": 60,
+   "zoom": false,
+   "sesSeviye": 0.0
+  },
+  {
+   "src": "IMG_Y12_dikey.mp4",
+   "ses": "IMG_Y12_ses.wav",
+   "bas": 4.8,
+   "kare": 136,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_Y4_dikey.mp4",
+   "ses": "IMG_Y4_ses.wav",
+   "bas": 0.0,
+   "kare": 132,
+   "zoom": false,
+   "sesSeviye": 0.5
+  },
+  {
+   "src": "IMG_Y11_dikey.mp4",
+   "ses": "IMG_Y11_ses.wav",
+   "bas": 1.4666666666666666,
+   "kare": 94,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_Y9_dikey.mp4",
+   "ses": "IMG_Y9_ses.wav",
+   "bas": 0.0,
+   "kare": 50,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_Y9_dikey.mp4",
+   "ses": "IMG_Y9_ses.wav",
+   "bas": 3.6,
+   "kare": 63,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_Y8_dikey.mp4",
+   "ses": "IMG_Y8_ses.wav",
+   "bas": 0.0,
+   "kare": 138,
+   "zoom": false,
+   "sesSeviye": 0.5
+  },
+  {
+   "src": "IMG_Y1_dikey.mp4",
+   "ses": "IMG_Y1_ses.wav",
+   "bas": 0.0,
+   "kare": 64,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_Y1_dikey.mp4",
+   "ses": "IMG_Y1_ses.wav",
+   "bas": 3.066666666666667,
+   "kare": 104,
+   "zoom": false,
+   "sesSeviye": 1.0
+  }
+ ],
+ "broll": [],
+ "altyazi": [
+  {
+   "w": "Trafolarımız",
+   "s": 0.0,
+   "e": 0.6
+  },
+  {
+   "w": "burada",
+   "s": 0.6,
+   "e": 0.84
+  },
+  {
+   "w": "duruyor.",
+   "s": 0.84,
+   "e": 1.2
+  },
+  {
+   "w": "Bugün",
+   "s": 1.427,
+   "e": 2.067
+  },
+  {
+   "w": "işimiz",
+   "s": 2.067,
+   "e": 2.987
+  },
+  {
+   "w": "biraz",
+   "s": 2.987,
+   "e": 3.227
+  },
+  {
+   "w": "uzun",
+   "s": 3.227,
+   "e": 3.507
+  },
+  {
+   "w": "sürecek.",
+   "s": 3.507,
+   "e": 3.947
+  },
+  {
+   "w": "Öğle",
+   "s": 4.19,
+   "e": 4.79
+  },
+  {
+   "w": "molası",
+   "s": 4.79,
+   "e": 5.21
+  },
+  {
+   "w": "verdik.",
+   "s": 5.21,
+   "e": 5.63
+  },
+  {
+   "w": "Bugün",
+   "s": 5.8,
+   "e": 6.1
+  },
+  {
+   "w": "yardıma",
+   "s": 6.1,
+   "e": 6.6
+  },
+  {
+   "w": "Özgür",
+   "s": 6.6,
+   "e": 7.08
+  },
+  {
+   "w": "şefimiz",
+   "s": 7.08,
+   "e": 7.46
+  },
+  {
+   "w": "de",
+   "s": 7.46,
+   "e": 7.58
+  },
+  {
+   "w": "katıldı.",
+   "s": 7.58,
+   "e": 8.02
+  },
+  {
+   "w": "Özgür",
+   "s": 8.183,
+   "e": 8.533
+  },
+  {
+   "w": "abi,",
+   "s": 8.533,
+   "e": 8.883
+  },
+  {
+   "w": "ben",
+   "s": 8.883,
+   "e": 9.233
+  },
+  {
+   "w": "çözdüm!",
+   "s": 9.233,
+   "e": 10.533
+  },
+  {
+   "w": "Trafonun",
+   "s": 12.74,
+   "e": 13.46
+  },
+  {
+   "w": "birincisinin",
+   "s": 13.46,
+   "e": 14.02
+  },
+  {
+   "w": "tekerlekli",
+   "s": 14.02,
+   "e": 14.64
+  },
+  {
+   "w": "montajını",
+   "s": 14.64,
+   "e": 15.1
+  },
+  {
+   "w": "yapıyoruz.",
+   "s": 15.1,
+   "e": 15.5
+  },
+  {
+   "w": "Birazdan",
+   "s": 15.74,
+   "e": 16.12
+  },
+  {
+   "w": "yerine",
+   "s": 16.12,
+   "e": 16.4
+  },
+  {
+   "w": "yerleştireceğiz.",
+   "s": 16.4,
+   "e": 17.04
+  },
+  {
+   "w": "Kanala",
+   "s": 21.647,
+   "e": 22.307
+  },
+  {
+   "w": "oturttuk,",
+   "s": 22.307,
+   "e": 22.827
+  },
+  {
+   "w": "birinci",
+   "s": 22.947,
+   "e": 23.267
+  },
+  {
+   "w": "trafomuzu",
+   "s": 23.267,
+   "e": 23.807
+  },
+  {
+   "w": "yerleştiriyoruz.",
+   "s": 23.807,
+   "e": 24.507
+  },
+  {
+   "w": "İkincinin",
+   "s": 24.667,
+   "e": 25.127
+  },
+  {
+   "w": "montajına",
+   "s": 25.127,
+   "e": 25.627
+  },
+  {
+   "w": "başlıyoruz,",
+   "s": 25.627,
+   "e": 26.167
+  },
+  {
+   "w": "arkadaşlar",
+   "s": 26.463,
+   "e": 26.803
+  },
+  {
+   "w": "kanal",
+   "s": 26.803,
+   "e": 27.483
+  },
+  {
+   "w": "temizliği",
+   "s": 27.483,
+   "e": 27.883
+  },
+  {
+   "w": "yapıyorlar.",
+   "s": 27.883,
+   "e": 28.263
+  },
+  {
+   "w": "trafomuzu",
+   "s": 33.433,
+   "e": 34.013
+  },
+  {
+   "w": "yerleştirdik,",
+   "s": 34.013,
+   "e": 35.053
+  },
+  {
+   "w": "Bir dahaki",
+   "s": 35.26,
+   "e": 35.78
+  },
+  {
+   "w": "şantiye",
+   "s": 35.78,
+   "e": 36.24
+  },
+  {
+   "w": "günlerimizle",
+   "s": 36.24,
+   "e": 36.8
+  },
+  {
+   "w": "görüşmek",
+   "s": 36.8,
+   "e": 37.38
+  },
+  {
+   "w": "üzere,",
+   "s": 37.38,
+   "e": 37.72
+  }
+ ],
+ "olaylar": [
+  {
+   "tip": "noel",
+   "s": 10.583,
+   "son": 12.583,
+   "gorsel": "ozgur_dondur.png",
+   "zoom": 1.15,
+   "ox": 0.667,
+   "oy": 0.47,
+   "sapka": {
+    "x": 705,
+    "y": 632,
+    "w": 520,
+    "rot": -21
+   },
+   "sakal": null,
+   "hohoho": 11.083,
+   "metin": "NOEL ÖZGÜR ABİ",
+   "yaziY": 1500
+  },
+  {
+   "tip": "kapanis",
+   "s": 37.769999999999996,
+   "son": 39.133333333333326,
+   "alt": "MUTLU YILLAR · 2027"
+  },
+  {
+   "tip": "kanca",
+   "anlik": true,
+   "s": 0.0,
+   "son": 1.377,
+   "satir1": "YILIN SON İŞİ",
+   "satir2": "trafolar yerine oturuyor"
+  },
+  {
+   "tip": "stat",
+   "s": 23.807,
+   "son": 24.617,
+   "ust": "TRAFO",
+   "deger": "1. ✓"
+  },
+  {
+   "tip": "kanca",
+   "s": 34.013,
+   "son": 37.769999999999996,
+   "top": 900,
+   "satir1": "MUTLU YILLAR",
+   "boyut": 100,
+   "satir2": "2027 de bol işli olsun"
+  }
+ ],
+ "vurgu": [
+  "trafolarımız",
+  "uzun",
+  "öğle",
+  "molası",
+  "özgür",
+  "çözdüm!",
+  "tekerlekli",
+  "kanala",
+  "birinci",
+  "ikincinin",
+  "temizliği",
+  "yerleştirdik",
+  "görüşmek"
+ ],
+ "toplamKare": 1159,
+ "karart": null,
+ "kartY": 1000,
+ "altyaziY": 1510,
+ "sfx": true,
+ "kar": true
+}

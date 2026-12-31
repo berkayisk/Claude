@@ -5,7 +5,7 @@ import { GunesKapak } from "../../../bilesenler/GunesKapak";
 import kapaklar from "./kapak.json";
 
 // Her video src/<id>.json (calisma/plan.py üretir). Var olanlar listelenir.
-const ctx = (require as any).context("./", false, /^\.\/(yilbasi-hafif|yilbasi-ham|yilbasi-sakalsiz)\.json$/);
+const ctx = (require as any).context("./", false, /^\.\/(yilbasi-hafif|yilbasi-ham|yilbasi-sakalsiz|yilbasi-sakalsiz-muziksiz)\.json$/);
 const k = {
   dosya: (ad: string) => staticFile(ad),
   logo: staticFile("logo.png"),

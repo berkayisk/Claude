@@ -212,11 +212,11 @@ def OLAY(kartli, sakal=True):
             ]
         return o
     return f
-def V(kartli, ham, sakal=True):
+def V(kartli, ham, sakal=True, muzik=True):
     return {"cekimler": CEK, "son_kuyruk": 0.8, "vurgu": VURGU, "sfx": kartli, "kar": True, "ham": ham,
-            "muzik": {"dosya": "yilbasi_muzik.wav", "taban": 0.07, "artir": []},
+            "muzik": {"dosya": "yilbasi_muzik.wav", "taban": 0.07, "artir": []} if muzik else None,
             "olaylar": OLAY(kartli, sakal), "broll": lambda kz, ke, tl: []}
-VIDEOLAR = {"yilbasi-hafif": V(True, False), "yilbasi-ham": V(True, True), "yilbasi-sakalsiz": V(True, False, False)}
+VIDEOLAR = {"yilbasi-hafif": V(True, False), "yilbasi-ham": V(True, True), "yilbasi-sakalsiz": V(True, False, False), "yilbasi-sakalsiz-muziksiz": V(True, False, False, False)}
 
 if __name__ == "__main__":
     for v in sys.argv[1:]: yap(v)
