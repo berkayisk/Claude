@@ -313,11 +313,11 @@ const NoelDondur: React.FC<{ o: Olay; sure: number; k: Kaynak }> = ({ o, sure, k
         </svg>
       </AbsoluteFill>
       <AbsoluteFill style={{ background: "white", opacity: parla * 0.85 }} />
-      <div style={{ position: "absolute", top: o.yaziY ?? 1440, left: 0, right: 0, display: "flex", justifyContent: "center", opacity: gB }}>
+      {o.metin === "" ? null : <div style={{ position: "absolute", top: o.yaziY ?? 1440, left: 0, right: 0, display: "flex", justifyContent: "center", opacity: gB }}>
         <div style={{ background: "#d71920", padding: "8px 34px 4px", transform: `skewX(-10deg) scale(${interpolate(gB, [0, 1], [0.6, 1])})`, border: "6px solid white", boxShadow: "0 14px 40px rgba(0,0,0,0.5)" }}>
           <div style={{ transform: "skewX(10deg)", fontFamily: F, fontWeight: 900, fontStyle: "italic", fontSize: 76, color: "white", whiteSpace: "nowrap" }}>{o.metin ?? "NOEL ÖZGÜR ABİ"}</div>
         </div>
-      </div>
+      </div>}
     </AbsoluteFill>
   );
 };

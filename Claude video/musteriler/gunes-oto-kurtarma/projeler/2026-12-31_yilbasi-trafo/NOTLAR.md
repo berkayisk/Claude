@@ -1,0 +1,7 @@
+# Yılın son işi — trafo montajı, yılbaşı temalı (13 Telegram videosu)
+- Y10 (Özgür abiyle selfie): ses tanıma uyduruyordu, "Özgür abi, ben çözdüm!" altyazısı elle; 2.45 sn'de DONDURMA (6 sn):
+  donan kare (3.0 sn karesi) + yavaş yakınlaştırma + SVG Noel Baba şapkası/sakalı + "NOEL ÖZGÜR ABİ" + müzik yükselir + 3. sn'de "Ho ho ho".
+- Müzik: araclar/yilbasi_muzik.py (Jingle Bells nakaratı, kamu malı, kodla) — konuşma altında 0.07, donmada 0.55.
+- "Ho ho ho": piper-tts en_US-ryan-high + pitch düşürme (asetrate 0.78), bas, eko.
+- Kar yağışı tüm videoda (v.kar). Sonda "MUTLU YILLAR – 2027 de bol işli olsun" + kapanış "MUTLU YILLAR · 2027".
+- İki ses: yilbasi-hafif (afftdn nr5, çok hafif) ve yilbasi-ham (sadece loudnorm).
