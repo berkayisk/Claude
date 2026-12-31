@@ -279,6 +279,37 @@ const KarYagisi: React.FC = () => {
   );
 };
 
+
+// Gerçekçi sakal: dış hat + yüzlerce kıvrık tel (tohumlu, her render'da aynı)
+const SAKAL_YOL = "M -185 15 C -200 110 -175 190 -130 245 C -115 265 -95 262 -85 280 C -60 310 -35 300 -20 318 C 0 330 10 312 30 318 C 55 312 70 292 95 278 C 110 262 130 262 140 240 C 180 185 200 110 185 15 C 150 32 110 42 60 42 C 30 44 -30 44 -60 42 C -110 42 -150 32 -185 15 Z";
+const _r = (k: number) => { const x = Math.sin(k * 12.9898) * 43758.5453; return x - Math.floor(x); };
+const SAKAL_TELLER = Array.from({ length: 420 }, (_, i) => {
+  const u = _r(i + 1) * 2 - 1;                       // -1..1 yatay konum
+  const x0 = u * 185 * (1 - 0.15 * _r(i + 7)), y0 = 15 + _r(i + 3) * 60 + Math.abs(u) * 10;
+  const boy = (230 - Math.abs(u) * 140) * (0.55 + _r(i + 5) * 0.5);
+  const kivrim = (_r(i + 9) - 0.5) * 50, ic = -u * 25;
+  const x1 = x0 + ic * 0.5 + kivrim, y1 = y0 + boy * 0.55, x2 = x0 + ic + kivrim * 0.3, y2 = y0 + boy;
+  const ton = 225 + Math.floor(_r(i + 11) * 30);
+  return <path key={i} d={`M ${x0} ${y0} Q ${x1} ${y1} ${x2} ${y2}`} stroke={`rgb(${ton},${ton},${ton - 4})`} strokeWidth={2 + _r(i + 13) * 4} strokeLinecap="round" fill="none" opacity={0.55 + _r(i + 15) * 0.45} />;
+});
+const SAKAL_TUTAM = Array.from({ length: 160 }, (_, i) => {
+  // yanaklarda kenardan dışarı/aşağı taşan kıvrık teller (kullanıcının beğendiği hali)
+  const t = _r(i + 201);
+  const a = Math.PI * (1.05 - t * 1.1);
+  const rx = 190, ry = 300;
+  const x0 = Math.cos(a) * rx * 0.97, y0 = 40 + (1 - Math.abs(Math.cos(a))) * (ry - 40) * 0.95;
+  const dx = Math.cos(a) * (14 + _r(i + 203) * 26) + (_r(i + 205) - 0.5) * 20, dy = 18 + _r(i + 207) * 30;
+  const ton = 220 + Math.floor(_r(i + 209) * 35);
+  return <path key={`t${i}`} d={`M ${x0 * 0.92} ${y0 - 18} Q ${x0 + dx * 0.4} ${y0 + dy * 0.3} ${x0 + dx} ${y0 + dy}`} stroke={`rgb(${ton},${ton},${ton - 4})`} strokeWidth={3 + _r(i + 211) * 5} strokeLinecap="round" fill="none" opacity={0.6 + _r(i + 213) * 0.4} />;
+});
+const BIYIK_TELLER = Array.from({ length: 120 }, (_, i) => {
+  const yon = i % 2 ? 1 : -1, t = _r(i + 101);
+  const x0 = yon * (5 + t * 20), y0 = 25 + _r(i + 103) * 10;
+  const x2 = yon * (60 + t * 95), y2 = 30 + t * 18 + (_r(i + 105) - 0.5) * 14;
+  const ton = 230 + Math.floor(_r(i + 107) * 25);
+  return <path key={`b${i}`} d={`M ${x0} ${y0} Q ${(x0 + x2) / 2} ${y0 - 18 - t * 10} ${x2} ${y2}`} stroke={`rgb(${ton},${ton},${ton - 3})`} strokeWidth={2 + _r(i + 109) * 3} strokeLinecap="round" fill="none" opacity={0.7} />;
+});
+
 // ---------------- Yılbaşı: donan kare + Noel Baba şapkası ve sakalı ----------------
 const NoelDondur: React.FC<{ o: Olay; sure: number; k: Kaynak }> = ({ o, sure, k }) => {
   const f = useCurrentFrame();
@@ -294,14 +325,26 @@ const NoelDondur: React.FC<{ o: Olay; sure: number; k: Kaynak }> = ({ o, sure, k
         <Img src={k.dosya(o.gorsel)} style={{ width: 1080, height: 1920 }} />
         {/* sakal */}
         <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>
-          <g transform={`translate(${B.x} ${B.y}) scale(${B.w / 400 * gB})`} opacity={Math.min(1, gB * 1.4)}>
-            {[[-150, 40, 70], [-95, 110, 80], [-40, 160, 85], [40, 160, 85], [95, 110, 80], [150, 40, 70], [0, 210, 80], [-60, 230, 60], [60, 230, 60], [0, 90, 95], [-120, -10, 55], [120, -10, 55]].map(([x, y, r], i) => (
-              <circle key={i} cx={x} cy={y} r={r} fill="#fbfbf7" stroke="#e3e3dc" strokeWidth={3} />
-            ))}
-            <ellipse cx={0} cy={60} rx={70} ry={34} fill="#3a2320" opacity={0.85} />
-            {/* bıyık */}
-            <path d="M 0 20 C -40 -10 -110 0 -140 40 C -100 30 -60 45 0 35 C 60 45 100 30 140 40 C 110 0 40 -10 0 20 Z" fill="#ffffff" stroke="#ddd" strokeWidth={3} />
-          </g>
+          {B ? <g transform={`translate(${B.x} ${B.y}) rotate(${B.rot ?? 0}) scale(${B.w / 400})`} opacity={Math.min(1, gB * 1.2)}>
+            <defs>
+              <filter id="sakalYumusak" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.2" /></filter>
+              <filter id="sakalGolge" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="10" /></filter>
+              <radialGradient id="sakalZemin" cx="50%" cy="35%" r="70%"><stop offset="0%" stopColor="#ffffff" /><stop offset="70%" stopColor="#ecebe6" /><stop offset="100%" stopColor="#cfccc4" /></radialGradient>
+              <mask id="agizBosluk"><rect x={-400} y={-200} width={800} height={700} fill="white" /><ellipse cx={0} cy={62} rx={62} ry={30} fill="black" /></mask>
+            </defs>
+            <g mask="url(#agizBosluk)">
+              <path d={SAKAL_YOL} fill="rgba(0,0,0,0.35)" filter="url(#sakalGolge)" transform="translate(6 14)" />
+              <path d={SAKAL_YOL} fill="url(#sakalZemin)" opacity={0.9} filter="url(#sakalYumusak)" />
+              <g filter="url(#sakalYumusak)">{SAKAL_TUTAM}</g>
+              <g filter="url(#sakalYumusak)">{SAKAL_TELLER}</g>
+            </g>
+            {/* bıyık: iki kıvrık tutam */}
+            <g filter="url(#sakalYumusak)">
+              <path d="M 0 22 C -30 2 -90 0 -150 40 C -120 58 -60 52 0 40 Z" fill="url(#sakalZemin)" />
+              <path d="M 0 22 C 30 2 90 0 150 40 C 120 58 60 52 0 40 Z" fill="url(#sakalZemin)" />
+              {BIYIK_TELLER}
+            </g>
+          </g> : null}
           {/* şapka */}
           <g transform={`translate(${S.x} ${S.y}) rotate(${S.rot ?? 12}) scale(${S.w / 500 * gS})`} opacity={Math.min(1, gS * 1.4)}>
             <path d={`M -230 0 C -200 -170 -80 -330 90 -360 C 170 -370 250 -300 ${280 + pon} -220 C 200 -260 140 -250 120 -200 C 160 -120 200 -60 230 0 Z`} fill="#d71920" stroke="#9e0f14" strokeWidth={6} />

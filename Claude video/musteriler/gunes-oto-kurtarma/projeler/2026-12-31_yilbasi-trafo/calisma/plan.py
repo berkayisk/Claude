@@ -195,12 +195,12 @@ CEK = [("IMG_Y13", 0.0, 1.35, {"tam": True}), ("IMG_Y13", 2.25, 5.0, {"tam": Tru
        ("IMG_Y8", 0.0, 4.6, {"dogal": True, "ses": "IMG_Y8_ses.wav", "seviye": 0.5}),
        ("IMG_Y1", 0.0, 2.15, {"tam": True}), ("IMG_Y1", 3.05, 5.75, {"tam": True})]
 VURGU = ["trafolarımız", "uzun", "öğle", "molası", "özgür", "çözdüm!", "tekerlekli", "kanala", "birinci", "ikincinin", "temizliği", "yerleştirdik", "görüşmek"]
-def OLAY(kartli):
+def OLAY(kartli, sakal=True):
     def f(kz, ke, tl):
         d0 = kz("çözdüm!") + 1.35   # donma başlangıcı = Y10 parçasının sonu
         o = [
             {"tip": "noel", "s": d0, "son": d0 + 6.0, "gorsel": "ozgur_dondur.png", "zoom": 1.3, "ox": 0.667, "oy": 0.47,
-              "sapka": {"x": 748, "y": 668, "w": 560, "rot": 6}, "sakal": {"x": 728, "y": 925, "w": 440},
+              "sapka": {"x": 705, "y": 632, "w": 520, "rot": -21}, "sakal": {"x": 755, "y": 846, "w": 450, "rot": -18} if sakal else None,
               "hohoho": d0 + 3.0, "metin": "NOEL ÖZGÜR ABİ", "yaziY": 1500},
             {"tip": "kapanis", "s": ke("üzere") + 0.05, "son": tl + 0.5, "alt": "MUTLU YILLAR · 2027"},
         ]
@@ -212,11 +212,11 @@ def OLAY(kartli):
             ]
         return o
     return f
-def V(kartli, ham):
+def V(kartli, ham, sakal=True):
     return {"cekimler": CEK, "son_kuyruk": 0.8, "vurgu": VURGU, "sfx": kartli, "kar": True, "ham": ham,
             "muzik": {"dosya": "yilbasi_muzik.wav", "taban": 0.07, "artir": []},
-            "olaylar": OLAY(kartli), "broll": lambda kz, ke, tl: []}
-VIDEOLAR = {"yilbasi-hafif": V(True, False), "yilbasi-ham": V(True, True)}
+            "olaylar": OLAY(kartli, sakal), "broll": lambda kz, ke, tl: []}
+VIDEOLAR = {"yilbasi-hafif": V(True, False), "yilbasi-ham": V(True, True), "yilbasi-sakalsiz": V(True, False, False)}
 
 if __name__ == "__main__":
     for v in sys.argv[1:]: yap(v)
