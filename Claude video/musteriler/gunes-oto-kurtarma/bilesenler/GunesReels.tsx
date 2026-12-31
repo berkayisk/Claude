@@ -28,7 +28,9 @@ export type GunesVeri = {
   kartY?: number;
   altyaziY?: number;
   sfx?: boolean;   // false: grafik ses efektleri çalmaz
-  karart?: { s: number; son: number };   // ekran kararması (s→son arası 0→1, sonra siyah kalır)
+  karart?: { s: number; son: number };
+  kar?: boolean;   // tüm videoya hafif kar yağışı
+  muzik?: { dosya: string; taban: number; artir?: { s: number; son: number; v: number }[] };   // seviyesi zamana göre değişen müzik   // ekran kararması (s→son arası 0→1, sonra siyah kalır)
 };
 type Kaynak = { dosya: (ad: string) => string; logo: string; sfx: (ad: string) => string; muzik?: string };
 
@@ -258,6 +260,68 @@ const Numara: React.FC<{ o: Olay; sure: number }> = ({ o }) => {
   );
 };
 
+
+// ---------------- Yılbaşı: kar yağışı ----------------
+const KarYagisi: React.FC = () => {
+  const f = useCurrentFrame();
+  const tanecik = React.useMemo(() => Array.from({ length: 70 }, (_, i) => {
+    const r = (k: number) => { const x = Math.sin(i * 12.9898 + k * 78.233) * 43758.5453; return x - Math.floor(x); };
+    return { x: r(1) * 1080, hiz: 1.6 + r(2) * 2.8, boy: 4 + r(3) * 9, faz: r(4) * 1920, sal: 20 + r(5) * 40, op: 0.45 + r(6) * 0.5 };
+  }), []);
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none" }}>
+      {tanecik.map((t, i) => {
+        const y = ((t.faz + f * t.hiz) % 2000) - 40;
+        const x = t.x + Math.sin((f + i * 17) / 30) * t.sal;
+        return <div key={i} style={{ position: "absolute", left: x, top: y, width: t.boy, height: t.boy, borderRadius: t.boy, background: "white", opacity: t.op, boxShadow: "0 0 6px rgba(255,255,255,0.8)" }} />;
+      })}
+    </AbsoluteFill>
+  );
+};
+
+// ---------------- Yılbaşı: donan kare + Noel Baba şapkası ve sakalı ----------------
+const NoelDondur: React.FC<{ o: Olay; sure: number; k: Kaynak }> = ({ o, sure, k }) => {
+  const f = useCurrentFrame();
+  const z = interpolate(f, [0, sure], [1, o.zoom ?? 1.25], { extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
+  const gS = spring({ frame: f - 6, fps: 30, config: { damping: 9, stiffness: 160 } });
+  const gB = spring({ frame: f - 14, fps: 30, config: { damping: 10, stiffness: 150 } });
+  const parla = interpolate(f, [0, 4], [1, 0], { extrapolateRight: "clamp" });
+  const S = o.sapka, B = o.sakal;
+  const pon = Math.sin(f / 5) * 6;
+  return (
+    <AbsoluteFill style={{ overflow: "hidden", background: "black" }}>
+      <AbsoluteFill style={{ transform: `scale(${z})`, transformOrigin: `${o.ox * 100}% ${o.oy * 100}%` }}>
+        <Img src={k.dosya(o.gorsel)} style={{ width: 1080, height: 1920 }} />
+        {/* sakal */}
+        <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>
+          <g transform={`translate(${B.x} ${B.y}) scale(${B.w / 400 * gB})`} opacity={Math.min(1, gB * 1.4)}>
+            {[[-150, 40, 70], [-95, 110, 80], [-40, 160, 85], [40, 160, 85], [95, 110, 80], [150, 40, 70], [0, 210, 80], [-60, 230, 60], [60, 230, 60], [0, 90, 95], [-120, -10, 55], [120, -10, 55]].map(([x, y, r], i) => (
+              <circle key={i} cx={x} cy={y} r={r} fill="#fbfbf7" stroke="#e3e3dc" strokeWidth={3} />
+            ))}
+            <ellipse cx={0} cy={60} rx={70} ry={34} fill="#3a2320" opacity={0.85} />
+            {/* bıyık */}
+            <path d="M 0 20 C -40 -10 -110 0 -140 40 C -100 30 -60 45 0 35 C 60 45 100 30 140 40 C 110 0 40 -10 0 20 Z" fill="#ffffff" stroke="#ddd" strokeWidth={3} />
+          </g>
+          {/* şapka */}
+          <g transform={`translate(${S.x} ${S.y}) rotate(${S.rot ?? 12}) scale(${S.w / 500 * gS})`} opacity={Math.min(1, gS * 1.4)}>
+            <path d={`M -230 0 C -200 -170 -80 -330 90 -360 C 170 -370 250 -300 ${280 + pon} -220 C 200 -260 140 -250 120 -200 C 160 -120 200 -60 230 0 Z`} fill="#d71920" stroke="#9e0f14" strokeWidth={6} />
+            <path d="M -180 -40 C -140 -170 -40 -280 80 -310" stroke="#ff5a5f" strokeWidth={18} fill="none" opacity={0.5} strokeLinecap="round" />
+            <circle cx={285 + pon} cy={-215} r={58} fill="#ffffff" stroke="#e3e3dc" strokeWidth={4} />
+            <rect x={-270} y={-40} width={540} height={95} rx={47} fill="#ffffff" stroke="#e3e3dc" strokeWidth={5} />
+            {[-220, -150, -80, -10, 60, 130, 200].map((x, i) => <circle key={i} cx={x} cy={8 + (i % 2) * 6} r={36} fill="#ffffff" />)}
+          </g>
+        </svg>
+      </AbsoluteFill>
+      <AbsoluteFill style={{ background: "white", opacity: parla * 0.85 }} />
+      <div style={{ position: "absolute", top: o.yaziY ?? 1440, left: 0, right: 0, display: "flex", justifyContent: "center", opacity: gB }}>
+        <div style={{ background: "#d71920", padding: "8px 34px 4px", transform: `skewX(-10deg) scale(${interpolate(gB, [0, 1], [0.6, 1])})`, border: "6px solid white", boxShadow: "0 14px 40px rgba(0,0,0,0.5)" }}>
+          <div style={{ transform: "skewX(10deg)", fontFamily: F, fontWeight: 900, fontStyle: "italic", fontSize: 76, color: "white", whiteSpace: "nowrap" }}>{o.metin ?? "NOEL ÖZGÜR ABİ"}</div>
+        </div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 const OlayCiz: React.FC<{ o: Olay; k: Kaynak }> = ({ o, k }) => {
   const sure = Math.max(1, Math.round((o.son - o.s) * 30));
   switch (o.tip) {
@@ -267,6 +331,7 @@ const OlayCiz: React.FC<{ o: Olay; k: Kaynak }> = ({ o, k }) => {
     case "uyari": return <Uyari o={o} sure={sure} />;
     case "kapanis": return <Kapanis o={o} sure={sure} logo={k.logo} />;
     case "numara": return <Numara o={o} sure={sure} />;
+    case "noel": return <NoelDondur o={o} sure={sure} k={k} />;
     default: return null;
   }
 };
@@ -280,13 +345,14 @@ const Sesler: React.FC<{ o: Olay; k: Kaynak }> = ({ o, k }) => {
     case "stat": e.push({ t: o.s, ad: "boom", v: 0.4 }); cikis(); break;
     case "uyari": e.push({ t: o.s, ad: "damga", v: 0.6 }); break;
     case "kapanis": e.push({ t: o.s, ad: "cagri", v: 0.45 }); break;
+    case "noel": e.push({ t: o.s, ad: "pop", v: 0.6 }); e.push({ t: o.s + 0.45, ad: "basari", v: 0.5 }); if (o.hohoho != null) e.push({ t: o.hohoho, ad: "__hohoho", v: 1.0 }); break;
     case "numara": e.push({ t: o.s, ad: "damga", v: 0.5 }); e.push({ t: o.s + 0.1, ad: "basari", v: 0.35 }); break;
   }
   return (
     <>
       {e.map((x, i) => (
         <Sequence key={i} from={Math.max(0, Math.round(x.t * 30))} durationInFrames={45}>
-          <Audio src={k.sfx(x.ad)} volume={x.v} />
+          <Audio src={x.ad === "__hohoho" ? k.dosya("hohoho.wav") : k.sfx(x.ad)} volume={x.v} />
         </Sequence>
       ))}
     </>
@@ -315,6 +381,7 @@ export const GunesReels: React.FC<{ v: GunesVeri; k: Kaynak }> = ({ v, k }) => {
       })}
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0.30) 0%, rgba(0,0,0,0) 16%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.45) 100%)" }} />
       {v.karart ? <Karart s={v.karart.s} son={v.karart.son} /> : null}
+      {v.kar ? <KarYagisi /> : null}
       <Sequence durationInFrames={Math.round(kapanisS * 30)}>
         <KoseLogo logo={k.logo} />
       </Sequence>
@@ -328,6 +395,7 @@ export const GunesReels: React.FC<{ v: GunesVeri; k: Kaynak }> = ({ v, k }) => {
       </Sequence>
       {v.sfx === false ? null : v.olaylar.map((o, i) => <Sesler key={`s${i}`} o={o} k={k} />)}
       {k.muzik ? <Audio src={k.muzik} volume={0.06} /> : null}
+      {v.muzik ? <Audio src={k.dosya(v.muzik.dosya)} volume={(fr: number) => { const t = fr / 30; const a = (v.muzik!.artir ?? []).find((x) => t >= x.s - 0.3 && t <= x.son + 0.5); if (!a) return v.muzik!.taban; const g = Math.min(1, (t - (a.s - 0.3)) / 0.3, (a.son + 0.5 - t) / 0.5); return v.muzik!.taban + (a.v - v.muzik!.taban) * Math.max(0, g); }} /> : null}
     </AbsoluteFill>
   );
 };
