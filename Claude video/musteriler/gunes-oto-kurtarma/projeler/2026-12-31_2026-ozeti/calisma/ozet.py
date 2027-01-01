@@ -18,11 +18,12 @@ def ekle(src, bas, sure, ses=SES, kelimeler=()):
     return t0
 
 # ---- A: kanca (konuşmayla başlar)
-ekle("N1", 0.0, 3.3, "IMG_N1_ses_bip.wav", [("Anlat.", 0.0, 0.58)])
+ekle("N1", 0.0, 0.7, "IMG_N1_ses_bip.wav", [("Anlat.", 0.0, 0.58)]); parca[-1]["zoom"] = 1.13
+d1 = ekle("N1", 2.2, 1.1, "IMG_N1_ses_bip.wav")   # telefonun düştüğü an (kısaltılmış)
 a2 = ekle("N1", 5.3, 1.05, "IMG_N1_ses_bip.wav", [("Anlatamadı.", 5.57, 6.15)])
 olay += [{"tip": "kanca", "anlik": True, "s": 0.0, "son": a2 - 0.03, "satir1": "2026'DA NELER OLDU?", "boyut": 80, "satir2": "anlat bakalım…"},
          {"tip": "kanca", "anlik": True, "s": a2, "son": t - 0.03, "satir1": "ANLATAMADI…", "boyut": 86, "satir2": "biz gösterelim"},
-         {"tip": "uyari", "s": 2.4, "son": 3.3, "metin": "TELEFON DÜŞTÜ!", "boyut": 70, "top": 1150}]
+         {"tip": "uyari", "s": d1 + 0.2, "son": a2 - 0.03, "metin": "TELEFON DÜŞTÜ!", "boyut": 70, "top": 1150}]
 T0 = t                          # müzik burada başlar
 
 def bolum(etiket, klipler, sure=4):
