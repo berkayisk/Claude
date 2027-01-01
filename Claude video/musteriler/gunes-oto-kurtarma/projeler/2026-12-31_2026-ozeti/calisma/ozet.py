@@ -33,13 +33,21 @@ def bolum(etiket, klipler, sure=4):
     olay.append({"tip": "uyari", "renk": "sari", "s": s0 + 0.05, "son": t - 0.05, "metin": etiket, "boyut": 58, "top": 300})
     artir.append({"s": s0, "son": t, "v": 0.85})
 
-bolum("AĞIR ÇEKİCİ", [("L3", 11.0), ("TG1", 6.0), ("M1", 1.0)])
-bolum("FORKLİFT TAŞIMA", [("TG2", 0.5), ("TG3", 0.5), ("TG6", 1.0)])
+def konus(src, bas, vurus, kel):
+    return ekle(src, bas, vurus * B, f"IMG_{src}_ses.wav", kel)
+
+bolum("AĞIR ÇEKİCİ", [("L3", 11.0), ("TG1", 6.0)])
+konus("TG1", 0.0, 4, [("Yardımcı", 0.0, 0.36), ("elemanımız", 0.36, 0.86), ("Mike", 0.86, 1.32), ("Tyson.", 1.32, 1.66)])
+bolum("FORKLİFT TAŞIMA", [("TG3", 0.5), ("TG6", 1.0)])
+konus("TG2", 1.6, 5, [("Yoğun", 1.66, 1.86), ("bir", 1.86, 2.02), ("gün,", 2.02, 2.18), ("makinemizi", 2.46, 3.36), ("yükledik.", 3.36, 3.88)])
 bolum("TRAFO İNDİRME", [("TRAFO", 0.5), ("TRAFO", 22.0)])
-bolum("MERDİVEN MONTAJI", [("M8", 0.3), ("M14", 4.0), ("M16", 12.5)])
-# konuşma arası 1: Özgür abi (5 vuruş)
+konus("TRAFO", 12.8, 5, [("4", 12.89, 13.47), ("adet", 13.47, 13.81), ("trafo", 13.81, 14.13), ("indirmeye", 14.13, 14.55), ("geldik.", 14.55, 14.95)])
+bolum("MERDİVEN MONTAJI", [("M8", 0.3), ("M14", 4.0)])
+konus("M4", 3.93, 4, [("Zorlu", 3.98, 4.74), ("bir", 4.74, 4.86), ("süreç", 4.86, 5.22), ("bizi", 5.22, 5.36), ("bekliyor.", 5.36, 5.85)])
+# konuşma arası: Özgür abi (5 vuruş)
 s = ekle("Y10", 0.0, 5 * B, "IMG_Y10_ses.wav", [("Özgür", 0.05, 0.4), ("abi,", 0.4, 0.75), ("ben", 0.75, 1.1), ("çözdüm!", 1.1, 2.4)])
-bolum("TRAFO MONTAJI", [("Y2", 0.0), ("Y9", 4.0), ("Y12", 6.0)])
+bolum("TRAFO MONTAJI", [("Y2", 0.0), ("Y12", 6.0)])
+konus("Y11", 1.45, 7, [("Kanala", 1.58, 2.24), ("oturttuk,", 2.24, 2.76), ("birinci", 2.88, 3.2), ("trafomuzu", 3.2, 3.74), ("yerleştiriyoruz.", 3.74, 4.44)])
 bolum("LEGO'SU BİLE VAR", [("L1", 10.75), ("L3", 14.0)])
 # konuşma arası 2: nöbet (4 vuruş)
 s = ekle("N2", 4.45, 4 * B, "IMG_N2_ses.wav", [("Bu", 4.54, 5.12), ("gece", 5.12, 5.36), ("nöbetteyiz.", 5.36, 6.26)])
@@ -63,7 +71,7 @@ subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{G}/kaynak_ses/mixkit-51-
                 "-ar", "48000", "-ac", "2", f"{G}/ozet_muzik.wav"], check=True)
 
 veri = {"parcalar": parca, "broll": [], "altyazi": alt, "olaylar": olay, "toplamKare": K(TL),
-        "vurgu": ["2026'da", "anlatamadı.", "çözdüm!", "nöbetteyiz.", "mutlu", "seneler"],
+        "vurgu": ["tyson.", "yoğun", "4", "trafo", "zorlu", "kanala", "birinci", "2026'da", "anlatamadı.", "çözdüm!", "nöbetteyiz.", "mutlu", "seneler"],
         "karart": None, "kartY": 1000, "altyaziY": 1510, "sfx": False, "kar": False,
         "muzik": {"dosya": "ozet_muzik.wav", "taban": 0.12, "artir": artir}}
 json.dump(veri, open(os.path.join(os.path.dirname(__file__), "..", "src", "ozet.json"), "w"), ensure_ascii=False, indent=1)
