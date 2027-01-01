@@ -1,0 +1,386 @@
+{
+ "parcalar": [
+  {
+   "src": "IMG_N1_dikey.mp4",
+   "ses": "IMG_N1_ses_bip.wav",
+   "bas": 0.0,
+   "kare": 99,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_N1_dikey.mp4",
+   "ses": "IMG_N1_ses_bip.wav",
+   "bas": 5.3,
+   "kare": 31,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_L3_dikey.mp4",
+   "ses": "sessiz.wav",
+   "bas": 11.0,
+   "kare": 59,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_TG1_dikey.mp4",
+   "ses": "sessiz.wav",
+   "bas": 6.0,
+   "kare": 59,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_M1_dikey.mp4",
+   "ses": "sessiz.wav",
+   "bas": 1.0,
+   "kare": 59,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_TG2_dikey.mp4",
+   "ses": "sessiz.wav",
+   "bas": 0.5,
+   "kare": 59,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_TG3_dikey.mp4",
+   "ses": "sessiz.wav",
+   "bas": 0.5,
+   "kare": 59,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_TG6_dikey.mp4",
+   "ses": "sessiz.wav",
+   "bas": 1.0,
+   "kare": 59,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_TRAFO_dikey.mp4",
+   "ses": "sessiz.wav",
+   "bas": 0.5,
+   "kare": 59,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_TRAFO_dikey.mp4",
+   "ses": "sessiz.wav",
+   "bas": 22.0,
+   "kare": 59,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_M8_dikey.mp4",
+   "ses": "sessiz.wav",
+   "bas": 0.3,
+   "kare": 59,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_M14_dikey.mp4",
+   "ses": "sessiz.wav",
+   "bas": 4.0,
+   "kare": 59,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_M16_dikey.mp4",
+   "ses": "sessiz.wav",
+   "bas": 12.5,
+   "kare": 59,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_Y10_dikey.mp4",
+   "ses": "IMG_Y10_ses.wav",
+   "bas": 0.0,
+   "kare": 73,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_Y2_dikey.mp4",
+   "ses": "sessiz.wav",
+   "bas": 0.0,
+   "kare": 59,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_Y9_dikey.mp4",
+   "ses": "sessiz.wav",
+   "bas": 4.0,
+   "kare": 59,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_Y12_dikey.mp4",
+   "ses": "sessiz.wav",
+   "bas": 6.0,
+   "kare": 59,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_L1_dikey.mp4",
+   "ses": "sessiz.wav",
+   "bas": 10.75,
+   "kare": 59,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_L3_dikey.mp4",
+   "ses": "sessiz.wav",
+   "bas": 14.0,
+   "kare": 59,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_N2_dikey.mp4",
+   "ses": "IMG_N2_ses.wav",
+   "bas": 4.45,
+   "kare": 59,
+   "zoom": false,
+   "sesSeviye": 1.0
+  },
+  {
+   "src": "IMG_N2_dikey.mp4",
+   "ses": "IMG_N2_ses.wav",
+   "bas": 23.35,
+   "kare": 101,
+   "zoom": false,
+   "sesSeviye": 1.0
+  }
+ ],
+ "broll": [],
+ "altyazi": [
+  {
+   "w": "Anlat.",
+   "s": 0.0,
+   "e": 0.58
+  },
+  {
+   "w": "Anlatamadı.",
+   "s": 3.57,
+   "e": 4.15
+  },
+  {
+   "w": "Özgür",
+   "s": 26.017,
+   "e": 26.367
+  },
+  {
+   "w": "abi,",
+   "s": 26.367,
+   "e": 26.717
+  },
+  {
+   "w": "ben",
+   "s": 26.717,
+   "e": 27.067
+  },
+  {
+   "w": "çözdüm!",
+   "s": 27.067,
+   "e": 28.367
+  },
+  {
+   "w": "Bu",
+   "s": 38.323,
+   "e": 38.903
+  },
+  {
+   "w": "gece",
+   "s": 38.903,
+   "e": 39.143
+  },
+  {
+   "w": "nöbetteyiz.",
+   "s": 39.143,
+   "e": 40.043
+  },
+  {
+   "w": "Herkese",
+   "s": 40.28,
+   "e": 41.06
+  },
+  {
+   "w": "mutlu",
+   "s": 41.06,
+   "e": 41.64
+  },
+  {
+   "w": "seneler",
+   "s": 41.64,
+   "e": 42.02
+  },
+  {
+   "w": "diliyorum.",
+   "s": 42.02,
+   "e": 42.34
+  },
+  {
+   "w": "Görüşmek",
+   "s": 42.58,
+   "e": 43.18
+  },
+  {
+   "w": "üzere.",
+   "s": 43.18,
+   "e": 43.46
+  }
+ ],
+ "olaylar": [
+  {
+   "tip": "kanca",
+   "anlik": true,
+   "s": 0.0,
+   "son": 3.27,
+   "satir1": "2026'DA NELER OLDU?",
+   "boyut": 80,
+   "satir2": "anlat bakalım…"
+  },
+  {
+   "tip": "kanca",
+   "anlik": true,
+   "s": 3.3,
+   "son": 4.303333333333333,
+   "satir1": "ANLATAMADI…",
+   "boyut": 86,
+   "satir2": "biz gösterelim"
+  },
+  {
+   "tip": "uyari",
+   "s": 2.4,
+   "son": 3.3,
+   "metin": "TELEFON DÜŞTÜ!",
+   "boyut": 70,
+   "top": 1150
+  },
+  {
+   "tip": "uyari",
+   "renk": "sari",
+   "s": 4.383333333333333,
+   "son": 10.183333333333332,
+   "metin": "AĞIR ÇEKİCİ",
+   "boyut": 58,
+   "top": 300
+  },
+  {
+   "tip": "uyari",
+   "renk": "sari",
+   "s": 10.283333333333333,
+   "son": 16.083333333333332,
+   "metin": "FORKLİFT TAŞIMA",
+   "boyut": 58,
+   "top": 300
+  },
+  {
+   "tip": "uyari",
+   "renk": "sari",
+   "s": 16.183333333333334,
+   "son": 20.016666666666666,
+   "metin": "TRAFO İNDİRME",
+   "boyut": 58,
+   "top": 300
+  },
+  {
+   "tip": "uyari",
+   "renk": "sari",
+   "s": 20.116666666666667,
+   "son": 25.916666666666664,
+   "metin": "MERDİVEN MONTAJI",
+   "boyut": 58,
+   "top": 300
+  },
+  {
+   "tip": "uyari",
+   "renk": "sari",
+   "s": 28.45,
+   "son": 34.25,
+   "metin": "TRAFO MONTAJI",
+   "boyut": 58,
+   "top": 300
+  },
+  {
+   "tip": "uyari",
+   "renk": "sari",
+   "s": 34.349999999999994,
+   "son": 38.18333333333334,
+   "metin": "LEGO'SU BİLE VAR",
+   "boyut": 58,
+   "top": 300
+  },
+  {
+   "tip": "kanca",
+   "anlik": true,
+   "s": 38.233333333333334,
+   "son": 40.17,
+   "satir1": "YILBAŞI GECESİ",
+   "boyut": 80,
+   "satir2": "biz yine yoldayız"
+  },
+  {
+   "tip": "kanca",
+   "anlik": true,
+   "s": 40.2,
+   "son": 42.550000000000004,
+   "satir1": "2027'DE DE",
+   "boyut": 86,
+   "satir2": "7/24 yolunuzdayız"
+  },
+  {
+   "tip": "kapanis",
+   "s": 42.6,
+   "son": 44.06666666666667,
+   "alt": "MUTLU YILLAR · 2027"
+  }
+ ],
+ "toplamKare": 1307,
+ "vurgu": [
+  "2026'da",
+  "anlatamadı.",
+  "çözdüm!",
+  "nöbetteyiz.",
+  "mutlu",
+  "seneler"
+ ],
+ "karart": null,
+ "kartY": 1000,
+ "altyaziY": 1510,
+ "sfx": false,
+ "kar": false,
+ "muzik": {
+  "dosya": "ozet_muzik.wav",
+  "taban": 0.12,
+  "artir": [
+   {
+    "s": 4.333333333333333,
+    "son": 25.966666666666665,
+    "v": 0.85
+   },
+   {
+    "s": 28.4,
+    "son": 38.233333333333334,
+    "v": 0.85
+   }
+  ]
+ }
+}
