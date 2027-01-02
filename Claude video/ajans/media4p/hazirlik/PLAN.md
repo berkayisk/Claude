@@ -36,3 +36,4 @@ Plan belgesi (Berkay ve Onur için): https://claude.ai/artifact/2vWWoybJCRu3oARz
 
 ## Günlük
 - 2 Ocak: satis/satis-kiti.md bitti ve okundu. Kullanıcı onayı bekleyenler: tek video satılmaması, "3 ay sonunda bırakabilirsiniz" (sözleşmeyle aynı olmalı), veli izni olmayan çocuğun çekilmemesi. Firma araştırması sürüyor.
+- 2 Ocak: musteri/yeni-adaylar.csv geldi (77 firma, 33 "Önce ara"). Bilgiler arama özetlerinden, sayfalar açılamadı. 3 Ocak işi: "Önce ara" telefonlarını bağımsız aramayla doğrula, şüpheli 3'ünü çöz ya da çıkar, sonra takip tablosuna ekle. Doğrulanmayan satır "Telefonu kontrol edin" notuyla girer.
