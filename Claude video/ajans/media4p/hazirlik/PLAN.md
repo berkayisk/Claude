@@ -33,3 +33,6 @@ Puanlama uygulaması (puan/) RAFTA: kullanıcı söyleyene kadar dokunma.
 3. Durumu buraya işle, commit + push, bitenleri SendUserFile ile gönder, kısa Türkçe özet yaz: ne bitti, yarın ne var, sizden ne lazım (en çok 1 soru).
 
 Plan belgesi (Berkay ve Onur için): https://claude.ai/artifact/2vWWoybJCRu3oARzsFA4GC (doc 0f91bf41-baac-4b1b-a63e-63e12fef03a5). Takip tablosu: https://claude.ai/artifact/AmnJ9UVTRw5RmCQEEcW4Gb
+
+## Günlük
+- 2 Ocak: satis/satis-kiti.md bitti ve okundu. Kullanıcı onayı bekleyenler: tek video satılmaması, "3 ay sonunda bırakabilirsiniz" (sözleşmeyle aynı olmalı), veli izni olmayan çocuğun çekilmemesi. Firma araştırması sürüyor.
