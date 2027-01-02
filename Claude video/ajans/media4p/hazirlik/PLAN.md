@@ -5,7 +5,7 @@ Puanlama uygulaması (puan/) RAFTA: kullanıcı söyleyene kadar dokunma.
 ## Sınırlar
 - Kimseye mesaj, mail, arama YOK. Hiçbir hesapta paylaşım YOK. Üyelik, satın alma YOK. Bunları Berkay ve Onur yapar.
 - ElevenLabs: bu dönemde en çok 3.000 kredi (Sıfırdan Satışa ile ortak hesap).
-- Uydurma rakam, referans, müşteri sözü YOK. Güneş Oto Kurtarma (ağır vasıta kurtarma) ve Yaşamfen müşteri olarak takip tablosunda yazıyor; isimlerini dışarıya dönük işte kullanmadan önce kullanıcı onayı gerekir.
+- Uydurma rakam, referans, müşteri sözü YOK. Referans (kullanıcı, 2 Ocak): Güneş Oto Kurtarma kullanılabilir; YAŞAMFEN KULLANILMAZ.
 - Dil: siz dili, sade, akıcı; "biz anlatalım, herkes duysun"; kendin yap tavsiyesi verme, müşterinin kaybını göster; ilk 6 videoda sektör özel yok. Reels müziksiz. Ses: kız Gökçe, erkek Muhammer, usta Koyu Berat.
 - Ajanlar yalnız kendi klasörüne yazar, commit atmaz. Commit + push ana oturumun işi.
 
@@ -37,3 +37,4 @@ Plan belgesi (Berkay ve Onur için): https://claude.ai/artifact/2vWWoybJCRu3oARz
 ## Günlük
 - 2 Ocak: satis/satis-kiti.md bitti ve okundu. Kullanıcı onayı bekleyenler: tek video satılmaması, "3 ay sonunda bırakabilirsiniz" (sözleşmeyle aynı olmalı), veli izni olmayan çocuğun çekilmemesi. Firma araştırması sürüyor.
 - 2 Ocak: musteri/yeni-adaylar.csv geldi (77 firma, 33 "Önce ara"). Bilgiler arama özetlerinden, sayfalar açılamadı. 3 Ocak işi: "Önce ara" telefonlarını bağımsız aramayla doğrula, şüpheli 3'ünü çöz ya da çıkar, sonra takip tablosuna ekle. Doğrulanmayan satır "Telefonu kontrol edin" notuyla girer.
+- 2 Ocak kararları (kullanıcı): anlaşma aydan aya, müşteri tek ay sonunda da bırakabilir (3 ay şartı kalktı); tek video satılmaz; yazılı veli izni olmayan çocuk çekilmez. Sözleşme ve teklif buna uyacak.

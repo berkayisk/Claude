@@ -74,7 +74,7 @@ Müşteri gelirse kenara çekilip bekleyin.
 
 ### Ne göstereceksiniz (3 dakika)
 - Telefondan en çok 2-3 video. Hepsini sonuna kadar izletmeyin.
-- Başka bir müşterinin işi: [referans, onay gelince]. Onay yoksa isim vermeyin, kendi hesabınızdaki videoları gösterin.
+- Güneş Oto Kurtarma için yaptığınız videolardan biri. Başka müşterinizin adını şimdilik vermeyin.
 - Bu firma için hazırlanmış fikir kartı varsa onu açın.
 - Animasyon gösteriyorsanız çekim olmadığını söyleyin.
 
@@ -107,15 +107,15 @@ Sorarsa dürüst cevap:
 
 **Yönetimsiz:** 30 video, 20.000 TL + KDV. Paylaşımı kendi ekibi yapacaksa söyleyin, baştan açmayın.
 
-**İlk 5 müşteriye, 3 aylık anlaşmada:**
+**İlk 5 müşteriye:**
 - Fiyat 6 ay değişmiyor
 - Profil düzenlemesi ücretsiz
 - İlk 3 video fikri ücretsiz
 
-**Şartlar:** Anlaşma en az 3 ay. Ödeme ay başında. Reklam bütçesi hariç. Bunları sorulmadan söyleyin, sonradan sürpriz olmasın.
+**Şartlar:** Anlaşma aydan aya, müşteri istediği ayın sonunda bırakabilir. Ödeme ay başında. Reklam bütçesi hariç. Bunları sorulmadan söyleyin, sonradan sürpriz olmasın.
 
 ### Kapanış (2 dakika)
-> İlk 5 müşterimize fiyatı 6 ay sabit tutuyoruz. Profil düzenlemesi ve ilk 3 video fikri de bizden. Anlaşma 3 aylık, ödeme ay başında. Reklam vermek isterseniz onun bütçesi ayrı.
+> İlk 5 müşterimize fiyatı 6 ay sabit tutuyoruz. Profil düzenlemesi ve ilk 3 video fikri de bizden. Aydan aya çalışıyoruz, istediğiniz ayın sonunda bırakabilirsiniz. Ödeme ay başında. Reklam vermek isterseniz onun bütçesi ayrı.
 >
 > Size uyuyorsa ilk çekim için gün konuşalım mı?
 
@@ -158,8 +158,8 @@ Sorarsa dürüst cevap:
 **"Takipçi / satış garantisi var mı?"**
 > Yok, kimse de bunun sözünü veremez. Bizim sözümüz iş üzerine: şu kadar video, şu kadar çekim günü, hafta içi mesajlara dönüş. Ay sonunda da rakamları olduğu gibi önünüze koyarız.
 
-**"3 ay uzun."**
-> Haklısınız, daha tanışmadan uzun geliyor. İlk ay sizi ve müşterinizi tanıyoruz, neyin ilgi gördüğünü anlamak için sonraki aylara ihtiyaç var. O yüzden 3 aydan kısa çalışmıyoruz, istemezseniz 3 ayın sonunda bırakırsınız.
+**"Uzun süreli bağlanmak istemiyorum."**
+> Bağlamıyoruz zaten. Aydan aya çalışıyoruz, memnun kalmazsanız ayın sonunda bırakırsınız. Biz de işi her ay yeniden hak etmek zorundayız.
 
 **"Önce bir video yapın, görelim."**
 > Görmek istemeniz normal, yaptığımız videoları hemen göstereyim. Tek videoluk çalışmamız yok, çünkü bir videoya bakıp size yarayıp yaramadığını anlayamayız. En küçük başlangıç ayda 8 video.
@@ -182,7 +182,7 @@ Tek tek yazın, toplu göndermeyin. Her mesajda firmanın adı geçsin. Cevap ge
 
 ### "Bilgi atın" diyene
 Aynı gün:
-> Merhaba [ad], az önce konuştuk, ben Media4P'den [Berkay / Onur]. [Firma adı] için videoların fikrinden çekimine, paylaşımından mesajlara dönmeye kadar biz ilgileniyoruz. Ayda 8 video 12.000 TL, 20 video 20.000 TL, 30 video 26.000 TL. Fiyatlara KDV eklenir, anlaşma en az 3 ay, reklam bütçesi ayrı. Videolarımız: instagram.com/media4p
+> Merhaba [ad], az önce konuştuk, ben Media4P'den [Berkay / Onur]. [Firma adı] için videoların fikrinden çekimine, paylaşımından mesajlara dönmeye kadar biz ilgileniyoruz. Ayda 8 video 12.000 TL, 20 video 20.000 TL, 30 video 26.000 TL. Fiyatlara KDV eklenir, reklam bütçesi ayrı. Aydan aya çalışıyoruz, istediğiniz ayın sonunda bırakabilirsiniz. Videolarımız: instagram.com/media4p
 >
 > [Perşembe] arayacağım. İstemezseniz buraya yazın, aramam.
 
